@@ -1,0 +1,160 @@
+[data-game='resident-evil-2'] {
+  --hero-title-width: 640px;
+
+  .hero-surface { background: #070d12; }
+  .plane-environment img {
+    object-position: 50% 50%;
+    filter: brightness(1.42) saturate(0.84);
+  }
+  .atmosphere-raccoon-rain {
+    inset: 0;
+    background: radial-gradient(ellipse at 76% 48%, #a3172d63, transparent 52%);
+  }
+  .hero-fade {
+    background: linear-gradient(0deg, var(--canvas), transparent 30%),
+      linear-gradient(90deg, #080e16ef 0%, #080e16b5 29%, #080e1612 65%);
+  }
+  .plane-subject {
+    width: min(55vw, 107svh, 880px);
+    right: max(0.5vw, calc((100vw - 1630px) / 2));
+    top: 52%;
+    bottom: auto;
+    translate: 0 -50%;
+    filter: drop-shadow(0 18px 28px #04060ba6);
+  }
+  .plane-subject img { mask-image: linear-gradient(#000 74%, transparent 99%); }
+  .hero-tagline {
+    max-width: 36ch;
+    font-size: clamp(17px, 1.6vw, 22px);
+    line-height: 1.4;
+  }
+  .hero-meta { color: #c0cdd8; }
+  .hero-trailer { background: #0c151fd9; border-color: #8da5bb73; }
+  .hero-trailer:hover { border-color: var(--accent); }
+
+  .rpd-flashlight {
+    --rpd-beam-origin: 51% 62%;
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    opacity: 0;
+    transform-origin: var(--rpd-beam-origin);
+    mix-blend-mode: screen;
+    background: radial-gradient(ellipse 23% 14% at 38% 42%, #bbd9ecbd, #7ca9c544 45%, transparent 78%),
+      linear-gradient(21deg, transparent 36%, #90bbd331 52%, transparent 67%);
+    clip-path: polygon(10% 12%, var(--rpd-beam-origin), 6% 62%);
+  }
+
+  .rpd-encounter, .rpd-shutter {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .rpd-encounter {
+    z-index: 3;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 48% 27%, #1e363a, #0a1218 52%, #04070a 86%);
+  }
+  .rpd-tyrant {
+    position: absolute;
+    inset: 0;
+    width: min(100%, 126svh);
+    height: 100%;
+    margin-inline: auto;
+    object-fit: cover;
+    object-position: 44% 15%;
+    transform-origin: 44% 24%;
+    filter: brightness(0.93) saturate(0.76);
+    mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  }
+  .rpd-encounter::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 45% 26%, transparent 20%, #04070a95 82%),
+      linear-gradient(0deg, #04070ad9, transparent 47%);
+  }
+
+  .rpd-shutter {
+    z-index: 4;
+    border-bottom: 6px solid #73858a;
+    box-shadow: 0 12px 38px #000;
+    background:
+      linear-gradient(90deg, #030608b8, transparent 35%, #65777a24 58%, #030608c7),
+      repeating-linear-gradient(0deg, #070b0d 0 3px, #405056 4px, #273339 9px, #141c21 30px, #090d10 34px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rpd-encounter, .rpd-shutter { display: none; }
+  }
+
+  .game-atmosphere { opacity: 0.23; }
+  .gotham-rain { position: absolute; inset: 0; overflow: clip; }
+  .gotham-rain span {
+    position: absolute;
+    top: -9%;
+    left: var(--rain-x);
+    width: 1px;
+    height: clamp(16px, 5svh, 49px);
+    background: linear-gradient(transparent, #b8d9efbf);
+    animation: raccoon-rain var(--rain-time) var(--rain-delay) linear infinite;
+  }
+  .gotham-rain span:nth-child(5n) { background: linear-gradient(transparent, #e380796e); }
+
+  .game-journal h2, .cast-copy h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    line-height: 0.95;
+  }
+  .journal-backdrop { mix-blend-mode: normal; opacity: 0.17; }
+  .log-sections { background: #070d148c; }
+  .gallery-frame figure img { object-position: center 38%; }
+  .cast-section::before {
+    background: linear-gradient(90deg, #0b121a 8%, #0b121af5 23%, #111a23c7 51%, transparent 91%),
+      linear-gradient(0deg, #0b121a, transparent 44%);
+  }
+  .cast-art {
+    width: min(69%, 1120px);
+    mask-image: linear-gradient(90deg, transparent 3%, #000 50%);
+  }
+  .plane-cast-portrait img {
+    object-position: 55% 24%;
+    mask-image: linear-gradient(#000 72%, transparent);
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment { inset: -5% -16%; }
+    .plane-environment img { object-position: 48% 14%; }
+    .plane-subject {
+      top: clamp(40px, 17svh, 165px);
+      right: 0;
+      width: min(100%, 64svh);
+      translate: none;
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 2%, #0a1015ef 21%, #0a101568 48%, transparent 69%),
+        linear-gradient(90deg, #0a101569, transparent 65%);
+    }
+    .hero-copy { padding-bottom: clamp(42px, 8svh, 73px); }
+    .hero-meta { max-width: 35ch; }
+    .rpd-flashlight {
+      --rpd-beam-origin: 12% 38%;
+      z-index: -3;
+      background: radial-gradient(ellipse 42% 16% at 66% 37%, #bbd9ecab, #7ca9c527 61%, transparent 85%);
+      clip-path: polygon(var(--rpd-beam-origin), 100% 21%, 100% 59%);
+    }
+    .cast-section::before { background: linear-gradient(#0b121af0, #0b121a75 55%, #0b121a 87%); }
+    .cast-art { width: calc(100% + 36px); height: clamp(210px, 60vw, 340px); mask-image: none; }
+    .plane-cast-portrait img { object-position: center 19%; }
+  }
+}
+
+@keyframes raccoon-rain {
+  to { transform: translate(-8vw, 115dvh) rotate(5deg); }
+}

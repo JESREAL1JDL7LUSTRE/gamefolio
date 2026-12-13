@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skill-creator": {
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "computedHash": "a617b59ca9bc4cf6e15744b6fe4896f1408eac4c1c2d072cc066f720148b59e0",
+      "skillPath": "skills/.system/skill-creator/SKILL.md",
+      "source": "openai/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

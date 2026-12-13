@@ -1,0 +1,147 @@
+[data-game='the-last-of-us-part-i'] {
+  --hero-title-width: 590px;
+
+  .hero-surface {
+    border: 0;
+    background: var(--canvas);
+  }
+
+  .cordyceps-bloom {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  .plane-environment img {
+    object-position: 58% 52%;
+    filter: saturate(0.78) brightness(0.78);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(90deg, #111812f7, #111812cf 25%, #11181226 64%, transparent 83%),
+      linear-gradient(0deg, var(--canvas), transparent 41%);
+  }
+
+  .plane-subject {
+    inset: 1% -9% auto auto;
+    width: min(74vw, 114svh, 1120px);
+    filter: drop-shadow(-15px 8px 28px #090e0aa1);
+  }
+
+  .plane-subject img { mask-image: linear-gradient(transparent, black 7%, black 68%, transparent 99%); }
+  .scene-subject { transform-origin: 71% 63%; }
+  .hero-copy { position: relative; z-index: 2; }
+  .hero-copy .hero-title-artwork { width: min(100%, 43vw, var(--hero-title-width)); }
+  .hero-tagline { max-width: 35ch; line-height: 1.45; }
+  .hero-trailer { background: #141b14b8; border-color: #e6cb8f74; }
+
+  .game-atmosphere { opacity: 0.69; }
+
+  .game-atmosphere::before,
+  .game-atmosphere::after {
+    content: '';
+    position: absolute;
+    inset: 12% -22% -18%;
+    background:
+      radial-gradient(ellipse 34% 21% at 19% 75%, #c6af7750, transparent),
+      radial-gradient(ellipse 37% 23% at 70% 63%, #a5ab7e48, transparent),
+      radial-gradient(ellipse 28% 26% at 88% 88%, #c9b27057, transparent);
+    animation: cordyceps-fog 24s ease-in-out infinite alternate;
+  }
+
+  .game-atmosphere::after {
+    inset: 0 -18% 14%;
+    background:
+      radial-gradient(ellipse 26% 21% at 27% 52%, #a6ac794f, transparent),
+      radial-gradient(ellipse 30% 19% at 72% 64%, #e3c89438, transparent),
+      radial-gradient(ellipse 21% 16% at 97% 36%, #a6ac7945, transparent);
+    animation-duration: 32s;
+    animation-delay: -19s;
+    animation-direction: alternate-reverse;
+  }
+
+  .plague-ash span {
+    position: absolute;
+    bottom: -4%;
+    left: var(--ash-x);
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #ebd69e;
+    box-shadow: 0 0 7px 1px #e0bc6e50;
+    animation: cordyceps-drift var(--ash-time) var(--ash-delay) linear infinite;
+  }
+
+  .plague-ash span:nth-child(3n) { width: 2px; height: 2px; filter: blur(0.6px); }
+  .plague-ash span:nth-child(7n) { width: 4px; height: 4px; filter: blur(1.3px); }
+
+  .game-journal h2,
+  .cast-copy h3,
+  .gallery-frame figcaption strong {
+    font-family: var(--font-display);
+    font-weight: 900;
+    letter-spacing: 0;
+    text-transform: uppercase;
+  }
+
+  .game-journal .world-heading h2 { font-size: clamp(47px, 6.5vw, 99px); }
+  .world-heading { align-items: end; }
+  .gallery-frame { aspect-ratio: 2.13; }
+  .gallery-frame img { object-position: center 46%; }
+  .journal-backdrop { mix-blend-mode: luminosity; opacity: 0.32; }
+  .journal-backdrop-end { opacity: 0.25; }
+  .plane-cast-landscape img { opacity: 0.44; }
+
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas) 2%, #151b14ec 24%, #151b1454 58%, transparent 84%),
+      linear-gradient(0deg, var(--canvas), transparent 46%);
+  }
+
+  .cast-art { width: min(73%, 1420px); }
+  .plane-cast-portrait img {
+    object-position: center 42%;
+    mask-image: linear-gradient(90deg, transparent, black 22%), linear-gradient(black 65%, transparent 99%);
+  }
+
+  .log-sections { background: #182016c7; }
+
+  @media (max-width: 660px) {
+    .hero-copy { padding-block: clamp(310px, 43svh, 405px) clamp(38px, 8svh, 72px); }
+    .hero-copy .hero-title-artwork { width: min(100%, 390px); }
+    .hero-meta { font-size: 11px; }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #111812f7 24%, #111812ac 44%, #1118120d 74%);
+    }
+    .plane-subject { inset: 4% auto auto 50%; width: min(154vw, 69svh); translate: -50% 0; }
+    .plane-environment img { object-position: 57% top; }
+    .gallery-frame { aspect-ratio: 1.35; }
+    .cast-art { width: calc(100% + 36px); }
+    .cast-section::before { background: linear-gradient(var(--canvas), #151b1438 37%, var(--canvas) 94%); }
+    .plane-cast-portrait img { mask-image: linear-gradient(black 65%, transparent); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cordyceps-bloom, .plague-ash { display: none; }
+  }
+}
+
+@keyframes cordyceps-drift {
+  0% { transform: translate3d(0, 0, 0); opacity: 0; }
+  14%, 78% { opacity: 0.82; }
+  55% { transform: translate3d(7vw, -61svh, 0); }
+  100% { transform: translate3d(24vw, -112svh, 0); opacity: 0; }
+}
+
+@keyframes cordyceps-fog {
+  0% { transform: translate3d(-13%, 15%, 0) scale(1); opacity: 0.35; }
+  41% { opacity: 0.75; }
+  72% { opacity: 0.48; }
+  100% { transform: translate3d(14%, -19%, 0) scale(1.18); opacity: 0.86; }
+}

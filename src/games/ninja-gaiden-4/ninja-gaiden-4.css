@@ -1,0 +1,239 @@
+[data-game='ninja-gaiden-4'] {
+  --hero-title-width: 605px;
+  --stage-black: #080b13;
+
+  .hero-surface { background: var(--stage-black); border-bottom: 0; }
+  .plane-environment img {
+    object-position: 61% 38%;
+    filter: saturate(0.94) brightness(0.88);
+  }
+  .plane-middle {
+    inset: -6%;
+    width: auto;
+    height: auto;
+    opacity: 1;
+    mask-image: none;
+  }
+  .plane-middle img {
+    object-position: 70% top;
+    filter: brightness(1.28) drop-shadow(0 0 12px #627aff69);
+  }
+  .atmosphere-miasma-rain {
+    inset: 0;
+    background: radial-gradient(ellipse at 79% 24%, #6d9ae84d, transparent 51%);
+  }
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--stage-black), transparent 30%),
+      linear-gradient(90deg, #080b13fa 0%, #080b13dd 27%, #080b1375 49%, transparent 68%),
+      linear-gradient(180deg, #080b1359, transparent 23%);
+  }
+  .hero-description { max-width: min(42vw, 515px); }
+  .hero-copy .hero-title-artwork { margin-bottom: 24px; }
+  .hero-tagline { line-height: 1.42; }
+  .hero-trailer { background: #0a111fbd; border-color: #a1c4fd68; }
+
+  .scene-subject-cycle { position: absolute; inset: 0; }
+  .plane-subject {
+    inset: auto 6% -5% auto;
+    width: clamp(340px, 42vw, 660px);
+    filter: drop-shadow(-13px 19px 18px #080b13cc);
+  }
+  .plane-subject img {
+    mask-image: linear-gradient(#000 83%, transparent);
+  }
+  [data-hero-character='yakumo'] {
+    .plane-subject { width: clamp(370px, 47vw, 690px); right: 3%; bottom: -4%; }
+    .plane-subject img { filter: brightness(1.14); }
+    .atmosphere-miasma-rain {
+      background: radial-gradient(ellipse at 80% 40%, #b321493b, transparent 51%);
+    }
+  }
+
+  .game-atmosphere { opacity: 0.44; }
+  .gotham-rain { position: absolute; inset: 0; }
+  .gotham-rain span {
+    position: absolute;
+    left: var(--rain-x);
+    top: -90px;
+    height: clamp(28px, 6svh, 60px);
+    width: 1px;
+    background: linear-gradient(transparent, #b4cbf663);
+    animation: miasma-rain var(--rain-time) var(--rain-delay) linear infinite;
+  }
+  .gotham-rain span:nth-child(4n) { background: linear-gradient(transparent, #e7588066); }
+
+  .ninja-duel {
+    position: absolute;
+    z-index: 4;
+    inset: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    place-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    background: var(--stage-black);
+  }
+  .ninja-duel-backdrop,
+  .ninja-duel::before {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ninja-duel-backdrop {
+    object-fit: cover;
+    object-position: center 42%;
+    opacity: 0.61;
+  }
+  .ninja-duel::before {
+    content: '';
+    z-index: 1;
+    background:
+      radial-gradient(ellipse at 49% 43%, transparent 10%, #080b1399 79%),
+      linear-gradient(113deg, #143356c9, transparent 48%, #5618307a);
+  }
+  .ninja-duel-frame {
+    --clash-y: 53.5%;
+    --clash-x: 49%;
+    grid-area: 1 / 1;
+    position: relative;
+    z-index: 2;
+    width: min(104%, 180svh);
+    aspect-ratio: 706 / 375;
+    visibility: hidden;
+  }
+  .ninja-duel-up {
+    --clash-y: 30.2%;
+    --clash-x: 50%;
+    width: min(100%, 137svh);
+    aspect-ratio: 700 / 460;
+  }
+  .ninja-duel[data-travel='down'] .ninja-duel-down,
+  .ninja-duel[data-travel='up'] .ninja-duel-up { visibility: inherit; }
+  .ninja-duel-fighter {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    transform-origin: var(--clash-x) var(--clash-y);
+  }
+  .ninja-duel-ryu {
+    z-index: 1;
+    filter: drop-shadow(0 3px 13px #0a1321c9);
+  }
+  .ninja-duel-yakumo {
+    filter: drop-shadow(0 3px 13px #180c19c9);
+  }
+  .ninja-duel-down .ninja-duel-yakumo {
+    mask-image: linear-gradient(transparent, #000 13%);
+  }
+  .ninja-duel-contact {
+    position: absolute;
+    top: var(--clash-y);
+    left: var(--clash-x);
+    z-index: 2;
+  }
+  .ninja-duel-contact > span {
+    position: absolute;
+    inset: 0 auto auto 0;
+    translate: -50% -50%;
+  }
+  .ninja-duel-flash {
+    width: min(130vw, 155svh);
+    aspect-ratio: 3 / 2;
+    background: radial-gradient(ellipse, #fff 0%, #d8ecff 3%, #819dff85 13%, #df335840 30%, transparent 66%);
+    opacity: 0;
+    mix-blend-mode: screen;
+  }
+  .ninja-duel-ring {
+    width: clamp(126px, 24vw, 340px);
+    aspect-ratio: 1;
+    opacity: 0;
+    border: 2px solid #d7ecff;
+    border-radius: 50%;
+    box-shadow: 0 0 26px #96b8ff9c, inset 0 0 20px #fa375f73;
+  }
+  .ninja-duel-spark {
+    position: absolute;
+    width: var(--spark-length);
+    height: 2px;
+    border-radius: 50%;
+    opacity: 0;
+    rotate: var(--spark-angle);
+    background: linear-gradient(90deg, transparent, #ffdbb4 58%, #fff);
+    box-shadow: 0 0 8px #ff8e54;
+  }
+  .ninja-duel-spark:nth-child(3n) {
+    background: linear-gradient(90deg, transparent, #9fc4ff 67%, #fff);
+    box-shadow: 0 0 9px #8fafff;
+  }
+
+  .game-journal h2, .cast-copy h3, .gallery-frame figcaption strong {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  .journal-backdrop { mix-blend-mode: normal; opacity: 0.38; }
+  .journal-backdrop-end { opacity: 0.26; }
+  .gallery-frame { border: 1px solid #8fb9fc4a; }
+  .cast-section::before {
+    background: linear-gradient(90deg, #090d17 2%, #090d17e5 40%, transparent 100%),
+      linear-gradient(0deg, #090d17, transparent 43%);
+  }
+  .cast-art { inset: 3% 0 0 auto; width: min(66%, 1050px); }
+  .plane-cast-portrait { inset: 0; }
+  .plane-cast-portrait img {
+    object-position: center 28%;
+    mask-image: linear-gradient(transparent, #000 6% 70%, transparent);
+  }
+  .cast-seori .plane-cast-portrait {
+    left: auto;
+    width: min(100%, 118svh);
+  }
+  .cast-seori .plane-cast-portrait img {
+    object-position: 58% top;
+    mask-image: linear-gradient(#000 81%, transparent);
+  }
+  .cast-controls button { background: #0e1727bd; }
+  .cast-controls button[aria-pressed='true'] { background: var(--accent); }
+}
+
+@keyframes miasma-rain {
+  to { transform: translate(-13vw, calc(100svh + 100px)); }
+}
+
+@media (max-width: 660px) {
+  [data-game='ninja-gaiden-4'] {
+    .plane-environment img { object-position: 64% center; }
+    .plane-middle img { object-position: 79% top; }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--stage-black) 3%, #080b13f2 27%, #080b13a6 43%, transparent 69%);
+    }
+    .plane-subject {
+      width: min(85%, 465px);
+      inset: clamp(38px, 10svh, 100px) 7% auto auto;
+    }
+    [data-hero-character='yakumo'] .plane-subject { width: min(96%, 475px); right: 0; }
+    .plane-subject img { mask-image: linear-gradient(#000 73%, transparent); }
+    .hero-copy { padding-block: 315px clamp(50px, 10svh, 80px); }
+    .hero-copy .hero-title-artwork { margin-bottom: 18px; }
+    .hero-description { max-width: 34ch; }
+    .ninja-duel-down { width: 137%; }
+    .ninja-duel-up { width: 122%; }
+    .cast-section::before { background: linear-gradient(#090d17 2%, transparent 42%, #090d17 87%); }
+    .cast-art { inset: auto; width: calc(100% + 36px); height: clamp(200px, 70vw, 345px); }
+    .cast-seori .plane-cast-portrait img {
+      object-fit: contain;
+      object-position: center bottom;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-game='ninja-gaiden-4'] .ninja-duel { display: none; }
+}

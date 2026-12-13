@@ -1,0 +1,162 @@
+{
+  "/phantom-blade-zero/environment.webp": {
+    "src": "/phantom-blade-zero/hero/environment-1440.webp",
+    "srcSet": "/phantom-blade-zero/hero/environment-768.webp 768w, /phantom-blade-zero/hero/environment-1080.webp 1080w, /phantom-blade-zero/hero/environment-1440.webp 1440w"
+  },
+  "/phantom-blade-zero/middle.webp": {
+    "src": "/phantom-blade-zero/hero/middle-1440.webp",
+    "srcSet": "/phantom-blade-zero/hero/middle-768.webp 768w, /phantom-blade-zero/hero/middle-1080.webp 1080w, /phantom-blade-zero/hero/middle-1440.webp 1440w"
+  },
+  "/phantom-blade-zero/soul.webp": {
+    "src": "/phantom-blade-zero/hero/soul-1440.webp",
+    "srcSet": "/phantom-blade-zero/hero/soul-768.webp 768w, /phantom-blade-zero/hero/soul-1080.webp 1080w, /phantom-blade-zero/hero/soul-1440.webp 1440w"
+  },
+  "/ghost-of-tsushima/environment.webp": {
+    "src": "/ghost-of-tsushima/hero/environment-1440.webp",
+    "srcSet": "/ghost-of-tsushima/hero/environment-768.webp 768w, /ghost-of-tsushima/hero/environment-1080.webp 1080w, /ghost-of-tsushima/hero/environment-1440.webp 1440w"
+  },
+  "/ghost-of-tsushima/subject.webp": {
+    "src": "/ghost-of-tsushima/hero/subject-1025.webp",
+    "srcSet": "/ghost-of-tsushima/hero/subject-768.webp 768w, /ghost-of-tsushima/hero/subject-1025.webp 1025w"
+  },
+  "/god-of-war-ragnarok/environment.webp": {
+    "src": "/god-of-war-ragnarok/hero/environment-1440.webp",
+    "srcSet": "/god-of-war-ragnarok/hero/environment-768.webp 768w, /god-of-war-ragnarok/hero/environment-1080.webp 1080w, /god-of-war-ragnarok/hero/environment-1440.webp 1440w"
+  },
+  "/god-of-war-ragnarok/subject.webp": {
+    "src": "/god-of-war-ragnarok/hero/subject-798.webp",
+    "srcSet": "/god-of-war-ragnarok/hero/subject-768.webp 768w, /god-of-war-ragnarok/hero/subject-798.webp 798w"
+  },
+  "/cyberpunk-2077/environment.webp": {
+    "src": "/cyberpunk-2077/hero/environment-1440.webp",
+    "srcSet": "/cyberpunk-2077/hero/environment-768.webp 768w, /cyberpunk-2077/hero/environment-1080.webp 1080w, /cyberpunk-2077/hero/environment-1440.webp 1440w"
+  },
+  "/cyberpunk-2077/subject.webp": {
+    "src": "/cyberpunk-2077/hero/subject-831.webp",
+    "srcSet": "/cyberpunk-2077/hero/subject-768.webp 768w, /cyberpunk-2077/hero/subject-831.webp 831w"
+  },
+  "/elden-ring/environment.webp": {
+    "src": "/elden-ring/hero/environment-1440.webp",
+    "srcSet": "/elden-ring/hero/environment-768.webp 768w, /elden-ring/hero/environment-1080.webp 1080w, /elden-ring/hero/environment-1440.webp 1440w"
+  },
+  "/elden-ring/subject.webp": {
+    "src": "/elden-ring/hero/subject-975.webp",
+    "srcSet": "/elden-ring/hero/subject-768.webp 768w, /elden-ring/hero/subject-975.webp 975w"
+  },
+  "/devil-may-cry-5/environment.webp": {
+    "src": "/devil-may-cry-5/hero/environment-1440.webp",
+    "srcSet": "/devil-may-cry-5/hero/environment-768.webp 768w, /devil-may-cry-5/hero/environment-1080.webp 1080w, /devil-may-cry-5/hero/environment-1440.webp 1440w"
+  },
+  "/devil-may-cry-5/subject.webp": {
+    "src": "/devil-may-cry-5/hero/subject-1000.webp",
+    "srcSet": "/devil-may-cry-5/hero/subject-768.webp 768w, /devil-may-cry-5/hero/subject-1000.webp 1000w"
+  },
+  "/devil-may-cry-5/subject-dante.webp": {
+    "src": "/devil-may-cry-5/hero/subject-dante-1000.webp",
+    "srcSet": "/devil-may-cry-5/hero/subject-dante-768.webp 768w, /devil-may-cry-5/hero/subject-dante-1000.webp 1000w"
+  },
+  "/devil-may-cry-5/subject-vergil.webp": {
+    "src": "/devil-may-cry-5/hero/subject-vergil-1000.webp",
+    "srcSet": "/devil-may-cry-5/hero/subject-vergil-768.webp 768w, /devil-may-cry-5/hero/subject-vergil-1000.webp 1000w"
+  },
+  "/horizon-zero-dawn/environment.webp": {
+    "src": "/horizon-zero-dawn/hero/environment-1440.webp",
+    "srcSet": "/horizon-zero-dawn/hero/environment-768.webp 768w, /horizon-zero-dawn/hero/environment-1080.webp 1080w, /horizon-zero-dawn/hero/environment-1440.webp 1440w"
+  },
+  "/horizon-zero-dawn/middle.webp": {
+    "src": "/horizon-zero-dawn/hero/middle-1100.webp",
+    "srcSet": "/horizon-zero-dawn/hero/middle-768.webp 768w, /horizon-zero-dawn/hero/middle-1080.webp 1080w, /horizon-zero-dawn/hero/middle-1100.webp 1100w"
+  },
+  "/horizon-zero-dawn/subject.webp": {
+    "src": "/horizon-zero-dawn/hero/subject-731.webp",
+    "srcSet": "/horizon-zero-dawn/hero/subject-731.webp 731w"
+  },
+  "/marvels-spider-man-remastered/environment.webp": {
+    "src": "/marvels-spider-man-remastered/hero/environment-1440.webp",
+    "srcSet": "/marvels-spider-man-remastered/hero/environment-768.webp 768w, /marvels-spider-man-remastered/hero/environment-1080.webp 1080w, /marvels-spider-man-remastered/hero/environment-1440.webp 1440w"
+  },
+  "/marvels-spider-man-remastered/subject.webp": {
+    "src": "/marvels-spider-man-remastered/hero/subject-1440.webp",
+    "srcSet": "/marvels-spider-man-remastered/hero/subject-768.webp 768w, /marvels-spider-man-remastered/hero/subject-1080.webp 1080w, /marvels-spider-man-remastered/hero/subject-1440.webp 1440w"
+  },
+  "/a-plague-tale-innocence/environment.webp": {
+    "src": "/a-plague-tale-innocence/hero/environment-1440.webp",
+    "srcSet": "/a-plague-tale-innocence/hero/environment-768.webp 768w, /a-plague-tale-innocence/hero/environment-1080.webp 1080w, /a-plague-tale-innocence/hero/environment-1440.webp 1440w"
+  },
+  "/a-plague-tale-innocence/subject.webp": {
+    "src": "/a-plague-tale-innocence/hero/subject-674.webp",
+    "srcSet": "/a-plague-tale-innocence/hero/subject-674.webp 674w"
+  },
+  "/batman-arkham-knight/environment.webp": {
+    "src": "/batman-arkham-knight/hero/environment-1440.webp",
+    "srcSet": "/batman-arkham-knight/hero/environment-768.webp 768w, /batman-arkham-knight/hero/environment-1080.webp 1080w, /batman-arkham-knight/hero/environment-1440.webp 1440w"
+  },
+  "/batman-arkham-knight/subject.webp": {
+    "src": "/batman-arkham-knight/hero/subject-1100.webp",
+    "srcSet": "/batman-arkham-knight/hero/subject-768.webp 768w, /batman-arkham-knight/hero/subject-1080.webp 1080w, /batman-arkham-knight/hero/subject-1100.webp 1100w"
+  },
+  "/sekiro-shadows-die-twice/environment.webp": {
+    "src": "/sekiro-shadows-die-twice/hero/environment-1438.webp",
+    "srcSet": "/sekiro-shadows-die-twice/hero/environment-768.webp 768w, /sekiro-shadows-die-twice/hero/environment-1080.webp 1080w, /sekiro-shadows-die-twice/hero/environment-1438.webp 1438w"
+  },
+  "/sekiro-shadows-die-twice/subject.webp": {
+    "src": "/sekiro-shadows-die-twice/hero/subject-670.webp",
+    "srcSet": "/sekiro-shadows-die-twice/hero/subject-670.webp 670w"
+  },
+  "/black-myth-wukong/environment.webp": {
+    "src": "/black-myth-wukong/hero/environment-1440.webp",
+    "srcSet": "/black-myth-wukong/hero/environment-768.webp 768w, /black-myth-wukong/hero/environment-1080.webp 1080w, /black-myth-wukong/hero/environment-1440.webp 1440w"
+  },
+  "/black-myth-wukong/subject.webp": {
+    "src": "/black-myth-wukong/hero/subject-651.webp",
+    "srcSet": "/black-myth-wukong/hero/subject-651.webp 651w"
+  },
+  "/resident-evil-2/environment.webp": {
+    "src": "/resident-evil-2/hero/environment-1440.webp",
+    "srcSet": "/resident-evil-2/hero/environment-768.webp 768w, /resident-evil-2/hero/environment-1080.webp 1080w, /resident-evil-2/hero/environment-1440.webp 1440w"
+  },
+  "/sifu/environment.webp": {
+    "src": "/sifu/hero/environment-1440.webp",
+    "srcSet": "/sifu/hero/environment-768.webp 768w, /sifu/hero/environment-1080.webp 1080w, /sifu/hero/environment-1440.webp 1440w"
+  },
+  "/sifu/subject.webp": {
+    "src": "/sifu/hero/subject-801.webp",
+    "srcSet": "/sifu/hero/subject-768.webp 768w, /sifu/hero/subject-801.webp 801w"
+  },
+  "/the-witcher-3-wild-hunt/skellige.webp": {
+    "src": "/the-witcher-3-wild-hunt/hero/skellige-1440.webp",
+    "srcSet": "/the-witcher-3-wild-hunt/hero/skellige-768.webp 768w, /the-witcher-3-wild-hunt/hero/skellige-1080.webp 1080w, /the-witcher-3-wild-hunt/hero/skellige-1440.webp 1440w"
+  },
+  "/the-witcher-3-wild-hunt/geralt-cover.webp": {
+    "src": "/the-witcher-3-wild-hunt/hero/geralt-cover-1410.webp",
+    "srcSet": "/the-witcher-3-wild-hunt/hero/geralt-cover-768.webp 768w, /the-witcher-3-wild-hunt/hero/geralt-cover-1080.webp 1080w, /the-witcher-3-wild-hunt/hero/geralt-cover-1410.webp 1410w"
+  },
+  "/detroit-become-human/environment.webp": {
+    "src": "/detroit-become-human/hero/environment-1440.webp",
+    "srcSet": "/detroit-become-human/hero/environment-768.webp 768w, /detroit-become-human/hero/environment-1080.webp 1080w, /detroit-become-human/hero/environment-1440.webp 1440w"
+  },
+  "/detroit-become-human/subject.webp": {
+    "src": "/detroit-become-human/hero/subject-1181.webp",
+    "srcSet": "/detroit-become-human/hero/subject-768.webp 768w, /detroit-become-human/hero/subject-1080.webp 1080w, /detroit-become-human/hero/subject-1181.webp 1181w"
+  },
+  "/the-last-of-us-part-i/environment.webp": {
+    "src": "/the-last-of-us-part-i/hero/environment-1440.webp",
+    "srcSet": "/the-last-of-us-part-i/hero/environment-768.webp 768w, /the-last-of-us-part-i/hero/environment-1080.webp 1080w, /the-last-of-us-part-i/hero/environment-1440.webp 1440w"
+  },
+  "/the-last-of-us-part-i/subject.webp": {
+    "src": "/the-last-of-us-part-i/hero/subject-1440.webp",
+    "srcSet": "/the-last-of-us-part-i/hero/subject-768.webp 768w, /the-last-of-us-part-i/hero/subject-1080.webp 1080w, /the-last-of-us-part-i/hero/subject-1440.webp 1440w"
+  },
+  "/ninja-gaiden-4/environment.webp": {
+    "src": "/ninja-gaiden-4/hero/environment-1440.webp",
+    "srcSet": "/ninja-gaiden-4/hero/environment-768.webp 768w, /ninja-gaiden-4/hero/environment-1080.webp 1080w, /ninja-gaiden-4/hero/environment-1440.webp 1440w"
+  },
+  "/ninja-gaiden-4/lightning.webp": {
+    "src": "/ninja-gaiden-4/lightning.webp",
+    "srcSet": "/ninja-gaiden-4/hero/lightning-768.webp 768w, /ninja-gaiden-4/hero/lightning-1080.webp 1080w, /ninja-gaiden-4/lightning.webp 1280w"
+  },
+  "/ninja-gaiden-4/subject.webp": {
+    "src": "/ninja-gaiden-4/hero/subject-845.webp",
+    "srcSet": "/ninja-gaiden-4/hero/subject-768.webp 768w, /ninja-gaiden-4/hero/subject-845.webp 845w"
+  }
+}

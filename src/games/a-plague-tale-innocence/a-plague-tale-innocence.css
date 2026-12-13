@@ -1,0 +1,207 @@
+[data-game='a-plague-tale-innocence'] {
+  --hero-title-width: 565px;
+  --plague-display: var(--font-elden), Georgia, serif;
+
+  .experience-hero {
+    --torch-x: 52%;
+    --torch-y: 75%;
+    --torch-light: 0;
+    --torch-radius: -7vmax;
+  }
+
+  .hero-surface {
+    background: var(--canvas);
+    border: 0;
+    mask-image: radial-gradient(circle at var(--torch-x) var(--torch-y),
+      transparent var(--torch-radius), #000 calc(var(--torch-radius) + 6vmax));
+  }
+
+  .hero-surface::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: calc(var(--torch-light) * 0.86);
+    background: radial-gradient(ellipse 53% 57% at var(--torch-x) var(--torch-y),
+      #ff9b3f8c, #e274303d 34%, transparent 74%);
+    mix-blend-mode: screen;
+    pointer-events: none;
+  }
+
+  .experience-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    background: radial-gradient(circle at var(--torch-x) var(--torch-y),
+      transparent calc(var(--torch-radius) - 1vmax),
+      #ef742021 calc(var(--torch-radius) + 0.3vmax),
+      #f8ac645c calc(var(--torch-radius) + 2vmax),
+      #ffb05620 calc(var(--torch-radius) + 5vmax),
+      transparent calc(var(--torch-radius) + 9vmax));
+    opacity: var(--torch-light);
+    pointer-events: none;
+  }
+
+  .plane-environment img {
+    object-position: 60% 49%;
+    opacity: 1;
+    filter: saturate(0.81);
+  }
+
+  .plane-middle {
+    inset: auto -5% -9%;
+    width: auto;
+    height: 42%;
+    opacity: 0.9;
+    mask-image: linear-gradient(90deg, #0004, #000 39%, #000 72%, #000b);
+  }
+
+  .plane-middle img {
+    object-position: center 58%;
+    filter: saturate(0.76);
+  }
+
+  .atmosphere-plague-ash {
+    inset: 0;
+    background:
+      radial-gradient(ellipse 57% 64% at 74% 38%, #a1bcc01b, transparent 81%),
+      radial-gradient(ellipse 21% 25% at var(--torch-x) var(--torch-y), #c5793c20, transparent 85%);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(90deg, #10171bef 1%, #10171bb3 26%, #10171b22 59%, transparent 72%),
+      linear-gradient(0deg, var(--canvas), #10171b2b 22%, transparent 45%);
+  }
+
+  .scene-subject { transform-origin: 76% 68%; }
+  .plane-subject {
+    inset: auto 9% -2% auto;
+    width: min(45vw, 57svh, 615px);
+    filter: drop-shadow(-18px 17px 24px #04040bba);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 68%, #000d 78%, transparent 100%);
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 3;
+  }
+
+  .hero-tagline { max-width: 37ch; }
+  .hero-meta { color: var(--muted); }
+  .hero-trailer {
+    border-color: #e2b78770;
+    background: #171b1ac9;
+  }
+
+  .plague-ash {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: clip;
+  }
+
+  .hero-surface > .plague-ash { z-index: 2; }
+  .plague-ash span {
+    position: absolute;
+    bottom: -6%;
+    left: var(--ash-x);
+    width: 3px;
+    height: 2px;
+    background: #c5c8b5;
+    opacity: 0;
+    animation: plague-ash-drift var(--ash-time) var(--ash-delay) linear infinite;
+  }
+
+  .plague-ash-front span:nth-child(4n) {
+    width: 2px;
+    height: 4px;
+    background: #f9b772;
+    box-shadow: 0 0 6px #d67233;
+  }
+
+  .plague-ash-back span { opacity: 0; filter: blur(0.7px); }
+  .game-atmosphere { opacity: 0.52; }
+
+  .game-journal h2,
+  .cast-copy h3,
+  .gallery-frame figcaption strong {
+    font-family: var(--plague-display);
+    font-weight: 600;
+  }
+
+  .game-journal > .world-section h2 { font-size: clamp(49px, 6.7vw, 106px); }
+  .gallery-frame { aspect-ratio: 2.2; }
+  .gallery-frame img { object-position: center 48%; }
+
+  .journal-backdrop {
+    opacity: 0.38;
+    mix-blend-mode: luminosity;
+    object-position: center 35%;
+  }
+
+  .journal-backdrop-end { opacity: 0.3; object-position: center 64%; }
+  .plane-cast-landscape img { opacity: 0.47; }
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas) 5%, #1d1b18ee 28%, #21191450 58%, transparent),
+      linear-gradient(0deg, var(--canvas), transparent 43%);
+  }
+
+  .cast-art { width: min(71%, 1390px); }
+  .plane-cast-portrait img {
+    object-position: center 42%;
+    mask-image: linear-gradient(90deg, transparent 5%, #000 36%),
+      linear-gradient(transparent, #000 9%, #000 77%, transparent);
+  }
+
+  .cast-melie .plane-cast-portrait img { object-position: center 30%; }
+  .log-sections { background: #241e17ce; }
+
+  @media (max-width: 990px) {
+    .plane-subject { right: 4%; }
+  }
+
+  @media (max-width: 660px) {
+    .experience-hero { --torch-x: 46%; --torch-y: 54%; }
+    .hero-copy { padding-block: clamp(300px, 49svh, 409px) clamp(37px, 9svh, 79px); }
+    .hero-meta { font-size: 11px; }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 1%, #10171bf7 19%, #10171bbd 41%, transparent 74%);
+    }
+
+    .plane-subject {
+      inset: 10% 5% auto auto;
+      width: min(90%, 43svh, 370px);
+    }
+
+    .plane-subject img { mask-image: linear-gradient(#000 64%, transparent 100%); }
+    .scene-subject { z-index: -2; }
+    .plane-middle { bottom: 36%; height: 26%; }
+    .plane-environment img { object-position: 56% 44%; }
+    .cast-art { width: calc(100% + 36px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas), #1d1b1840 44%, var(--canvas) 94%);
+    }
+
+    .plane-cast-portrait img {
+      mask-image: linear-gradient(transparent, #000 10%, #000 77%, transparent);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-surface { mask-image: none; }
+    .hero-surface::after, .experience-hero::after, .plague-ash { display: none; }
+  }
+}
+
+@keyframes plague-ash-drift {
+  0% { transform: translate3d(0, 0, 0) rotate(8deg); }
+  13%, 66% { opacity: 0.62; }
+  100% { transform: translate3d(-16vw, -108svh, 0) rotate(-195deg); opacity: 0; }
+}

@@ -1,0 +1,296 @@
+[data-game='god-of-war-ragnarok'] {
+  --hero-title-width: 600px;
+  --font-norse: var(--font-ragnarok), 'Cinzel', Georgia, serif;
+
+  .experience-hero {
+    --rift-apex: 0%;
+    --rift-wing: 0%;
+    --rift-half: 0%;
+  }
+
+  .hero-surface {
+    background: linear-gradient(180deg, #0d1824 0%, var(--canvas) 86%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -5%; }
+  .plane-environment img {
+    object-position: 48% 36%;
+    filter: saturate(0.95) contrast(1.04);
+  }
+
+  .atmosphere-fimbulwinter {
+    inset: -12% -10% -6%;
+    background:
+      radial-gradient(ellipse 46% 24% at 62% 72%, #8ad5f826, transparent 70%),
+      radial-gradient(ellipse 52% 28% at 30% 24%, #b5def41c, transparent 72%);
+  }
+
+  .snow-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .snow-canvas-back { z-index: 1; }
+  .snow-canvas-front { z-index: 2; }
+
+  .frost-rime {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.16;
+    background:
+      radial-gradient(ellipse 36% 42% at 72% 62%, #7dd6ff2b, transparent 70%),
+      radial-gradient(ellipse 95% 40% at 50% 100%, #7cd1f52e, transparent 68%),
+      radial-gradient(circle at 0% 100%, #99dfff24, transparent 42%),
+      radial-gradient(circle at 100% 100%, #b79eff24, transparent 42%);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0b1219b8 14%, transparent 36%),
+      linear-gradient(90deg, #0b1219fa 0%, #0b1219ec 24%, #0e1924b8 46%, #0b12191c 74%),
+      linear-gradient(180deg, #09111988, transparent 28%);
+  }
+
+  .plane-subject {
+    width: clamp(460px, 42vw, 660px);
+    right: 4%;
+    top: clamp(36px, 5.5svh, 68px);
+    bottom: auto;
+    filter: drop-shadow(-22px 14px 32px #04090fd6);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 72%, transparent 100%);
+  }
+
+  .hero-script {
+    right: 3.6%;
+    top: 10%;
+    color: #b7e3f8;
+    opacity: 0.44;
+    font-family: 'Segoe UI Historic', 'Segoe UI Symbol', serif;
+    font-size: clamp(18px, 2vw, 30px);
+    font-weight: 400;
+    letter-spacing: 0.34em;
+  }
+
+  .hero-tagline {
+    max-width: 42ch;
+    color: #e4eef5;
+  }
+
+  .hero-meta {
+    max-width: 58ch;
+    color: #bed1e0;
+  }
+
+  .hero-trailer {
+    background: #0d1824d8;
+    border-color: #7cd1f559;
+  }
+
+  .hero-trailer:hover {
+    border-color: var(--accent);
+    background: #122436eb;
+  }
+
+  .hero-rift {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .hero-rift-aura {
+    position: absolute;
+    inset: 0;
+    filter: blur(12px);
+    opacity: 0.9;
+  }
+
+  .hero-rift-aura::before,
+  .hero-rift-core {
+    position: absolute;
+    inset: 0;
+    clip-path: polygon(
+      0% calc(100% - var(--rift-wing)),
+      calc(50% - var(--rift-half)) calc(100% - var(--rift-wing)),
+      50% calc(100% - var(--rift-apex)),
+      calc(50% + var(--rift-half)) calc(100% - var(--rift-wing)),
+      100% calc(100% - var(--rift-wing)),
+      100% calc(100% - var(--rift-wing) + var(--band)),
+      calc(50% + var(--rift-half)) calc(100% - var(--rift-wing) + var(--band)),
+      50% calc(100% - var(--rift-apex) + var(--band)),
+      calc(50% - var(--rift-half)) calc(100% - var(--rift-wing) + var(--band)),
+      0% calc(100% - var(--rift-wing) + var(--band))
+    );
+  }
+
+  .hero-rift-aura::before {
+    content: '';
+    --band: 4.5%;
+    background: linear-gradient(90deg, #43b6f0 0%, #86dcff 24%, #b694ff 50%, #7ad7ff 76%, #e7a76c 100%);
+  }
+
+  .hero-rift-core {
+    --band: 0.55%;
+    background: linear-gradient(90deg, #74d1ff, #eefbff 36%, #ffffff 50%, #d2c6ff 66%, #74d1ff);
+    filter: drop-shadow(0 0 8px #7ad6ff);
+  }
+
+  .rift-shards {
+    position: absolute;
+    inset: 0;
+  }
+
+  .rift-shard {
+    position: absolute;
+    left: var(--shard-x);
+    bottom: calc(var(--rift-wing) + (var(--rift-apex) - var(--rift-wing)) * 0.45);
+    width: 10px;
+    height: 16px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    background: linear-gradient(180deg, #ffffff, #88dcff 56%, #a991ff);
+    box-shadow: 0 0 9px #84dbff;
+    transform: scale(var(--shard-scale, 1));
+    animation: ragnarok-shard-rise 2.4s var(--shard-delay, 0s) linear infinite;
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-norse);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    line-height: 1.04;
+  }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.16;
+    object-position: 62% 24%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 24%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.22;
+    object-position: 60% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; }
+  .gallery-frame figcaption strong {
+    font: 600 clamp(25px, 3vw, 42px)/1.05 var(--font-norse);
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas) 4%, #0d151ef2 32%, #0d151e78 58%, #0d151e18 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 62% center;
+    opacity: 0.52;
+    filter: saturate(0.72) brightness(0.75);
+  }
+
+  .cast-art {
+    width: min(68%, 1180px);
+  }
+
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 40%), linear-gradient(#000 60%, transparent 100%);
+    filter: saturate(0.95) contrast(1.03);
+  }
+
+  .cast-kratos .plane-cast-portrait img {
+    object-position: 60% 34%;
+    mask-image: linear-gradient(90deg, transparent 2%, #000 40%), linear-gradient(transparent 0%, #000 18%, #000 65%, transparent 100%);
+  }
+  .cast-odin .plane-cast-portrait img { object-position: 52% 20%; }
+  .cast-atreus .plane-cast-portrait img { object-position: 46% 22%; }
+  .cast-freya .plane-cast-portrait img { object-position: 56% 22%; }
+
+  .log-sections {
+    background: #0b131cc9;
+  }
+
+  @media (max-width: 990px) {
+    .plane-subject {
+      width: clamp(360px, 46vw, 520px);
+      right: -2%;
+    }
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment img { object-position: 45% 32%; }
+    .plane-subject {
+      width: max(82%, 300px);
+      top: clamp(24px, calc(24svh - 129px), 105px);
+      right: 8%;
+      bottom: auto;
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 4%, #0b1219f7 27%, #0b1219a8 46%, transparent 68%);
+    }
+    .hero-copy { padding-block: 268px clamp(44px, 8svh, 72px); }
+    .hero-meta { font-size: 12px; }
+    .cast-content {
+      min-height: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas), #0d151e40 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(240px, 38svh, 370px);
+    }
+    .plane-cast-portrait img {
+      mask-image: linear-gradient(transparent, #000 9%, #000 72%, transparent);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rift-shard {
+      animation: none;
+    }
+    .hero-rift,
+    .frost-rime,
+    .snow-canvas {
+      display: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-hero-effect='fimbulwinter-rift'] .hero-surface {
+    clip-path: polygon(
+      0% 0%,
+      100% 0%,
+      100% calc(100% - var(--rift-wing)),
+      calc(50% + var(--rift-half)) calc(100% - var(--rift-wing)),
+      50% calc(100% - var(--rift-apex)),
+      calc(50% - var(--rift-half)) calc(100% - var(--rift-wing)),
+      0% calc(100% - var(--rift-wing))
+    );
+  }
+}
+
+@keyframes ragnarok-shard-rise {
+  0% { transform: translateY(16px) scale(calc(var(--shard-scale, 1) * 0.6)); opacity: 0; }
+  25% { opacity: 0.95; }
+  75% { opacity: 0.7; }
+  100% { transform: translateY(-48px) scale(var(--shard-scale, 1)); opacity: 0; }
+}

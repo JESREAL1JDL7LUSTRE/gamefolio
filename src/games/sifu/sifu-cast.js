@@ -1,0 +1,38 @@
+export const sifuCast = [
+  {
+    id: 'student',
+    name: 'The Student',
+    role: 'Heir to the Wuguan',
+    description: 'After Yang’s raid, the last student of the school spends years preparing to find the five people responsible. A family pendant brings the Student back after a defeat, at the cost of years of life.',
+    portrait: '/sifu/cast-student.webp',
+    source: 'https://www.superjumpmagazine.com/sifu-revenge-and-martial-morality/',
+    sourceLabel: 'Geordi Ferguson’s cinematic capture',
+  },
+  {
+    id: 'yang',
+    name: 'Yang',
+    role: 'The Leader · The Sanctuary',
+    description: 'The teacher’s former disciple leads the raid on the Wuguan. Years later, Yang tends to patients at the Sanctuary and faces the surviving student using the kung fu they learned from the same master.',
+    portrait: '/sifu/cast-yang.webp',
+    source: 'https://loiclefranc.artstation.com/projects/Jebv1z',
+    sourceLabel: 'Cinematic lighting by Loïc Lefranc',
+  },
+  {
+    id: 'sean',
+    name: 'Sean',
+    role: 'The Fighter · The Club',
+    description: 'Sean trains fighters in a dojo hidden behind the nightclub. His staff sets the pace of the duel, alternating long, heavy swings with sweeps that punish anyone who falls into a rhythm.',
+    portrait: '/sifu/cast-sean.webp',
+    source: 'https://celeste_ebran.artstation.com/projects/PeGKXr',
+    sourceLabel: 'Cinematic lighting by Céleste Ebran',
+  },
+  {
+    id: 'kuroki',
+    name: 'Kuroki',
+    role: 'The Artist · The Museum',
+    description: 'Kuroki turns her museum into a series of rooms about memory and loss. In the snow beyond the exhibition, she keeps the Student at a distance with a bladed three-section staff.',
+    portrait: '/sifu/cast-kuroki.webp',
+    source: 'https://www.servanealtermatt.com/sifu',
+    sourceLabel: 'Portrait by Servane Altermatt',
+  },
+];

@@ -1,0 +1,214 @@
+[data-game='marvels-spider-man-remastered'] {
+  --hero-title-width: 450px;
+  .experience-hero {
+    --swing-edge: 0%;
+    --swing-seam: 0;
+    --swing-left: calc(100% - var(--swing-edge));
+    --swing-right: calc(115% - var(--swing-edge));
+  }
+
+  .hero-surface {
+    background: var(--canvas);
+    border: 0;
+    clip-path: polygon(0 0, 100% 0, 100% var(--swing-right), 0 var(--swing-left));
+  }
+
+  .experience-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #f9ded3, #fd7169 45%, #9edaff 86%);
+    opacity: var(--swing-seam);
+    clip-path: polygon(0 calc(var(--swing-left) - 2px), 100% calc(var(--swing-right) - 2px),
+      100% var(--swing-right), 0 var(--swing-left));
+    pointer-events: none;
+    z-index: 4;
+  }
+
+  .plane-environment img {
+    object-position: 64% 48%;
+    opacity: 1;
+    filter: brightness(0.82) saturate(0.86);
+  }
+
+  .plane-middle {
+    inset: auto -5% -1%;
+    width: auto;
+    height: 30%;
+    opacity: 0.96;
+    mask-image: linear-gradient(90deg, transparent 17%, #000 55%),
+      linear-gradient(#000 24%, transparent 98%);
+    mask-composite: intersect;
+  }
+
+  .plane-middle img {
+    object-position: center top;
+    filter: saturate(0.72) brightness(0.74);
+  }
+
+  .atmosphere-manhattan {
+    inset: 0;
+    background: radial-gradient(ellipse at 74% 32%, #74bfff24, transparent 57%);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas), #0e18284d 22%, transparent 44%),
+      linear-gradient(96deg, #0b1421f7 3%, #0b1421db 25%, #0b142175 48%, transparent 73%);
+  }
+
+  .scene-subject {
+    transform-origin: 79% 44%;
+  }
+
+  .plane-subject {
+    inset: auto 1% 11% auto;
+    width: min(66vw, 112svh, 1080px);
+    filter: drop-shadow(0 27px 24px #060b15a6);
+  }
+
+  .plane-subject img { mask-image: none; }
+
+  .web-swing-thread {
+    --thread-progress: 0;
+    position: absolute;
+    top: 6%;
+    left: 96%;
+    width: max(360px, 80vw);
+    height: 5px;
+    border-radius: 50%;
+    background:
+      repeating-linear-gradient(72deg, #f4faff 0 2px, #a6d8f535 3px 5px, #e8f5ff 6px 8px),
+      #a1c7e5;
+    box-shadow: 0 0 10px #acdaffc9;
+    opacity: 0;
+    transform: rotate(-73deg) scaleX(var(--thread-progress));
+    transform-origin: left center;
+    pointer-events: none;
+  }
+
+  .hero-copy {
+    z-index: 3;
+    position: relative;
+  }
+
+  .hero-tagline { max-width: 32ch; }
+  .hero-meta { color: var(--muted); }
+  .hero-trailer {
+    border-color: #a8c9ee70;
+    background: #0c1421d9;
+  }
+
+  .manhattan-drift {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .hero-surface > .manhattan-drift { z-index: 2; }
+  .manhattan-drift span {
+    position: absolute;
+    bottom: -7%;
+    left: var(--drift-x);
+    width: 6px;
+    height: 2px;
+    background: #d3e8f9;
+    opacity: 0;
+    animation: manhattan-drift var(--drift-duration) var(--drift-delay) linear infinite;
+  }
+
+  .manhattan-drift-back span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #ffd29f;
+    box-shadow: 0 0 7px #ffb258;
+  }
+
+  .manhattan-drift-front span:nth-child(3n) {
+    width: 10px;
+    height: 6px;
+    background: linear-gradient(0deg, #7e9cbb 33%, #e6d9c4 33% 68%, #8298a6 68%);
+  }
+
+  .game-atmosphere {
+    opacity: 0.41;
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font: italic 900 clamp(46px, 6vw, 92px)/0.88 var(--font-display);
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+  }
+
+  .gallery-frame { aspect-ratio: 2.19; }
+  .gallery-frame img { object-position: center 42%; }
+  .gallery-frame figcaption strong { text-transform: uppercase; }
+
+  .journal-backdrop {
+    opacity: 0.45;
+    object-position: 66% 32%;
+    mix-blend-mode: luminosity;
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.35;
+    object-position: center 75%;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas), #0c1421e8 25%, #0c142147 65%, transparent),
+      linear-gradient(0deg, var(--canvas), transparent 42%);
+  }
+
+  .plane-cast-landscape img { opacity: 0.57; }
+  .cast-art { width: min(70%, 1300px); }
+  .plane-cast-portrait img {
+    object-position: 57% 42%;
+    mask-image: linear-gradient(90deg, transparent 3%, #000 36%),
+      linear-gradient(transparent, #000 12%, #000 76%, transparent);
+  }
+
+  .log-sections { background: #101d2bd4; }
+
+  @media (max-width: 660px) {
+    .hero-copy {
+      padding-block: clamp(235px, calc(100svh - 390px), 390px) clamp(42px, 10svh, 91px);
+    }
+
+    .hero-fade {
+      background: linear-gradient(0deg, #0c1421 5%, #0c1421ed 31%, #0c14216b 55%, #0c142100 79%);
+    }
+
+    .scene-subject { z-index: 1; }
+    .plane-subject {
+      width: min(114%, 510px);
+      inset: 13% -5% auto auto;
+    }
+
+    .plane-middle { height: 14%; bottom: 43%; }
+    .plane-environment img { object-position: 59% center; }
+    .cast-art { width: calc(100% + 36px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas), #0c14212e 45%, var(--canvas) 92%);
+    }
+    .plane-cast-portrait img {
+      object-position: center 39%;
+      mask-image: linear-gradient(transparent, #000 10%, #000 79%, transparent);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-surface { clip-path: none; }
+    .experience-hero::after, .web-swing-thread, .manhattan-drift { display: none; }
+  }
+}
+
+@keyframes manhattan-drift {
+  0% { transform: translate3d(0, 0, 0) rotate(-17deg); }
+  18%, 72% { opacity: 0.42; }
+  100% { transform: translate3d(15vw, -104svh, 0) rotate(180deg); opacity: 0; }
+}

@@ -1,0 +1,233 @@
+[data-game='sifu'] {
+  --hero-title-width: 540px;
+  --focus-x: 72%;
+  --focus-y: 27%;
+
+  .hero-surface { background: #200908; }
+  .plane-environment img { object-position: 61% 50%; filter: saturate(0.86); }
+  .atmosphere-sifu-dust {
+    inset: 0;
+    background: radial-gradient(ellipse at 76% 51%, #ff421636, transparent 43%);
+  }
+  .hero-fade {
+    background: linear-gradient(90deg, #180b0af5, #180b0ac7 24%, transparent 64%),
+      linear-gradient(0deg, #180b0a 0%, transparent 23%);
+  }
+  .plane-subject {
+    width: min(53vw, 73svh, 720px);
+    right: max(1.4vw, calc((100vw - 1550px) / 2));
+    bottom: 2%;
+    filter: drop-shadow(2px 16px 28px #18080595);
+  }
+  .plane-subject img { mask-image: none; }
+  .hero-copy .hero-title-artwork { margin: 0 0 5px -4%; }
+  .hero-tagline { max-width: 32ch; line-height: 1.35; }
+  .hero-meta { max-width: 43ch; color: #f5dbca; }
+  .hero-trailer { background: #240d0abf; border-color: #e0a18b8f; }
+
+  .sifu-focus-mark {
+    position: absolute;
+    z-index: 2;
+    top: var(--focus-y);
+    left: var(--focus-x);
+    translate: -50% -50%;
+    width: clamp(95px, 15vw, 245px);
+    aspect-ratio: 1;
+    rotate: 45deg;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(#fff3bf, #fff3bf) top left / 25% 2px,
+      linear-gradient(#fff3bf, #fff3bf) top left / 2px 25%,
+      linear-gradient(#fff3bf, #fff3bf) top right / 25% 2px,
+      linear-gradient(#fff3bf, #fff3bf) top right / 2px 25%,
+      linear-gradient(#fff3bf, #fff3bf) bottom left / 25% 2px,
+      linear-gradient(#fff3bf, #fff3bf) bottom left / 2px 25%,
+      linear-gradient(#fff3bf, #fff3bf) bottom right / 25% 2px,
+      linear-gradient(#fff3bf, #fff3bf) bottom right / 2px 25%;
+    background-repeat: no-repeat;
+    filter: drop-shadow(0 0 8px #f19b45);
+  }
+  .sifu-impact {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse at var(--focus-x) var(--focus-y), #fff3c5ae 0%, #ffa05a47 22%, transparent 62%);
+    box-shadow: inset 0 -3px #ff9a70;
+  }
+
+  .sifu-talisman {
+    --coin-size: clamp(36px, 4.6vw, 66px);
+    --cord-width: clamp(3px, 0.45vw, 6px);
+    position: absolute;
+    z-index: 4;
+    top: 28%;
+    left: max(12vw, calc((100vw - 1110px) / 2));
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .sifu-talisman::before, .sifu-talisman::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    translate: -50% 0;
+  }
+  .sifu-talisman::before {
+    z-index: -1;
+    top: calc(var(--coin-size) * -0.44);
+    bottom: calc(var(--coin-size) * -0.26);
+    width: var(--cord-width);
+    border-radius: 2px;
+    background: repeating-linear-gradient(135deg, #5b100c 0 2px, #c35032 2px 4px, #8f2518 4px 6px);
+  }
+  .sifu-talisman::after {
+    top: calc(var(--coin-size) * -0.78);
+    width: calc(var(--coin-size) * 1.38);
+    height: calc(var(--coin-size) * 0.72);
+    background:
+      repeating-linear-gradient(45deg, #751b12 0 2px, #ca5538 2px 4px) 50% 52% / 29% 32%,
+      radial-gradient(ellipse at 27% 51%, transparent 23%, #c64b31 25% 34%, #68150f 36% 42%, transparent 44%) left center / 54% 68%,
+      radial-gradient(ellipse at 73% 51%, transparent 23%, #c64b31 25% 34%, #68150f 36% 42%, transparent 44%) right center / 54% 68%,
+      radial-gradient(ellipse at center, transparent 22%, #a53323 25% 34%, transparent 38%) center top / 27% 58%;
+    background-repeat: no-repeat;
+  }
+  .sifu-coin, .sifu-coin-slot {
+    display: block;
+    width: var(--coin-size);
+    height: var(--coin-size);
+    border-radius: 50%;
+  }
+  .sifu-coin {
+    position: relative;
+    border: 2px solid #ffcd70;
+    background: radial-gradient(ellipse at 36% 26%, #b97832, #7c461f 65%, #512b18);
+    box-shadow: inset 0 0 0 2px #75441c, inset 0 0 0 3px #c68639, 0 0 11px #e4933f55;
+  }
+  .sifu-talisman > .sifu-coin:nth-child(1) { --coin-inscription: '生'; }
+  .sifu-talisman > .sifu-coin:nth-child(2) { --coin-inscription: '息'; }
+  .sifu-talisman > .sifu-coin:nth-child(3) { --coin-inscription: '氣'; }
+  .sifu-talisman > .sifu-coin:nth-child(4) { --coin-inscription: '命'; }
+  .sifu-coin::before, .sifu-coin::after {
+    content: '';
+    position: absolute;
+  }
+  .sifu-coin::before {
+    inset: 12%;
+    border: 1px solid #f9bd676e;
+    border-radius: 50%;
+  }
+  .sifu-coin::after {
+    content: var(--coin-inscription, '壽');
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #f4bb67;
+    font: 700 calc(var(--coin-size) * 0.48)/1 'Songti SC', SimSun, serif;
+    text-shadow: 1px 1px #4e2818;
+  }
+  .sifu-coin-slot {
+    position: relative;
+    outline: 1px solid #f3c78052;
+    outline-offset: -3px;
+  }
+  .sifu-coin-slot .sifu-coin { position: absolute; inset: 0; }
+  .sifu-coin-spent { border-color: #ffe3ad; box-shadow: inset 0 0 0 3px #a55c288c, 0 0 13px #f8ae5866; }
+  .sifu-coin-shard { opacity: 0; visibility: hidden; }
+  .sifu-coin-left { clip-path: polygon(0 0, 37% 0, 48% 34%, 40% 56%, 51% 70%, 42% 100%, 0 100%); }
+  .sifu-coin-top { clip-path: polygon(37% 0, 100% 0, 100% 28%, 76% 39%, 62% 33%, 40% 56%, 48% 34%); }
+  .sifu-coin-right { clip-path: polygon(100% 28%, 100% 100%, 42% 100%, 51% 70%, 40% 56%, 62% 33%, 76% 39%); }
+
+  .game-atmosphere { opacity: 0.34; }
+  .plague-ash { position: absolute; inset: 0; }
+  .plague-ash span {
+    position: absolute;
+    bottom: -5%;
+    left: var(--ash-x);
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #ed9c57;
+    box-shadow: 0 0 6px #df3e2c;
+    animation: sifu-dust var(--ash-time) var(--ash-delay) linear infinite;
+  }
+  .plague-ash span:nth-child(3n) { width: 2px; height: 2px; }
+
+  .game-journal h2, .cast-copy h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    text-transform: uppercase;
+  }
+  .journal-backdrop { opacity: 0.16; }
+  .gallery-frame { border: 1px solid #6b392c; }
+  .gallery-frame figure img { object-position: center 32%; }
+  .gallery-frame figure::after { inset: 35% 0 0; background: linear-gradient(transparent, #170908 98%); }
+  .gallery-frame figcaption strong { text-transform: uppercase; }
+  .log-sections { background: #f1dfc4a3; }
+
+  .cast-section {
+    --canvas: #21100e;
+    --paper: #fff2df;
+    --muted: #e2c3ae;
+    --accent: #ff9d77;
+    --line: #f3c2ac4d;
+    color: var(--paper);
+    background: var(--canvas);
+  }
+  .cast-section::before {
+    background: linear-gradient(90deg, #21100e 2%, #21100ef2 30%, #38191074 66%, #21100e17),
+      linear-gradient(0deg, #21100e, transparent 45%);
+  }
+  .cast-art { width: min(64%, 1130px); mask-image: linear-gradient(90deg, transparent 1%, #000 32%); }
+  .plane-cast-portrait img {
+    object-position: 50% 38%;
+    mask-image: linear-gradient(#000 58%, transparent 100%);
+  }
+  .cast-yang .plane-cast-portrait img { object-position: 43% 25%; }
+  .cast-sean .plane-cast-portrait img { object-position: 58% 40%; }
+  .cast-kuroki .plane-cast-portrait img { object-position: 50% 17%; }
+
+  @media (max-width: 660px) {
+    --focus-x: 48%;
+    --focus-y: 24%;
+
+    .plane-environment { inset: -4% -17%; }
+    .plane-environment img { object-position: 72% 32%; }
+    .plane-subject {
+      top: clamp(20px, 8svh, 75px);
+      right: 1%;
+      bottom: auto;
+      width: min(96vw, 53svh);
+    }
+    .plane-subject img { mask-image: linear-gradient(#000 68%, transparent 100%); }
+    .hero-fade {
+      background: linear-gradient(0deg, #180b0a 5%, #180b0ae8 25%, #180b0a52 53%, transparent 76%);
+    }
+    .hero-copy { padding-block: 282px clamp(42px, 8svh, 64px); }
+    .hero-copy .hero-title-artwork { width: min(87vw, 365px); margin-left: -4.8%; }
+    .hero-meta { max-width: 37ch; }
+    .sifu-talisman { top: 31%; left: 11%; }
+    .gallery-frame figure img { object-position: 56% 40%; }
+    .cast-section::before { background: linear-gradient(#21100ef5, #38191070 54%, #21100e 94%); }
+    .cast-art { width: calc(100% + 36px); height: clamp(210px, 63vw, 370px); mask-image: none; }
+    .plane-cast-portrait img { mask-image: linear-gradient(transparent, #000 7%, #000 73%, transparent); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .plague-ash span { animation: none; }
+    .sifu-focus-mark, .sifu-impact, .sifu-talisman { display: none; }
+  }
+}
+
+@keyframes sifu-dust {
+  0% { transform: translate(0, 0); opacity: 0; }
+  20%, 72% { opacity: 0.88; }
+  100% { transform: translate(13vw, -104dvh); opacity: 0; }
+}

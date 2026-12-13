@@ -1,0 +1,143 @@
+[data-game='the-witcher-3-wild-hunt'] {
+  --hero-title-width: 560px;
+  --witcher-serif: 'Palatino Linotype', Palatino, Georgia, serif;
+
+  .hero-surface { background: #101715; }
+  .plane-environment img { object-position: 55% 46%; filter: saturate(0.72); }
+  .atmosphere-witcher-ash {
+    inset: 0;
+    background: linear-gradient(120deg, #101d20a0, transparent 72%),
+      radial-gradient(ellipse at 87% 92%, #b646285e, transparent 58%);
+  }
+  .hero-fade {
+    background: linear-gradient(90deg, #0d1618f0 0%, #101818d9 24%, #10171549 55%, transparent 77%),
+      linear-gradient(0deg, #101715 0%, transparent 36%);
+  }
+  .plane-subject {
+    width: min(54vw, 72svh, 840px);
+    right: max(3vw, calc((100vw - 1380px) / 2));
+    bottom: -3%;
+    filter: drop-shadow(-18px 14px 32px #10161195);
+  }
+  .plane-subject img {
+    mask-image: linear-gradient(#000 79%, #000e 90%, transparent 100%);
+  }
+  .hero-copy .hero-title-artwork { margin: 0 0 25px; }
+  .hero-tagline { max-width: 34ch; line-height: 1.42; color: #fff2db; }
+  .hero-meta { max-width: 42ch; color: #d9d8c9; }
+  .hero-trailer {
+    border-color: #dfb47794;
+    background: #121d1be6;
+  }
+
+  .quen-shield {
+    position: absolute;
+    z-index: 1;
+    inset: 2% 0 4% auto;
+    width: min(60%, 900px);
+    opacity: 0;
+    pointer-events: none;
+    color: #ffe6a3;
+  }
+  .quen-shield span { position: absolute; display: block; }
+  .quen-shell, .quen-core, .quen-wave { inset: 0; border-radius: 50%; }
+  .quen-shell {
+    inset: 2% 5%;
+    border: 2px solid #ffdb98eb;
+    border-right-width: 3px;
+    box-shadow: 0 0 12px #622e11ae, 0 0 34px #f7a8448c, inset 0 0 45px #ffd37b46;
+    transform: rotate(-15deg);
+  }
+  .quen-core {
+    opacity: 0;
+    background: radial-gradient(ellipse, transparent 34%, #ec97133b 61%, #ffcf6e8a 71%, transparent 74%);
+  }
+  .quen-wave { border: 3px solid #ffe4a2; box-shadow: 0 0 16px #c47133; opacity: 0; }
+  .quen-cracks {
+    inset: 0;
+    opacity: 0;
+    mask-image: radial-gradient(ellipse, transparent 38%, #000 64%, transparent 73%);
+    background: repeating-conic-gradient(from 22deg, transparent 0 41deg, #ffda955b 41.3deg 41.55deg, transparent 42deg 61deg);
+  }
+  .quen-fragment {
+    width: 22%;
+    aspect-ratio: 1;
+    opacity: 0;
+    background: linear-gradient(31deg, #ff982037, #ffde983d 57%, #ffe6a9 59%, transparent 63%);
+    clip-path: polygon(0 41%, 57% 0, 100% 4%, 74% 59%, 24% 99%);
+  }
+  .quen-fragment-top { top: 5%; left: 28%; rotate: 68deg; }
+  .quen-fragment-right { top: 24%; right: 4%; rotate: 113deg; }
+  .quen-fragment-low { bottom: 3%; right: 20%; rotate: 179deg; }
+  .quen-fragment-left { top: 49%; left: 0; rotate: -37deg; }
+
+  .game-atmosphere { opacity: 0.59; }
+  .plague-ash { position: absolute; inset: 0; }
+  .plague-ash span {
+    position: absolute;
+    top: -8px;
+    left: var(--ash-x);
+    width: 2px;
+    height: 5px;
+    border-radius: 50%;
+    background: #ddd1b1;
+    box-shadow: 0 0 6px #e0af6eaa;
+    animation: witcher-ashfall var(--ash-time) var(--ash-delay) linear infinite;
+  }
+  .plague-ash span:nth-child(3n) { width: 3px; height: 3px; background: #e0af6e; }
+
+  .game-journal h2, .cast-copy h3 {
+    font-family: var(--witcher-serif);
+    letter-spacing: -0.038em;
+  }
+  .gallery-frame {
+    border-color: #cea46e87;
+    outline: 1px solid var(--line);
+    outline-offset: 5px;
+  }
+  .gallery-frame figure::after { inset: 31% 0 0; background: linear-gradient(transparent, #0d1511f4); }
+  .gallery-frame figcaption strong { font: 400 clamp(30px, 4vw, 51px)/1 var(--witcher-serif); }
+  .gallery-controls { margin-top: 9px; }
+  .journal-backdrop { mix-blend-mode: normal; opacity: 0.31; }
+  .journal-backdrop-end { opacity: 0.24; }
+
+  .cast-section::before {
+    background: linear-gradient(90deg, #101715 6%, #101715e8 28%, #10171555 65%, transparent 93%),
+      linear-gradient(0deg, #101715 0%, transparent 47%);
+  }
+  .cast-art {
+    inset-block: 5% 0;
+    width: min(75%, 1400px);
+    mask-image: linear-gradient(90deg, transparent 3%, #000 40%);
+  }
+  .plane-cast-portrait img {
+    object-position: center 36%;
+    mask-image: linear-gradient(0deg, transparent, #000 27%, #000 88%, transparent);
+    filter: none;
+  }
+  .cast-yennefer .plane-cast-portrait img { object-position: center top; }
+  .cast-ciri .plane-cast-portrait img { object-position: 68% 38%; }
+  .log-sections { background: #19231de3; }
+
+  @media (max-width: 660px) {
+    .plane-environment img { object-position: 57% top; }
+    .plane-subject { width: min(99vw, 51svh); top: 5%; right: 0; bottom: auto; }
+    .hero-fade { background: linear-gradient(0deg, #101715 16%, #101715f4 36%, #10171515 76%, transparent); }
+    .hero-copy { padding-block: 290px 53px; }
+    .hero-copy .hero-title-artwork { width: min(100%, 350px); margin-bottom: 18px; }
+    .quen-shield { inset: 2% -4% auto; width: auto; height: 62%; }
+    .cast-section::before { background: linear-gradient(#101715 4%, transparent 50%, #101715 96%); }
+    .cast-art { width: calc(100% + 36px); mask-image: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .quen-shield, .plague-ash { display: none; }
+    .plague-ash span { animation: none; }
+  }
+}
+
+@keyframes witcher-ashfall {
+  0% { transform: translate3d(3vw, -8vh, 0) rotate(12deg); opacity: 0; }
+  27%, 65% { opacity: 0.85; }
+  100% { transform: translate3d(-24vw, 105vh, 0) rotate(-40deg); opacity: 0; }
+}

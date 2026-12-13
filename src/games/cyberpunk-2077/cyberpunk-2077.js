@@ -1,0 +1,133 @@
+const id = 'cyberpunk-2077';
+const media = `/${id}`;
+const official = 'https://www.cyberpunk.net/us/en/cyberpunk-2077';
+
+export const cyberpunk2077 = {
+  id,
+  title: 'Cyberpunk 2077',
+  titleArtwork: {
+    src: `${media}/title.webp`,
+    width: 1079,
+    height: 336,
+    source: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/logo_2x.png',
+  },
+  originalTitle: 'サイバーパンク2077',
+  originalTitleLang: 'ja',
+  studio: 'CD PROJEKT RED',
+  genre: 'Open-world action RPG',
+  release: 'December 10, 2020',
+  platforms: 'PC · PS5 · Xbox Series X|S · PS4 · Xbox One',
+  tagline: 'A botched heist wires a dead rockerboy’s engram into your skull. Survive Night City before the Relic overwrites you.',
+  theme: {
+    '--canvas': '#08090f',
+    '--surface': '#111420',
+    '--paper': '#f2f5fa',
+    '--muted': '#9ea8bd',
+    '--accent': '#fcee0a',
+    '--ink': '#090b10',
+  },
+  scene: {
+    atmosphere: 'night-city',
+    effect: 'relic-breach',
+    layers: [
+      { role: 'environment', src: `${media}/environment.webp`, depth: 8 },
+      { role: 'subject', src: `${media}/subject.webp`, depth: 37 },
+    ],
+  },
+  journal: {
+    backdrop: `${media}/journal.webp`,
+    artwork: 'https://cyberpunk.fandom.com/wiki/File:Mark-foreman-mark-foreman-cyberpunk2077-arasaka-2020-soulkiller-17.jpg',
+    credit: 'Arasaka Tower environment art by Mark Foreman · CD PROJEKT RED',
+    theme: {
+      '--canvas': '#08090f',
+      '--surface': '#10131f',
+      '--paper': '#f2f5fa',
+      '--muted': '#9ca6bc',
+      '--accent': '#00e5ff',
+      '--line': '#00e5ff2e',
+    },
+  },
+  overview: {
+    title: 'Welcome to Night City',
+    description: 'Power, glamour, and body modification rule a megacity where corporations own the skyline and mercenaries hustle in the rain below. Every district shifts the rules, from Japantown’s neon alleys to the sun-bleached Badlands beyond the border wall.',
+  },
+  gallery: [
+    {
+      title: 'City of Dreams',
+      description: 'Corp towers cast cold shadows over Kabuki’s elevated walkways while street racers cut beneath the megabuildings.',
+      src: `${media}/world-01.webp`,
+      alt: 'V stands beside a Yaiba Kusanagi motorcycle overlooking the sunlit towers of Night City',
+    },
+    {
+      title: 'Japantown after dark',
+      description: 'Paper lanterns, wet asphalt, and stacked holograms reflect every headlight down Tyger Claws territory.',
+      src: `${media}/world-02.webp`,
+      alt: 'A Quadra muscle car drifts down a rain-slicked Japantown street lit by neon signs',
+    },
+    {
+      title: 'The Badlands',
+      description: 'Beyond Night City’s border wall, nomad convoys cross sun-bleached highways patrolled by corporate gunships.',
+      src: `${media}/world-03.webp`,
+      alt: 'A heavy gunship sweeps low over a desert highway and dilapidated gas station outside Night City',
+    },
+    {
+      title: 'Street combat',
+      description: 'Smart weapons, Mantis Blades, and quickhacks let every skirmish turn from stealth breach into close-quarters chaos.',
+      src: `${media}/world-04.webp`,
+      alt: 'First-person shootout inside a sunny Pacifica courtyard against an enemy wielding a katana',
+    },
+    {
+      title: 'Chrome and ripperdocs',
+      description: 'From Maelstrom’s optical implants to Militech combat drones, every alley runs on stolen hardware and black-market chrome.',
+      src: `${media}/world-05.webp`,
+      alt: 'A heavily augmented Maelstrom ganger examines a Flathead spiderbot inside a dim workshop',
+    },
+    {
+      title: 'Highway pursuits',
+      description: 'High-speed ambushes across Night City’s overpasses force gunfights straight through shattered windshields.',
+      src: `${media}/world-06.webp`,
+      alt: 'A cybernetic assassin lunges across the hood of a speeding car during a highway chase',
+    },
+  ],
+  castTitle: 'Legends of Night City',
+  cast: [
+    {
+      id: 'v',
+      name: 'V',
+      role: 'Mercenary running out of time',
+      description: 'After the Konpeki Plaza heist goes sideways, V slots the experimental Relic biochip and wakes up with days to rewrite their own fate.',
+      portrait: `${media}/v.webp`,
+      source: 'https://www.cyberpunk.net/us/en/cyberpunk-2077',
+    },
+    {
+      id: 'adam-smasher',
+      name: 'Adam Smasher',
+      role: 'Arasaka’s full-borg enforcer',
+      description: 'More machine than man, Smasher guards Arasaka’s inner circle with cold brutality and turns every meeting into an execution.',
+      portrait: `${media}/adam-smasher.webp`,
+      source: 'https://cyberpunk.fandom.com/wiki/Adam_Smasher',
+      sourceLabel: 'Cutscene frame',
+    },
+    {
+      id: 'johnny-silverhand',
+      name: 'Johnny Silverhand',
+      role: 'Rockerboy engram on the Relic',
+      description: 'A dead Samurai frontman trapped inside V’s neural port, swinging between bitter cynicism and unfinished war against Arasaka.',
+      portrait: `${media}/johnny-silverhand.webp`,
+      source: 'https://cyberpunk.fandom.com/wiki/Johnny_Silverhand',
+      sourceLabel: 'Trailer frame',
+    },
+    {
+      id: 'panam-palmer',
+      name: 'Panam Palmer',
+      role: 'Aldecaldos nomad and ally',
+      description: 'Fiercely loyal to her family and deadly with a precision rifle, Panam offers V a way out of Night City’s corporate meatgrinder.',
+      portrait: `${media}/panam-palmer.webp`,
+      source: 'https://cyberpunk.fandom.com/wiki/Panam_Palmer',
+      sourceLabel: 'Character frame',
+    },
+  ],
+  trailer: 'https://www.youtube.com/watch?v=UnA7tepsc7s',
+  official,
+  artwork: official,
+};

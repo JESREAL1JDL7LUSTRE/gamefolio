@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gamefolio Game Page"
+  short_description: "Build and tune game-specific Gamefolio pages"
+  default_prompt: "Use $gamefolio-game-page to build or refine a Gamefolio entry and verify its hero loading and scroll performance."

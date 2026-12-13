@@ -1,0 +1,205 @@
+[data-game='batman-arkham-knight'] {
+  --hero-title-width: 610px;
+  .experience-hero {
+    --signal-x: 51%;
+    --signal-top: 6%;
+    --signal-light: 0;
+    --signal-reveal: 0%;
+    --signal-left: calc(109% - var(--signal-reveal));
+    --signal-right: calc(126% - var(--signal-reveal));
+  }
+
+  .hero-surface {
+    background: var(--canvas);
+    border: 0;
+    clip-path: polygon(0 0, 100% 0, 100% var(--signal-right), 0 var(--signal-left));
+  }
+
+  .atmosphere-gotham-rain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: var(--signal-light);
+    background: linear-gradient(0deg, transparent 6%, #d9edff28 32%, #b3d9ff63 68%, transparent 95%);
+    clip-path: polygon(77% 102%, calc(var(--signal-x) + 13%) calc(var(--signal-top) + 4%),
+      calc(var(--signal-x) - 13%) calc(var(--signal-top) + 8%));
+    mix-blend-mode: screen;
+    pointer-events: none;
+  }
+
+  .experience-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    clip-path: polygon(0 calc(var(--signal-left) - 3px), 100% calc(var(--signal-right) - 3px),
+      100% var(--signal-right), 0 var(--signal-left));
+    background: linear-gradient(90deg, #c3eaff20, #d3ecff 48%, #f4cf9850);
+    opacity: var(--signal-light);
+    pointer-events: none;
+  }
+
+  .plane-environment img {
+    object-position: 47% 51%;
+    opacity: 1;
+    filter: brightness(0.82) saturate(0.92);
+  }
+
+  .plane-middle {
+    inset: var(--signal-top) auto auto var(--signal-x);
+    width: clamp(190px, 30vw, 475px);
+    height: auto;
+    translate: -50% 0;
+    opacity: 0.8;
+    mask-image: none;
+    filter: drop-shadow(0 0 25px #9de1f74d);
+  }
+
+  .plane-middle img {
+    object-position: center;
+    height: auto;
+    filter: saturate(0.53);
+  }
+
+  .atmosphere-gotham-rain {
+    inset: 0;
+    background: radial-gradient(ellipse 56% 58% at 74% 37%, #9cd5ef20, transparent 76%);
+    filter: blur(9px);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas), #111b2991 21%, transparent 48%),
+      linear-gradient(92deg, #10161ff2 3%, #111823b5 26%, #121b262c 52%, transparent 72%);
+  }
+
+  .plane-subject {
+    inset: auto 1% -9% auto;
+    width: min(61vw, 103svh, 930px);
+    filter: drop-shadow(-20px 14px 30px #03080ea6);
+  }
+
+  .plane-subject img { mask-image: linear-gradient(#000 71%, #000e 82%, transparent); }
+
+  .gotham-glide {
+    position: absolute;
+    z-index: 2;
+    width: min(83vw, 1380px);
+    top: 12%;
+    left: 8%;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    filter: drop-shadow(0 26px 24px #070d19c9);
+  }
+
+  .hero-copy {
+    position: relative;
+    z-index: 3;
+  }
+
+  .hero-tagline { max-width: 38ch; }
+  .hero-meta { color: var(--muted); }
+  .hero-trailer {
+    border-color: #bad7ec70;
+    background: #111a24df;
+  }
+
+  .gotham-rain {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: clip;
+  }
+
+  .hero-surface > .gotham-rain { z-index: 3; }
+  .gotham-rain span {
+    position: absolute;
+    top: -12%;
+    left: var(--rain-x);
+    height: clamp(13px, 4svh, 37px);
+    width: 1px;
+    background: linear-gradient(transparent, #c5e1fdad);
+    animation: gotham-rain-fall var(--rain-time) var(--rain-delay) linear infinite;
+  }
+
+  .gotham-rain-front span:nth-child(4n) {
+    height: clamp(30px, 7svh, 62px);
+    background: linear-gradient(transparent, #dec491a8);
+  }
+
+  .gotham-rain-back { opacity: 0.43; }
+  .game-atmosphere { opacity: 0.27; }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-cyberpunk), var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.045em;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  .gallery-frame { aspect-ratio: 2.17; }
+  .gallery-frame img { object-position: center 45%; }
+  .gallery-frame figcaption strong { text-transform: uppercase; }
+  .journal-backdrop {
+    opacity: 0.39;
+    object-position: center 63%;
+    mix-blend-mode: luminosity;
+  }
+
+  .journal-backdrop-end { opacity: 0.28; }
+  .cast-art { width: min(72%, 1390px); }
+  .plane-cast-landscape img { opacity: 0.54; }
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas) 4%, #14191fe8 27%, #14191f5c 63%, transparent),
+      linear-gradient(0deg, var(--canvas), transparent 43%);
+  }
+
+  .plane-cast-portrait img {
+    object-position: center 42%;
+    mask-image: linear-gradient(90deg, transparent 2%, #000 39%),
+      linear-gradient(transparent, #000 11%, #000 78%, transparent);
+  }
+
+  .cast-batman .plane-cast-portrait img { object-position: 55% 30%; }
+  .cast-nightwing .plane-cast-portrait img { object-position: 37% 27%; }
+  .log-sections { background: #151d27d6; }
+
+  @media (max-width: 990px) {
+    .plane-subject { right: -7%; }
+  }
+
+  @media (max-width: 660px) {
+    .experience-hero { --signal-top: 4%; --signal-x: 34%; }
+    .plane-environment img { object-position: 43% center; }
+    .plane-middle { width: clamp(146px, 47vw, 245px); }
+    .scene-subject { z-index: -2; }
+    .plane-subject {
+      inset: 11% -7% auto auto;
+      width: min(113%, 58svh, 515px);
+    }
+
+    .plane-subject img { mask-image: linear-gradient(#000 60%, transparent 100%); }
+    .hero-fade { background: linear-gradient(0deg, var(--canvas) 9%, #10161dee 27%, #10161d98 44%, transparent 74%); }
+    .gotham-glide { width: 119%; left: -10%; top: 26%; }
+    .hero-copy { padding-block: clamp(250px, calc(100svh - 380px), 435px) clamp(36px, 8svh, 72px); }
+    .hero-meta { font-size: 11px; }
+    .cast-art { width: calc(100% + 36px); }
+    .cast-section::before { background: linear-gradient(var(--canvas), #14191f53 40%, var(--canvas) 92%); }
+    .plane-cast-portrait img { mask-image: linear-gradient(transparent, #000 10%, #000 78%, transparent); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-surface { clip-path: none; }
+    .atmosphere-gotham-rain::after, .experience-hero::after, .gotham-glide, .gotham-rain { display: none; }
+  }
+}
+
+@keyframes gotham-rain-fall {
+  from { transform: translate3d(0, 0, 0) rotate(16deg); }
+  to { transform: translate3d(-25svh, 125svh, 0) rotate(16deg); }
+}

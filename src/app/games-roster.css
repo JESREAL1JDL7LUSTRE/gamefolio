@@ -1,0 +1,461 @@
+.site-topbar {
+  position: relative;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 22px 16px;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.site-nav a {
+  padding: 8px 14px;
+  font: 600 13px/1 var(--font-body);
+  letter-spacing: 0.04em;
+  color: #b7bab1;
+  border: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+}
+
+.site-nav a:hover {
+  color: #f4efe6;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.site-nav a[aria-current='page'] {
+  color: #f4efe6;
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- /games Roster Page ---------- */
+
+.roster-shell {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: #090b10;
+  color: #f2ede4;
+  font-family: var(--font-body);
+  overflow-x: clip;
+}
+
+.roster-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.roster-ambient-img {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  object-fit: cover;
+  filter: saturate(0.9) contrast(1.05) blur(3px);
+}
+
+.roster-ambient-wash {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 68% 54% at 50% 42%, color-mix(in srgb, var(--roster-accent) 18%, transparent), transparent 72%),
+    linear-gradient(180deg, #090b10ea 0%, #090b10a8 44%, #090b10f6 100%);
+  transition: background 0.35s ease;
+}
+
+.roster-main {
+  position: relative;
+  z-index: 2;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: clamp(18px, 3vw, 34px);
+  padding-bottom: clamp(32px, 5vw, 56px);
+}
+
+.roster-header {
+  position: relative;
+  z-index: 36;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px 28px;
+}
+
+.roster-search {
+  position: relative;
+  width: min(100%, 420px);
+  color-scheme: dark;
+}
+
+.roster-search svg {
+  position: absolute;
+  inset: 50% auto auto 14px;
+  transform: translateY(-50%);
+  color: #b8bdc7;
+  pointer-events: none;
+}
+
+.roster-search input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px 10px 42px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(14, 17, 24, 0.88);
+  color: inherit;
+  font: 500 16px/1.4 var(--font-body);
+}
+
+.roster-search input::placeholder,
+.roster-empty {
+  color: #b8bdc7;
+}
+
+.roster-search input:focus-visible {
+  outline: 2px solid var(--roster-accent);
+  outline-offset: 2px;
+}
+
+.roster-empty {
+  margin: 0;
+  text-align: center;
+}
+
+.roster-empty:not(:empty) {
+  margin-top: 36px;
+}
+
+.roster-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roster-filter-btn {
+  min-height: 40px;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(14, 17, 24, 0.72);
+  color: #b8bdc7;
+  font: 600 12px/1 var(--font-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.roster-filter-btn:hover {
+  color: #fff;
+  border-color: var(--roster-accent);
+}
+
+.roster-filter-btn[aria-pressed='true'] {
+  background: var(--roster-accent);
+  border-color: var(--roster-accent);
+  color: #090b10;
+}
+
+/* ---------- Breakout Grid & Cards ---------- */
+
+.roster-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(28px, 3.2vw, 44px) clamp(16px, 2vw, 24px);
+  padding-top: clamp(72px, 8vw, 108px);
+  padding-bottom: clamp(22px, 3vw, 36px);
+  overflow: visible;
+}
+
+.roster-card {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 205px;
+  max-width: 254px;
+  min-width: 190px;
+  height: clamp(325px, 31vw, 395px);
+  overflow: visible;
+  perspective: 900px;
+  transition: z-index 0s linear 0.15s;
+}
+
+.roster-card[data-active='true'] {
+  z-index: 35;
+  transition: z-index 0s;
+}
+
+.roster-card-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline-offset: 8px;
+}
+
+/* Offset luminous hero backplate (Marvel Rivals signature accent pop) */
+.roster-card-accent {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(155deg, var(--card-accent), var(--card-secondary));
+  clip-path: polygon(0% 3.5%, 100% 0%, 100% 96.5%, 0% 100%);
+  opacity: 0;
+  transform: translate(0, 0) scale(0.97);
+  filter: drop-shadow(0 0 18px color-mix(in srgb, var(--card-accent) 65%, transparent));
+  transition: opacity 0.24s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.roster-card[data-active='true'] .roster-card-accent {
+  opacity: 1;
+  transform: translate(9px, 9px) scale(1.02);
+}
+
+/* Inner clipped slant world frame */
+.roster-card-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  background: #141822;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  clip-path: polygon(0% 3.5%, 100% 0%, 100% 96.5%, 0% 100%);
+}
+
+.roster-card-frame::before,
+.roster-card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.roster-card-frame::before {
+  box-shadow: inset 0 0 38px color-mix(in srgb, var(--card-accent) 34%, transparent);
+  transition: opacity 0.3s ease;
+}
+
+.roster-card-link::after {
+  z-index: 1;
+  border: 1px solid var(--card-accent);
+  clip-path: polygon(0% 3.5%, 100% 0%, 100% 96.5%, 0% 100%);
+  transition: opacity 0.24s ease;
+}
+
+.roster-card[data-active='true'] .roster-card-frame::before,
+.roster-card[data-active='true'] .roster-card-link::after {
+  opacity: 1;
+}
+
+.roster-card-bg {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+.roster-card-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.86) brightness(0.76);
+}
+
+.roster-card[data-active='true'] .roster-card-bg {
+  transform: scale(1.1);
+}
+
+.roster-card[data-active='true'] .roster-card-bg img {
+  filter: saturate(1.15) brightness(0.94);
+}
+
+/* Comic / anime kinetic energy speed-lines on active card */
+.roster-card-speedlines {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  opacity: 0;
+  background: repeating-linear-gradient(
+    -26deg,
+    transparent 0 14px,
+    color-mix(in srgb, var(--card-accent) 26%, transparent) 14px 16px,
+    transparent 16px 34px,
+    rgba(255, 255, 255, 0.1) 34px 35px
+  );
+  transition: opacity 0.25s ease;
+}
+
+.roster-card[data-active='true'] .roster-card-speedlines {
+  opacity: 0.72;
+  animation: roster-speed-scroll 0.9s linear infinite;
+}
+
+@keyframes roster-speed-scroll {
+  from { transform: translate3d(-18px, 10px, 0); }
+  to { transform: translate3d(18px, -10px, 0); }
+}
+
+.roster-card-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(10, 12, 18, 0.12) 0%, rgba(10, 12, 18, 0.36) 54%, rgba(8, 10, 15, 0.94) 92%);
+}
+
+/* Topmost nameplate layer (never obscured by hero cutouts) */
+.roster-card-nameplate-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  pointer-events: none;
+  clip-path: polygon(0% 3.5%, 100% 0%, 100% 96.5%, 0% 100%);
+}
+
+.roster-card-nameplate {
+  display: grid;
+  gap: 2px;
+  padding: 28px 14px 18px;
+  background: linear-gradient(180deg, transparent 0%, rgba(7, 9, 14, 0.92) 42%, rgba(7, 9, 14, 0.98) 100%);
+}
+
+.roster-card-category {
+  font: 700 10px/1.2 var(--font-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--card-accent);
+}
+
+.roster-card-title {
+  font: 800 clamp(17px, 1.55vw, 22px)/1.02 var(--font-display);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: #f8f4ec;
+}
+
+.roster-card-hero-name {
+  font: 500 12px/1.3 var(--font-body);
+  color: #aeb5c2;
+}
+
+/* ---------- Breakout Protagonist Layer ---------- */
+
+.roster-card-hero {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  /* Idle clips tightly to slanted card edges; active unclips upward/outward */
+  clip-path: polygon(0% 3.5%, 100% 0%, 100% 96.5%, 0% 100%);
+  transition: clip-path 0.08s ease;
+}
+
+.roster-card[data-active='true'] .roster-card-hero {
+  clip-path: polygon(-100% -100%, 200% -100%, 200% 104%, -100% 104%);
+}
+
+.roster-card-aura {
+  position: absolute;
+  inset: 10% -18% 8%;
+  opacity: 0;
+  background: radial-gradient(
+    ellipse 62% 58% at 50% 48%,
+    color-mix(in srgb, var(--card-accent) 62%, transparent),
+    color-mix(in srgb, var(--card-secondary) 28%, transparent) 52%,
+    transparent 74%
+  );
+  filter: blur(18px);
+  transform: scale(0.84);
+  transition: opacity 0.28s ease, transform 0.35s ease;
+}
+
+.roster-card[data-active='true'] .roster-card-aura {
+  opacity: 0.92;
+  transform: scale(1.12);
+}
+
+.hero-cutout-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: center bottom;
+}
+
+.hero-cutout-slot {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-cutout-static {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.72));
+  transition: opacity 0.34s ease;
+}
+
+.hero-cutout-static[data-pose='action'] {
+  filter:
+    drop-shadow(0 0 12px color-mix(in srgb, var(--card-accent) 70%, transparent))
+    drop-shadow(0 18px 26px rgba(0, 0, 0, 0.84));
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+}
+
+/* ---------- Responsive & Reduced Motion ---------- */
+
+@media (max-width: 960px) {
+  .roster-card {
+    flex: 1 1 210px;
+    max-width: 270px;
+    height: 335px;
+  }
+}
+
+@media (max-width: 660px) {
+  .roster-grid {
+    gap: 28px 14px;
+    padding-top: 42px;
+  }
+  .roster-card {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 152px;
+    max-width: 210px;
+    height: 272px;
+  }
+  .roster-card-title { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .roster-card[data-active='true'] .roster-card-speedlines {
+    animation: none;
+  }
+  .roster-card-accent,
+  .roster-card-bg,
+  .roster-card-aura {
+    transition: none;
+  }
+}

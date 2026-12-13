@@ -1,0 +1,133 @@
+const id = 'god-of-war-ragnarok';
+const media = `/${id}`;
+const official = 'https://www.playstation.com/en-us/games/god-of-war-ragnarok/';
+
+export const godOfWarRagnarok = {
+  id,
+  title: 'God of War Ragnarök',
+  titleArtwork: {
+    src: `${media}/title.webp`,
+    width: 1287,
+    height: 353,
+    source: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/logo_2x.png',
+  },
+  originalTitle: 'ᚱᚨᚷᚾᚨᚱᛟᚲ',
+  originalTitleLang: 'non-Runr',
+  studio: 'Santa Monica Studio',
+  genre: 'Action-adventure',
+  release: 'November 9, 2022',
+  platforms: 'PS4 · PS5 · PC',
+  tagline: 'Fimbulwinter settles across the Nine Realms as Kratos and Atreus search for answers before war begins.',
+  theme: {
+    '--canvas': '#0b1219',
+    '--surface': '#13202d',
+    '--paper': '#eef4f8',
+    '--muted': '#a3b8c9',
+    '--accent': '#7cd1f5',
+    '--ink': '#09121a',
+  },
+  scene: {
+    atmosphere: 'fimbulwinter',
+    effect: 'fimbulwinter-rift',
+    layers: [
+      { role: 'environment', src: `${media}/environment.webp`, depth: 8 },
+      { role: 'subject', src: `${media}/subject.webp`, depth: 37 },
+    ],
+  },
+  journal: {
+    backdrop: `${media}/journal.webp`,
+    artwork: 'https://godofwar.fandom.com/wiki/File:Timo-pihlajamaki-asgard-city02.jpg',
+    credit: 'Asgard wall environment art by Timo Pihlajamaki, Jon Arellano & Sorin Lupu · Santa Monica Studio',
+    theme: {
+      '--canvas': '#0b1219',
+      '--surface': '#13202d',
+      '--paper': '#ebf2f7',
+      '--muted': '#9cb2c5',
+      '--accent': '#7cd1f5',
+      '--line': '#9ac8e433',
+    },
+  },
+  overview: {
+    title: 'Across the Nine Realms',
+    description: 'Three years into Fimbulwinter, snow buries Midgard and old alliances fracture. Kratos wants to keep Atreus alive; Atreus wants to know what Loki is meant to become. Together they open mystic gateways across dwarven mines, Vanir jungles, and storm-lashed deserts.',
+  },
+  gallery: [
+    {
+      title: 'Midgard under Fimbulwinter',
+      description: 'Wolves pull Kratos and Atreus across the frozen Lake of Nine while frost seals old shorelines in ice.',
+      src: `${media}/world-01.webp`,
+      alt: 'Kratos and Atreus ride a wolf-drawn sled across the frozen Lake of Nine toward ruined bridges',
+    },
+    {
+      title: 'Svartalfheim',
+      description: 'Waterwheels, aqueducts, and mountain foundries turn the dwarven realm into a clockwork frontier.',
+      src: `${media}/world-02.webp`,
+      alt: 'Kratos and Atreus overlook massive wooden waterwheels and stone aqueducts in Svartalfheim',
+    },
+    {
+      title: 'Vanaheim’s river delta',
+      description: 'Overgrown ruins and sunlit waterfalls conceal shrines, curses, and a Vanir resistance fighting Asgard.',
+      src: `${media}/world-03.webp`,
+      alt: 'Kratos rows a wooden boat past mossy cliffs and waterfalls in Vanaheim',
+    },
+    {
+      title: 'The Barrens of Alfheim',
+      description: 'Beneath a cobalt night sky, sandstorms sweep across fossilized sands where ancient Hafgufa drift overhead.',
+      src: `${media}/world-04.webp`,
+      alt: 'Kratos and Atreus look toward a glowing jellyfish-like Hafgufa drifting over desert bones in Alfheim',
+    },
+    {
+      title: 'Niflheim’s frozen vaults',
+      description: 'Emerald stalactites and bitter mist surround the training grounds and ravens gathered by Odin.',
+      src: `${media}/world-05.webp`,
+      alt: 'Atreus stands beneath towering green ice formations inside a misty cavern in Niflheim',
+    },
+    {
+      title: 'Frost and flame',
+      description: 'Swapping between the frost-charged Leviathan Axe and the Blades of Chaos lets Kratos freeze, shatter, and control every clash.',
+      src: `${media}/world-06.webp`,
+      alt: 'Kratos raises the glowing frost-covered Leviathan Axe against a Light Elf warrior',
+    },
+  ],
+  castTitle: 'Gods of the Nine Realms',
+  cast: [
+    {
+      id: 'kratos',
+      name: 'Kratos',
+      role: 'Spartan warrior and reluctant god',
+      description: 'Haunted by the fate foretold on Jotunheim’s murals, Kratos fights to protect his son without repeating the blood-soaked wars of his past.',
+      portrait: `${media}/kratos.webp`,
+      source: 'https://www.playstation.com/en-us/games/god-of-war-ragnarok/pc/',
+    },
+    {
+      id: 'odin',
+      name: 'Odin',
+      role: 'All-Father of Asgard',
+      description: 'Soft-spoken, relentless, and obsessed with escaping prophecy, Odin arrives at Kratos’s door offering peace while quietly pulling every thread across the realms.',
+      portrait: `${media}/odin.webp`,
+      source: 'https://godofwar.fandom.com/wiki/Odin',
+      sourceLabel: 'Character frame',
+    },
+    {
+      id: 'atreus',
+      name: 'Atreus',
+      role: 'Son of Kratos, known as Loki',
+      description: 'Now on the edge of adulthood, Atreus follows giant prophecies and the fragments of a mysterious mask to uncover who he is beyond his father’s shadow.',
+      portrait: `${media}/atreus.webp`,
+      source: 'https://godofwar.fandom.com/wiki/Atreus',
+      sourceLabel: 'Character frame',
+    },
+    {
+      id: 'freya',
+      name: 'Freya',
+      role: 'Vanir goddess and Valkyrie Queen',
+      description: 'Bound to Midgard by Odin’s curse and consumed by grief for Baldur, Freya hunts Kratos across Fimbulwinter until shared enemies force an uneasy truce.',
+      portrait: `${media}/freya.webp`,
+      source: 'https://godofwar.fandom.com/wiki/Freya',
+      sourceLabel: 'Character frame',
+    },
+  ],
+  trailer: 'https://www.youtube.com/watch?v=hfJ4Km46A-0',
+  official,
+  artwork: 'https://www.playstation.com/en-us/games/god-of-war-ragnarok/pc/',
+};

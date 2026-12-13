@@ -1,0 +1,169 @@
+[data-game='black-myth-wukong'] {
+  --hero-title-width: 620px;
+  --wukong-display: var(--font-elden), Georgia, serif;
+
+  .experience-hero {
+    --fire-x: 70%;
+    --fire-y: 80%;
+  }
+
+  .hero-surface, .fire-ring {
+    --fire-radius: 0vmax;
+    --fire-rx: max(1px, var(--fire-radius));
+    --fire-ry: max(1px, calc(var(--fire-radius) * 0.62));
+    --fire-ellipse: ellipse var(--fire-rx) var(--fire-ry) at var(--fire-x) var(--fire-y);
+  }
+
+  .hero-surface {
+    background: #251b13;
+    border: 0;
+    mask-image: radial-gradient(var(--fire-ellipse), transparent max(0px, calc(100% - 14px)), #000 100%);
+  }
+
+  .plane-environment img {
+    object-position: 50% 42%;
+    filter: saturate(0.9) brightness(1.32);
+  }
+
+  .hero-script {
+    top: 10%;
+    right: 4.5%;
+    color: #e9bd7a;
+    opacity: 0.5;
+    font-family: KaiTi, STKaiti, 'Noto Serif CJK SC', SimSun, serif;
+    font-size: clamp(38px, 4.7vw, 72px);
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-shadow: 0 4px 24px #29170c;
+  }
+
+  .atmosphere-wukong-embers {
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 76% 28%, #e7ba7134, transparent 50%),
+      radial-gradient(ellipse at var(--fire-x) 100%, #ab3e201f, transparent 54%);
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(90deg, #17120ef0 0%, #17120ed4 18%, #17120e48 49%, transparent 72%),
+      linear-gradient(0deg, var(--canvas), #16130f40 29%, transparent 58%);
+  }
+
+  .plane-subject {
+    inset: auto min(9vw, 155px) -9% auto;
+    width: min(51vw, 78svh, 720px);
+    filter: drop-shadow(-9px 13px 15px #0d0a0780);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 70%, #000e 82%, transparent 99%);
+  }
+
+  .hero-copy { position: relative; z-index: 4; }
+  .hero-title-artwork img { filter: brightness(1.23) drop-shadow(0 5px 19px #0c0908); }
+  .hero-tagline {
+    max-width: 31ch;
+    font: 600 clamp(21px, 2.2vw, 34px)/1.1 var(--wukong-display);
+  }
+  .hero-meta { color: var(--muted); }
+  .hero-trailer { border-color: #e8ab6c94; background: #1b140fbb; }
+
+  .fire-ring {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .fire-ring::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: conic-gradient(from 5deg at var(--fire-x) var(--fire-y),
+      #f78a33, #b72a0b 12%, #ffbe65 19%, #d3380c 27%, #ffd184 34%,
+      #9a280e 46%, #ff9d3e 56%, #c73f11 66%, #ffb45a 73%, #a72508 86%, #f78a33);
+    mask-image: radial-gradient(var(--fire-ellipse),
+      transparent calc(100% - 43px), #0004 calc(100% - 13px), #000 100%,
+      #0008 calc(100% + 12px), transparent calc(100% + 55px));
+  }
+
+  .fire-ring canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .sanguine-layer { position: absolute; inset: 0; pointer-events: none; }
+  .hero-surface > .sanguine-layer { z-index: 2; }
+  .scene-scroll .sanguine-layer { opacity: 0.45; }
+  .sanguine-ember {
+    width: 2px;
+    height: 5px;
+    background: #ffd68e;
+    box-shadow: 0 0 8px 1px #ed712d;
+  }
+  .sanguine-ember:nth-child(3n) { background: #da692d; }
+  .game-atmosphere { opacity: 0.5; }
+
+  .journal-backdrop {
+    mix-blend-mode: normal;
+    opacity: 0.42;
+    mask-image: linear-gradient(90deg, #0002, #000 67%), linear-gradient(#000 15%, transparent);
+  }
+  .journal-backdrop-end { mask-image: linear-gradient(transparent, #000 85%); }
+
+  .game-journal h2,
+  .cast-copy h3,
+  .gallery-frame figcaption strong {
+    font-family: var(--wukong-display);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 0.99;
+    text-transform: none;
+  }
+
+  .gallery-frame { border-color: #c4884c7d; }
+  .cast-section { border-block-color: #c4884c63; }
+  .cast-controls button[aria-pressed='false'] { background: #211a14dc; }
+  .cast-copy h3 { font-size: clamp(42px, 6.1vw, 93px); }
+  .plane-cast-portrait img { object-position: 48% 26%; }
+  .cast-sun-wukong .plane-cast-portrait img { object-position: 53% 19%; }
+  .cast-zhu-bajie .plane-cast-portrait img { object-position: 35% 25%; }
+
+  @media (min-width: 661px) {
+    .cast-section::before {
+      background:
+        linear-gradient(90deg, var(--canvas) 1%, #211a14dc 34%, #211a146e 55%, transparent 78%),
+        linear-gradient(0deg, #211a14c9, transparent 44%);
+    }
+  }
+
+  @media (max-width: 660px) {
+    .experience-hero { --fire-x: 52%; --fire-y: 62%; }
+    .plane-environment img { object-position: 28% center; }
+    .plane-subject { inset: 5% 4% auto auto; width: min(92vw, 53svh); }
+    .hero-script {
+      display: block;
+      inset: 7% auto auto 5%;
+      font-size: clamp(24px, 7vw, 34px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 2%, #16130ff0 24%, #16130f19 69%, #16130f35),
+        linear-gradient(90deg, #16130f69, transparent 65%);
+    }
+    .hero-copy { padding-block: 280px clamp(46px, 9svh, 74px); }
+    .hero-tagline { max-width: 27ch; }
+    .cast-copy h3 { font-size: clamp(39px, 10vw, 62px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-surface { mask-image: none; }
+    .fire-ring, .sanguine-layer { display: none; }
+    .sanguine-ember { animation: none; }
+  }
+}

@@ -1,0 +1,230 @@
+.blade-energy {
+  position: absolute;
+  top: 86.4%;
+  left: 0;
+  width: 46.2%;
+  height: 5%;
+  pointer-events: none;
+  transform: translateY(-50%) rotate(-23.5deg);
+  transform-origin: left center;
+}
+
+.blade-charge,
+.blade-pulse,
+.blade-wake {
+  position: absolute;
+  opacity: 0;
+}
+
+.blade-charge {
+  inset: 0;
+  background: radial-gradient(ellipse, #ff21169c, #d017194a 47%, transparent 74%);
+  filter: drop-shadow(0 0 8px #e6211bba);
+  transform-origin: right center;
+}
+
+.blade-charge::before,
+.blade-pulse::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.blade-intro {
+  position: absolute;
+  inset: 0;
+}
+
+.blade-intro::after {
+  position: absolute;
+  inset: -165% -7% -95% -10%;
+  content: "";
+  background:
+    radial-gradient(ellipse at 81% 49%, #ff263bb0, #7a041665 19%, transparent 41%),
+    radial-gradient(ellipse at 57% 50%, #25090ae6, #a80b1a66 24%, transparent 57%),
+    radial-gradient(ellipse at 25% 65%, #f1142990, #26070b80 27%, transparent 57%);
+  mask-image: linear-gradient(90deg, transparent, #000 13%, #000 89%, transparent);
+  opacity: 0.6;
+}
+
+.blade-intro::before {
+  position: absolute;
+  inset: -60% 0;
+  content: "";
+  z-index: 1;
+  background: radial-gradient(ellipse at center, #ffe4d7 1%, #fd1742 9%, #ed0d3294 28%, transparent 64%);
+  transform-origin: right center;
+  animation: sanguine-awaken 1.35s ease-out 0.18s both;
+}
+
+@keyframes sanguine-awaken {
+  0% { opacity: 0; transform: translateX(37%) scaleX(0.22); }
+  25% { opacity: 1; transform: translateX(25%) scaleX(0.46); }
+  68% { opacity: 0.84; transform: translateX(-29%) scaleX(1); }
+  100% { opacity: 0; transform: translateX(-64%) scaleX(0.46); }
+}
+
+.sword-embers {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+}
+
+.sword-ember {
+  --ember-drift: -28px;
+  --ember-lift: -58px;
+  --ember-life: 2.65s;
+  position: absolute;
+  top: 50%;
+  left: var(--ember-x);
+  width: 5px;
+  height: 2px;
+  border-radius: 50%;
+  color: #ff2148;
+  background: #ffceb0;
+  box-shadow: 0 0 5px 1.5px currentColor;
+  animation: sword-ember-drift var(--ember-life) var(--ember-delay) linear infinite;
+}
+
+.sword-ember:nth-child(3n) {
+  --ember-drift: 29px;
+  --ember-lift: -23px;
+  --ember-life: 1.85s;
+  width: 2px;
+  background: #ff5a3a;
+}
+
+.sword-ember:nth-child(4n) {
+  --ember-drift: -41px;
+  --ember-lift: 28px;
+  --ember-life: 3.15s;
+  width: 5px;
+  background: #ffe4c8;
+}
+
+@keyframes sword-ember-drift {
+  0% { transform: translate(0, 0) scale(0.5); opacity: 0; }
+  18% { opacity: 0.9; }
+  62% { opacity: 0.62; }
+  100% { transform: translate(var(--ember-drift), var(--ember-lift)) scale(0.35); opacity: 0; }
+}
+
+.blade-wake {
+  inset: -100% -5% -85% -35%;
+  transform-origin: right center;
+  background: radial-gradient(ellipse, #e3113d8f, #4d071b5e 33%, transparent 69%);
+  filter: drop-shadow(0 0 9px #ff15399c);
+}
+
+.blade-wake::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, transparent 2%, #df062e 33%, #ff124b 68%, #ffb3ac 92%, transparent);
+  clip-path: polygon(1% 62%, 16% 63%, 30% 54%, 52% 49%, 69% 47%, 100% 44%, 77% 54%, 48% 55%, 28% 68%, 14% 65%);
+}
+
+.blade-charge::before {
+  background: linear-gradient(90deg, transparent, #dc0024 17%, #ff1646 61%, #ff9d95 83%, transparent 99%);
+  clip-path: polygon(1% 50%, 36% 44%, 82% 44%, 99% 49%, 81% 53%, 24% 58%);
+}
+
+.blade-pulse {
+  inset: 0 0 0 63%;
+  background: radial-gradient(ellipse at center, #ff482f88, #a7121033 43%, transparent 70%);
+}
+
+.blade-pulse::before {
+  background: linear-gradient(90deg, transparent, #ff4028 26%, #ff9c72 44%, #ffdfb0 58%, transparent 95%);
+  clip-path: polygon(0 52%, 41% 45%, 65% 43%, 100% 49%, 65% 54%, 36% 57%);
+}
+
+[data-sword-cut] .hero-surface,
+.hero-slash-trail {
+  --cut-lift: 0%;
+  --cut-offset: calc(38% - var(--cut-lift));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* The same offset moves the red edge and the opening in the hero. */
+  [data-sword-cut] .hero-surface {
+    clip-path: polygon(0 0, 100% 0, 100% calc(64% + var(--cut-offset)), 0 calc(91% + var(--cut-offset)));
+  }
+}
+
+.hero-slash {
+  --slash-motion: paused;
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.hero-slash .sword-ember,
+.hero-slash .slash-smoke {
+  animation-play-state: var(--slash-motion);
+}
+
+.hero-slash-trail {
+  position: absolute;
+  inset: 0;
+  transform: translateY(var(--cut-offset));
+  filter: drop-shadow(0 0 6px #fc083caa);
+}
+
+.hero-slash-trail .sword-ember { top: calc(91% - var(--ember-x) * 0.27); }
+
+.slash-smoke,
+.slash-smoke::before,
+.hero-slash-trail::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.slash-smoke {
+  filter: blur(7px);
+  animation: slash-smoke-drift 1.6s ease-in-out -0.5s infinite alternate;
+}
+
+@keyframes slash-smoke-drift {
+  from { transform: translateY(-2px); opacity: 0.94; }
+  to { transform: translateY(-10px); opacity: 0.7; }
+}
+
+.slash-smoke::before {
+  background:
+    radial-gradient(ellipse 16% 12% at 82% 68%, #ff153bd9, transparent 84%),
+    radial-gradient(ellipse 19% 13% at 54% 76%, #ff003dc9, #450c1dae 54%, transparent 78%),
+    radial-gradient(ellipse 27% 13% at 24% 83%, #ec0636b0, transparent 80%),
+    linear-gradient(98deg, transparent 2%, #33020d2b 31%, #55091b8c 68%, #c11336b3);
+  clip-path: polygon(0 91%, 9% 87.3%, 12% 87.6%, 27% 80.5%, 37% 81%, 50% 73.5%, 57% 75%, 67% 67.5%,
+    78% 68.8%, 86% 65.3%, 93% 65.1%, 100% 64%, 88% 68.4%, 81% 73.4%, 72% 71.9%, 60% 78.9%, 52% 78.8%,
+    42% 83.7%, 33% 82.8%, 22% 88.7%, 14% 88.1%);
+}
+
+.hero-slash-trail::after {
+  background: linear-gradient(92deg, #a00520, #ff0d43 23%, #ff878a 46%, #fd2147 62%, #ffd0b6 78%, #e30c36 95%, #76031a);
+  clip-path: polygon(0 91%, 19% 85.3%, 33% 81.9%, 47% 77.6%, 61% 74.1%, 75% 70.2%, 89% 66.6%, 100% 64%,
+    87% 67.9%, 75% 70.9%, 62% 74.7%, 48% 78.3%, 32% 82.8%, 20% 85.9%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blade-energy,
+  .hero-slash { display: none; }
+}
+
+@media (max-width: 660px) {
+  [data-game='phantom-blade-zero'] {
+    .experience-hero { min-height: max(620px, 100dvh); }
+    .hero-copy {
+      padding-bottom: calc(clamp(48px, 10svh, 86px) + max(620px, 100dvh) - max(620px, 90svh));
+    }
+    .plane-subject {
+      top: clamp(92px, calc(34svh - 108px), 210px);
+      right: -9%;
+    }
+  }
+}

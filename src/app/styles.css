@@ -1,0 +1,108 @@
+@import './scene.css';
+@import '../games/phantom-blade-zero/sword-cut.css';
+@import './journal.css';
+@import '../games/ghost-of-tsushima/tsushima.css';
+@import '../games/god-of-war-ragnarok/ragnarok.css';
+@import '../games/cyberpunk-2077/cyberpunk.css';
+@import '../games/elden-ring/elden-ring.css';
+@import '../games/devil-may-cry-5/devil-may-cry-5.css';
+@import '../games/horizon-zero-dawn/horizon-zero-dawn.css';
+@import '../games/marvels-spider-man-remastered/marvels-spider-man-remastered.css';
+@import '../games/a-plague-tale-innocence/a-plague-tale-innocence.css';
+@import '../games/batman-arkham-knight/batman-arkham-knight.css';
+@import '../games/sekiro-shadows-die-twice/sekiro-shadows-die-twice.css';
+@import '../games/black-myth-wukong/black-myth-wukong.css';
+@import '../games/resident-evil-2/resident-evil-2.css';
+@import '../games/sifu/sifu.css';
+@import '../games/the-witcher-3-wild-hunt/the-witcher-3-wild-hunt.css';
+@import '../games/detroit-become-human/detroit-become-human.css';
+@import '../games/the-last-of-us-part-i/the-last-of-us-part-i.css';
+@import '../games/ninja-gaiden-4/ninja-gaiden-4.css';
+@import './games-roster.css';
+@import './landing.css';
+
+:root {
+  color-scheme: dark;
+  --font-body: 'Space Grotesk Variable', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-label: ui-monospace, Consolas, monospace;
+  --line: rgba(234, 225, 209, 0.17);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #121617; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--accent, #f18d77); outline-offset: 5px; }
+
+.gamefolio { min-height: 100vh; background: var(--canvas); color: var(--paper); font-family: var(--font-body); }
+.page-width { width: min(100% - 9vw, 1336px); margin-inline: auto; }
+.skip-link { position: fixed; z-index: 20; top: 12px; left: 12px; padding: 12px 16px; background: var(--paper); color: var(--canvas); transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+.wordmark { display: inline-flex; width: fit-content; align-items: center; gap: 9px; font-size: 20px; font-weight: 700; letter-spacing: -0.065em; line-height: 1; }
+.wordmark svg, .wordmark span span { color: var(--accent); }
+
+.eyebrow { margin: 0; color: var(--accent); font: 600 11px/1.25 var(--font-label); letter-spacing: 0.17em; text-transform: uppercase; }
+.section-eyebrow { display: flex; align-items: center; gap: 9px; }
+.world-section { padding-block: clamp(42px, 6.2vw, 93px) clamp(23px, 3vw, 46px); }
+.world-heading { display: grid; grid-template-columns: 1.05fr 0.7fr; align-items: end; gap: 32px; margin-bottom: 29px; }
+h2 { font: 700 clamp(43px, 5.2vw, 79px)/0.95 var(--font-display); margin: 9px 0 0; letter-spacing: -0.022em; }
+.world-heading > p, .section-detail { color: var(--muted); max-width: 54ch; line-height: 1.65; margin: 0; }
+.world-gallery { position: relative; }
+.gallery-frame { position: relative; width: 100%; min-height: 330px; aspect-ratio: 2.44; overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+.gallery-frame figure { position: absolute; inset: 0; margin: 0; }
+.gallery-frame figure::after { content: ''; position: absolute; inset: 45% 0 0; background: linear-gradient(transparent, #0c1010e8 97%); pointer-events: none; }
+.gallery-frame img { width: 100%; height: 100%; object-fit: cover; }
+.gallery-frame figcaption { display: grid; gap: 5px; position: absolute; z-index: 1; bottom: 27px; left: 29px; right: 29px; color: #f2e9d9; }
+.gallery-frame figcaption strong { font: 700 clamp(28px, 4vw, 48px)/1 var(--font-display); }
+.gallery-frame figcaption span { color: #e4ded2; font-size: 14px; }
+.gallery-controls { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; }
+.gallery-controls > div { display: flex; gap: 7px; }
+.gallery-count { font: 600 12px/1 var(--font-label); letter-spacing: 0.08em; }
+.gallery-count span { padding-inline: 4px; color: var(--accent); }
+.icon-button { display: grid; place-items: center; width: 43px; height: 43px; border: 1px solid var(--line); background: transparent; color: var(--paper); }
+.icon-button:hover { color: var(--accent); border-color: var(--accent); }
+.game-facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: 14px 0 0; padding: 22px 0 0; border-top: 1px solid var(--line); gap: 19px; }
+.game-facts dt { color: var(--muted); font: 400 11px/1.4 var(--font-label); text-transform: uppercase; letter-spacing: 0.08em; }
+.game-facts dd { margin: 6px 0 0; font-weight: 600; }
+
+.log-sections { position: relative; isolation: isolate; border-block: 1px solid var(--line); background: #efe5d238; }
+.log-grid.has-review { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.log-grid section { padding-block: clamp(35px, 5vw, 64px); }
+.log-grid.has-review section:first-child { padding-right: clamp(18px, 4vw, 64px); }
+.log-grid section + section { border-left: 1px solid var(--line); padding-left: clamp(18px, 4vw, 64px); }
+.log-grid h2 { font-size: clamp(38px, 4vw, 58px); margin-bottom: 19px; }
+.text-button { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0; color: var(--accent); border: 0; background: transparent; font-size: 14px; font-weight: 700; }
+.text-button:hover { color: var(--paper); }
+.diary-entries { list-style: none; padding: 0; margin: 6px 0; }
+.diary-entries li, .owner-review { border-top: 1px solid var(--line); padding: 13px 0; }
+.diary-entries time { font: 400 11px/1.3 var(--font-label); color: var(--accent); }
+.diary-entries p, .owner-review p { margin: 6px 0 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+.owner-rating { display: flex; align-items: center; gap: 7px; }
+
+.footer-inner { display: flex; gap: 22px; align-items: center; justify-content: space-between; padding-block: 27px; }
+.footer-inner p, .footer-inner > a:last-child { color: var(--muted); font-size: 13px; }
+.footer-inner p a { text-decoration: underline; text-underline-offset: 3px; }
+.footer-inner > a:last-child { display: inline-flex; gap: 6px; align-items: center; }
+.footer-inner a:hover { color: var(--accent); }
+
+@media (max-width: 660px) {
+  .page-width { width: calc(100% - 36px); }
+  .world-heading, .log-grid.has-review { grid-template-columns: 1fr; gap: 0; }
+  .world-heading > p { margin-top: 14px; }
+  .gallery-frame { min-height: 285px; }
+  .gallery-frame figcaption { bottom: 17px; left: 16px; right: 16px; }
+  .game-facts { grid-template-columns: 1fr 1fr; }
+  .log-grid.has-review section:first-child { padding-right: 0; }
+  .log-grid section + section { padding-left: 0; border: 0; border-top: 1px solid var(--line); }
+  .footer-inner { align-items: flex-start; flex-wrap: wrap; gap: 13px 20px; }
+  .footer-inner p { order: 2; width: 100%; margin: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

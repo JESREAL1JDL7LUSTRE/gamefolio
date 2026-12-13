@@ -1,0 +1,188 @@
+.experience-hero {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  contain: layout paint;
+  min-height: clamp(645px, 100svh, 960px);
+  pointer-events: none;
+}
+
+[data-game] .experience-hero[data-offscreen],
+[data-game] .experience-hero[data-offscreen] *,
+[data-game] .experience-hero[data-offscreen]::before,
+[data-game] .experience-hero[data-offscreen]::after,
+[data-game] .experience-hero[data-offscreen] *::before,
+[data-game] .experience-hero[data-offscreen] *::after {
+  animation-play-state: paused;
+}
+
+.hero-surface {
+  position: relative;
+  isolation: isolate;
+  min-height: inherit;
+  display: flex;
+  align-items: center;
+  background: #232322;
+  border-bottom: 1px solid var(--line);
+  pointer-events: auto;
+}
+
+.scene-scroll, .scene-subject, .hero-fade { position: absolute; inset: 0; pointer-events: none; }
+.scene-scroll { z-index: -4; }
+.scene-plane { position: absolute; }
+.scene-plane img { height: 100%; width: 100%; object-fit: cover; }
+.plane-environment { inset: -4%; }
+.plane-environment img { object-position: 62% 48%; filter: saturate(0.74); opacity: 0.95; }
+.plane-middle {
+  width: 63%;
+  height: 110%;
+  right: -2%;
+  top: -6%;
+  opacity: 0.73;
+  mask-image: radial-gradient(ellipse at 81% 62%, #000 13%, #000b 38%, transparent 69%);
+}
+.plane-middle img { object-position: 46% center; filter: saturate(0.58); }
+
+.scene-atmosphere { position: absolute; pointer-events: none; }
+.atmosphere-mist, .atmosphere-sanguine {
+  inset: 0 -10% -4%;
+  background:
+    radial-gradient(ellipse at 72% 74%, rgba(175, 186, 173, 0.27), transparent 44%),
+    radial-gradient(ellipse at 48% 68%, rgba(191, 82, 61, 0.39), transparent 45%);
+}
+
+.hero-script {
+  position: absolute;
+  z-index: -2;
+  top: 12%;
+  right: 5%;
+  writing-mode: vertical-rl;
+  color: #f4d4bc;
+  opacity: 0.24;
+  font-family: 'Noto Serif CJK SC', 'Songti SC', SimSun, serif;
+  font-size: clamp(44px, 5vw, 76px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.22em;
+  user-select: none;
+}
+.hero-fade {
+  z-index: -1;
+  opacity: 0.94;
+  background:
+    linear-gradient(0deg, var(--canvas) 0%, transparent 37%),
+    linear-gradient(90deg, #151819 2%, #151819e8 18%, #15181970 45%, transparent 69%),
+    linear-gradient(180deg, #1013149c, transparent 26%);
+}
+
+.scene-subject {
+  z-index: 1;
+  transform-origin: 74% 62%;
+  animation: subject-idle 8s ease-in-out infinite alternate;
+}
+.plane-subject {
+  width: clamp(730px, 76vw, 1260px);
+  bottom: -6%;
+  right: -5%;
+  filter: drop-shadow(-15px 9px 24px #1013127a);
+}
+.plane-subject img {
+  height: auto;
+  mask-image: linear-gradient(to right, transparent, #000 8%), linear-gradient(transparent, #000 4%, #000 75%, transparent);
+  mask-composite: intersect;
+}
+@keyframes subject-idle { to { translate: 0 -5px; } }
+
+.hero-copy { padding-block: 100px; }
+.hero-description { position: relative; z-index: 2; }
+.hero-copy h1 {
+  width: max-content;
+  max-width: 100%;
+  margin: 16px 0 22px;
+  color: var(--paper);
+  font: 900 clamp(88px, 10.15vw, 172px)/0.73 var(--font-display);
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+  text-shadow: 0 4px 38px #17161585;
+}
+.hero-copy h1 span { display: block; padding-bottom: 0.065em; }
+.hero-copy h1 span:last-child { color: var(--accent); }
+.hero-copy .hero-title-artwork {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 48vw, var(--hero-title-width, 610px));
+  font: 700 clamp(24px, 4vw, 48px)/1.1 var(--font-display);
+}
+.hero-title-artwork img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 6px 18px #080a0ed1);
+}
+.hero-tagline { font-size: clamp(16px, 1.7vw, 23px); font-weight: 500; margin: 0 0 10px; }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 8px 11px; margin: 0; color: #dcd6cb; align-items: center; font-size: 13px; }
+.hero-meta span { width: 3px; height: 3px; border-radius: 50%; background: var(--accent); }
+.hero-trailer {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 47px;
+  margin-top: 24px;
+  padding: 9px 13px;
+  border: 1px solid #eedad66b;
+  background: #161819a6;
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 700;
+}
+.hero-trailer svg { color: var(--accent); }
+.hero-trailer:hover { border-color: var(--accent); }
+@media (max-width: 990px) {
+  .plane-subject { right: -11%; }
+  .hero-copy h1 { position: relative; z-index: 1; font-size: clamp(75px, 12vw, 117px); }
+}
+
+@media (max-width: 660px) {
+  .experience-hero { min-height: max(620px, 100svh); }
+  .hero-surface { align-items: end; }
+  .plane-environment { inset: -4% -14%; }
+  .plane-environment img { object-position: 70% top; }
+  .plane-middle { width: 100%; right: -18%; }
+  .plane-subject { width: max(125%, 440px); right: -14%; top: 13%; bottom: auto; }
+  .scene-subject { z-index: -2; }
+  .hero-script { display: none; }
+  .hero-fade {
+    background: linear-gradient(0deg, var(--canvas) 0%, var(--canvas) 16%, #121617ed 31%, #1216178c 57%, transparent 82%),
+      linear-gradient(90deg, #1216178c 0%, transparent 61%);
+  }
+  .hero-copy { padding-block: 290px clamp(48px, 10svh, 86px); }
+  .hero-copy h1 { font-size: clamp(60px, 14.3vw, 92px); margin: 13px 0 16px; }
+  .hero-copy .hero-title-artwork {
+    width: min(100%, var(--hero-title-width, 610px));
+    font-size: clamp(24px, 8vw, 38px);
+  }
+  .hero-trailer { margin-top: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-subject { animation: none; }
+  .scene-plane { transform: none !important; }
+}
+
+[data-game='phantom-blade-zero'] {
+  --hero-title-width: 690px;
+  --font-wuxia: var(--font-phantom), 'IM Fell English SC', Georgia, serif;
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-wuxia);
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    line-height: 1.06;
+  }
+
+  .gallery-frame figcaption strong {
+    font: 400 clamp(26px, 3.2vw, 44px)/1.04 var(--font-wuxia);
+    letter-spacing: 0.06em;
+  }
+}

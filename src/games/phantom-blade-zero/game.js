@@ -1,0 +1,92 @@
+const media = '/phantom-blade-zero';
+
+export const flagship = {
+  id: 'phantom-blade-zero',
+  title: 'Phantom Blade Zero',
+  titleArtwork: {
+    src: `${media}/title.webp`,
+    width: 1270,
+    height: 100,
+    source: 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/31e7af85afd14d7c0881a565b5b205af5b87a81c/logo_2x.png',
+  },
+  originalTitle: '影之刃零',
+  originalTitleLang: 'zh-Hans',
+  studio: 'S-GAME',
+  genre: 'Action RPG',
+  release: 'October 29, 2026',
+  platforms: 'PS5 · PC',
+  tagline: 'Sixty-six days to uncover the truth.',
+  theme: {
+    '--canvas': '#121617',
+    '--surface': '#191f21',
+    '--paper': '#f2e9d9',
+    '--muted': '#b7bab1',
+    '--accent': '#f18d77',
+    '--ink': '#251917',
+  },
+  scene: {
+    atmosphere: 'sanguine',
+    effect: 'sword-cut',
+    layers: [
+      { role: 'environment', src: `${media}/environment.webp`, depth: 8 },
+      { role: 'middle', src: `${media}/middle.webp`, depth: 19 },
+      { role: 'subject', src: `${media}/soul.webp`, depth: 37 },
+    ],
+  },
+  journal: {
+    backdrop: `${media}/cloudy-mountains.webp`,
+    artwork: 'https://www.clevelandart.org/art/1933.220',
+    credit: 'Cloudy Mountains, Mi Youren, 1130 · Cleveland Museum of Art',
+    theme: {
+      '--canvas': '#efe5d2',
+      '--surface': '#e6d9c0',
+      '--paper': '#28211b',
+      '--muted': '#5c4f44',
+      '--accent': '#88392c',
+      '--line': '#45332a46',
+    },
+  },
+  overview: {
+    title: 'Into the Phantom World',
+    description: 'Framed for the murder of the Order’s patriarch, an assassin named Soul has sixty-six days to find the truth. His pursuit takes him through a fractured Wulin where martial arts, ancient machines, and folk horror share the same streets.',
+  },
+  gallery: [
+    { title: 'The Wulin', description: 'Hand-painted Chinese ink-wash maps guide Soul through the Wulin’s connected regions.', src: `${media}/wulin.webp`, alt: 'A stone path cuts through a dense bamboo forest' },
+    { title: 'Steel and shadow', description: 'Boss duels let Soul face a weapon’s fighting style before claiming it for himself.', src: `${media}/steel.webp`, alt: 'A swordsman in the Phantom World faces an enemy' },
+    { title: 'Beyond the blade', description: 'Blue Memory Flowers reveal fragments of the past as Soul explores.', src: `${media}/beyond.webp`, alt: 'The remains of a giant dragon in a mist-covered forest' },
+    { title: 'Pangzhen after the rain', description: 'Lanterns reflect in the puddles along Pangzhen’s empty main street.', src: `${media}/pangzhen-street.webp`, alt: 'A rain-soaked street lined with tiled roofs and red lanterns' },
+    { title: 'The incense hall', description: 'Coils of incense hang above a candlelit shrine inside a weathered temple.', src: `${media}/temple-hall.webp`, alt: 'Hanging incense coils and lanterns inside a dark temple' },
+    { title: 'Machinery in the snow', description: 'Smokestacks and frozen pipes show the industrial side of S-GAME’s kungfupunk world.', src: `${media}/snow-ruins.webp`, alt: 'A snowbound complex with smoking chimneys and ice-covered pipes' },
+  ],
+  castTitle: 'Faces of the Wulin',
+  cast: [
+    {
+      id: 'soul', name: 'Soul', role: 'The Order’s former assassin',
+      description: 'An assassin on the run after being framed for his master’s murder. With sixty-six days to live, Soul follows the evidence into the Wulin.',
+      portrait: `${media}/soul.webp`,
+      source: 'https://www.playstation.com/en-us/games/phantom-blade-zero/',
+    },
+    {
+      id: 'zuo-shang', name: 'Zuo Shang', role: 'Shadow Sovereign of the Order',
+      description: 'Soul’s sworn brother becomes his fiercest adversary. Now at the head of the Order, Zuo Shang commands the forces that hunt him.',
+      portrait: `${media}/zuo-shang-portrait.webp`,
+      source: `${media}/zuo-shang-original.jpg`,
+      sourceLabel: 'Original portrait',
+    },
+    {
+      id: 'mo-yuan', name: 'Mó Yuan', role: 'Leader of the Bastion of Mó',
+      description: 'A formidable martial artist brought to life by Donnie Yen, who also helped shape the game’s kung fu choreography.',
+      portrait: `${media}/mo-yuan.webp`,
+      source: 'https://blog.playstation.com/2026/08/17/phantom-blade-zero-state-of-play-dives-deep-into-combat-and-the-wulin-world',
+    },
+    {
+      id: 'mu-tianmiao', name: 'Mu Tianmiao', role: 'Founder of the Order',
+      description: 'Mu Tianmiao raised and trained Soul and Zuo Shang. His death sets the Order against Soul and fractures the family he brought together.',
+      portrait: `${media}/mu-tianmiao.webp`,
+      source: 'https://kungfupunk.com/characters/mu-tianmiao',
+    },
+  ],
+  trailer: 'https://www.youtube.com/watch?v=qgJBFa952mY',
+  official: 'https://pbz.s-game.com/en-US/',
+  artwork: 'https://phantom-blade-zero.games/media/',
+};

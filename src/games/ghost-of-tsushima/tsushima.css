@@ -1,0 +1,149 @@
+[data-game='ghost-of-tsushima'] {
+  --hero-title-width: 495px;
+  --font-tsushima: var(--font-elden), Georgia, serif;
+
+  .experience-hero { --wind-progress: 0; }
+  .hero-surface { background: linear-gradient(#353a32, var(--canvas) 83%); border-bottom: 0; }
+  .scene-scroll, .scene-subject {
+    mask-image: linear-gradient(#000 calc(112% - 50% * var(--wind-progress)), transparent calc(137% - 50% * var(--wind-progress)));
+  }
+  .plane-environment { bottom: -12%; }
+  .plane-environment img { object-position: 65% 30%; filter: saturate(0.86); }
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas), transparent 29%),
+      linear-gradient(90deg, #171b17f7 0%, #1b201be8 19%, #252a20a6 37%, #1b201b00 70%),
+      linear-gradient(180deg, #19201d78, transparent 29%);
+  }
+  .plane-subject {
+    width: clamp(570px, 57vw, 1060px);
+    right: -1%;
+    bottom: -9%;
+    filter: drop-shadow(-18px 16px 23px #0b0f08a8);
+  }
+  .plane-subject img { mask-image: linear-gradient(#000 73%, transparent 100%); }
+  .hero-script {
+    right: 4.5%;
+    top: 9%;
+    color: var(--paper);
+    font-family: 'Yu Mincho', 'Hiragino Mincho ProN', serif;
+    font-size: clamp(12px, 1.25vw, 20px);
+    letter-spacing: 0.32em;
+    opacity: 0.76;
+  }
+  .hero-tagline { max-width: 30ch; }
+  .hero-meta { max-width: 58ch; }
+  .hero-trailer { background: #1d221cdb; }
+  .atmosphere-guiding-wind {
+    inset: 10% -22% 4%;
+    background:
+      radial-gradient(ellipse 27% 1.2% at 29% 69%, #fff2cf83, transparent),
+      radial-gradient(ellipse 32% 0.8% at 56% 53%, #fff1cda3, transparent),
+      radial-gradient(ellipse 22% 0.65% at 78% 59%, #ffefc490, transparent),
+      radial-gradient(ellipse 29% 1.4% at 70% 68%, #fff4d45c, transparent),
+      radial-gradient(ellipse 34% 13% at 66% 72%, #f7ddab50, transparent);
+    opacity: 0.39;
+  }
+  .wind-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .wind-canvas-back { z-index: 1; }
+  .wind-canvas-front { z-index: 2; }
+  .hero-wind {
+    position: absolute;
+    z-index: 2;
+    inset: 18% -19% 13%;
+    opacity: clamp(0, min(calc(11 * var(--wind-progress)), calc(3.3 * (1 - var(--wind-progress)))), 1);
+    transform: translate(calc(-24% + 52% * var(--wind-progress)), calc(-30% + 76% * var(--wind-progress))) rotate(16deg);
+    pointer-events: none;
+  }
+  .hero-wind::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 65% 67% at 39% 103%, transparent 89%, #fff2cc75 91%, #fff2cc26 94%, transparent 97%),
+      radial-gradient(ellipse 75% 57% at 61% 111%, transparent 88%, #fff4daab 90%, #ffe9b34c 93%, transparent 96%),
+      radial-gradient(ellipse 55% 59% at 72% 103%, transparent 86%, #ffedbd80 89%, #ffedbd30 92%, transparent 96%),
+      radial-gradient(ellipse 48% 11% at 54% 52%, #fff1d638, transparent);
+    mask-image: linear-gradient(100deg, transparent 5%, #000 25%, #000 68%, transparent 91%),
+      linear-gradient(transparent, #000 12%, #000 74%, transparent 100%);
+    mask-composite: intersect;
+  }
+  .hero-wind span {
+    position: absolute;
+    left: var(--leaf-x);
+    top: var(--leaf-y);
+    width: clamp(10px, 1.5vw, 25px);
+    aspect-ratio: 2;
+    border-radius: 92% 4% 91% 8%;
+    background: linear-gradient(165deg, #ffe2a6, #c8853c 56%, #70431a);
+    transform: translateX(calc(var(--wind-progress) * var(--leaf-drift, 44px)))
+      rotate(calc(var(--leaf-angle, 12deg) + 235deg * var(--wind-progress))) scale(var(--leaf-scale, 1));
+    box-shadow: 0 1px 5px #31261a86;
+  }
+  .hero-wind span:nth-child(3n) {
+    --leaf-angle: -65deg;
+    --leaf-drift: 88px;
+    --leaf-scale: 0.7;
+    background: linear-gradient(165deg, #f7c378, #a95029 72%);
+  }
+  .hero-wind span:nth-child(3n + 2) {
+    --leaf-angle: 72deg;
+    --leaf-drift: 17px;
+    --leaf-scale: 0.85;
+    background: linear-gradient(165deg, #fff0c9, #b7985c 78%);
+  }
+
+  .journal-backdrop { mix-blend-mode: normal; opacity: 0.24; }
+  .journal-backdrop-end { opacity: 0.33; }
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-tsushima);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.02;
+  }
+  .gallery-frame { aspect-ratio: 2.2; }
+  .gallery-frame figcaption strong { font: 400 clamp(27px, 3.2vw, 46px)/1 var(--font-tsushima); }
+  .cast-section::before {
+    background: linear-gradient(90deg, var(--canvas) 4%, #191d18ef 30%, #191d186a 57%, #191d1810 100%),
+      linear-gradient(0deg, var(--canvas), transparent 42%);
+  }
+  .plane-cast-landscape img { object-position: 68% center; opacity: 0.69; }
+  .cast-art { width: min(67%, 1150px); }
+  .plane-cast-portrait img {
+    object-position: center 31%;
+    mask-image: linear-gradient(90deg, transparent 2%, #000 43%), linear-gradient(#000 56%, transparent 100%);
+    filter: saturate(0.89);
+  }
+  .log-sections { background: #171b16bf; }
+
+  @media (max-width: 990px) {
+    .plane-subject { right: -12%; }
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment img { object-position: 68% center; }
+    .plane-subject { width: max(113%, 420px); top: max(5%, calc(27svh - 150px)); right: -13%; bottom: auto; }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #191d18f7 25%, #191d18a6 44%, transparent 66%);
+    }
+    .hero-copy { padding-block: 285px clamp(44px, 8svh, 72px); }
+    .hero-meta { font-size: 12px; }
+    .hero-wind { inset: 20% -39% 17%; }
+    .cast-content { min-height: inherit; display: flex; flex-direction: column; justify-content: center; }
+    .cast-section::before { background: linear-gradient(var(--canvas), #191d1840 44%, var(--canvas) 91%); }
+    .cast-art { width: calc(100% + 36px); height: clamp(245px, 38svh, 380px); }
+    .plane-cast-portrait img { mask-image: linear-gradient(transparent, #000 9%, #000 70%, transparent); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-wind, .wind-canvas { display: none; }
+  }
+}

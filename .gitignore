@@ -1,0 +1,10 @@
+node_modules/
+.next/
+/sample-pics/
+/client_secret.json
+/sort_youtube.py
+/token.json
+/yt_cache.json
+/youtube-playlist-preview.md
+/sort_progress.json
+/sort_progress.json.*

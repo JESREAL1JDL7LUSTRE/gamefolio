@@ -1,0 +1,208 @@
+[data-game='elden-ring'] {
+  --hero-title-width: 560px;
+  --font-er-display: var(--font-ragnarok), 'Cinzel', Georgia, serif;
+  --font-er-editorial: var(--font-elden), 'Cormorant Garamond', Georgia, serif;
+
+
+  .hero-surface {
+    background: linear-gradient(180deg, #12100a 0%, var(--canvas) 88%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -5%; }
+  .plane-environment img {
+    object-position: 54% 42%;
+    filter: saturate(1.04) contrast(1.04);
+  }
+
+  .atmosphere-erdtree {
+    inset: -12% -10% -6%;
+    background:
+      radial-gradient(ellipse 48% 32% at 64% 24%, #f5c35133, transparent 70%),
+      radial-gradient(ellipse 46% 24% at 48% 72%, #d4902a24, transparent 74%);
+  }
+
+  .erdtree-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .erdtree-canvas-back { z-index: 1; }
+  .erdtree-canvas-front { z-index: 2; }
+
+  .grace-halo {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 84% 38% at 52% 96%, #f0b84038, transparent 72%),
+      radial-gradient(circle at 82% 88%, #ffd87a24, transparent 48%);
+  }
+
+  .grace-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0c0a07c4 15%, transparent 38%),
+      linear-gradient(90deg, #0c0a07fa 0%, #0c0a07eb 24%, #110e09b0 46%, #0c0a0718 74%),
+      linear-gradient(180deg, #0a080599, transparent 26%);
+  }
+
+  .plane-subject {
+    width: clamp(460px, 44vw, 680px);
+    right: 9%;
+    top: clamp(32px, 6svh, 72px);
+    bottom: auto;
+    filter: drop-shadow(-20px 14px 32px #050402e6);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 74%, transparent 100%);
+  }
+
+  .hero-script {
+    right: 3.4%;
+    top: 9%;
+    color: #e6bf6e;
+    opacity: 0.4;
+    font-family: 'Yu Mincho', 'MS PMincho', serif;
+    font-size: clamp(16px, 1.7vw, 26px);
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-shadow: 0 0 18px #d4962a44;
+  }
+
+  .hero-tagline {
+    max-width: 44ch;
+    color: #ebe0ca;
+  }
+
+  .hero-meta {
+    max-width: 58ch;
+    color: #bfb095;
+  }
+
+  .hero-trailer {
+    background: #120f09dc;
+    border-color: #e0b04f73;
+  }
+
+  .hero-trailer:hover {
+    border-color: #f5cd70;
+    background: #1b160deb;
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-er-editorial);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 0.94;
+  }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.2;
+    object-position: 60% 24%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.24;
+    object-position: 60% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; }
+  .gallery-frame figcaption strong {
+    font: 700 clamp(28px, 3.3vw, 46px)/1 var(--font-er-editorial);
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(90deg, var(--canvas) 4%, #0c0a07f2 32%, #0c0a0778 58%, #0c0a0714 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 60% center;
+    opacity: 0.56;
+    filter: saturate(0.84) brightness(0.76);
+  }
+
+  .cast-art {
+    width: min(68%, 1180px);
+  }
+
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 38%), linear-gradient(transparent 0%, #000 10%, #000 72%, transparent 100%);
+    filter: saturate(1.03) contrast(1.03);
+  }
+
+  .cast-tarnished .plane-cast-portrait img { object-position: 54% 34%; }
+  .cast-malenia .plane-cast-portrait img { object-position: 62% 24%; }
+  .cast-ranni .plane-cast-portrait img { object-position: 60% 34%; }
+  .cast-melina .plane-cast-portrait img { object-position: 50% 26%; }
+
+  .log-sections {
+    background: #100d09c9;
+  }
+
+  @media (max-width: 990px) {
+    .plane-subject {
+      width: clamp(350px, 46vw, 520px);
+      right: 4%;
+    }
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment img { object-position: 58% 36%; }
+    .plane-subject {
+      width: max(92%, 330px);
+      top: 5%;
+      right: -4%;
+      bottom: auto;
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 4%, #0c0a07f7 27%, #0c0a07a8 46%, transparent 68%);
+    }
+    .hero-copy { padding-block: 268px clamp(44px, 8svh, 72px); }
+    .hero-meta { font-size: 12px; }
+    .cast-content {
+      min-height: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas), #0c0a0740 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(240px, 38svh, 370px);
+    }
+    .plane-cast-portrait img {
+      mask-image: linear-gradient(transparent, #000 9%, #000 72%, transparent);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .erdtree-canvas,
+    .grace-canvas,
+    .grace-halo {
+      display: none;
+    }
+  }
+}
