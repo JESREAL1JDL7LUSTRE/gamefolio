@@ -114,7 +114,7 @@ export function RosterCard({ game, active = false, onActivate, onDeactivate }) {
         <span className="roster-card-accent" aria-hidden="true" />
         <span className="roster-card-frame" aria-hidden="true">
           <span className="roster-card-bg">
-            <img {...getImageProps({ src: environment, alt: '', fill: true, sizes: scenerySizes }).props} />
+            <img {...getImageProps({ src: meta.environmentSrc ?? environment, alt: '', fill: true, sizes: scenerySizes }).props} />
           </span>
           <span className="roster-card-speedlines" />
           <span className="roster-card-vignette" />

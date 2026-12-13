@@ -1,0 +1,169 @@
+[data-game='warhammer-40000-space-marine-2'] {
+  --hero-title-width: 660px;
+  --warp-blue: #a9bcff;
+
+  .hero-surface { background: var(--canvas); }
+  .scene-scroll { transform-origin: 66% 42%; }
+  .plane-environment { inset: -5%; }
+  .plane-environment img { object-position: 65% 54%; filter: saturate(0.86); opacity: 1; }
+
+  .plane-middle {
+    inset: -14% auto -9% 32%;
+    width: clamp(540px, 61vw, 1110px);
+    height: auto;
+    mask-image: none;
+    opacity: 1;
+    perspective: 1100px;
+  }
+  .plane-middle img {
+    object-fit: contain;
+    object-position: center;
+    filter: none;
+    transform-origin: 56% 49%;
+  }
+
+  .plane-subject {
+    inset: auto -6% -2% auto;
+    width: min(72vw, 124svh, 1280px);
+    filter: drop-shadow(-18px 24px 30px #050b1abf);
+  }
+  .plane-subject img {
+    mask-image: linear-gradient(transparent, #000 5%, #000 75%, #000e 85%, transparent);
+  }
+  .atmosphere-warp-embers {
+    inset: 0;
+    opacity: 0.15;
+    background: radial-gradient(ellipse at 65% 43%, #c5caffbd 0%, #7767e88f 20%, #4e6ff726 48%, transparent 69%);
+    mix-blend-mode: screen;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .experience-hero {
+      --warp-open: 0;
+      --warp-x: 50%;
+      --warp-y: 102%;
+      --warp-radius: max(0.1px, calc(var(--warp-open) * 112vmax));
+      --warp-width: calc(var(--warp-radius) * 1.55);
+    }
+
+    /* The aperture and its rim expand from the same center. */
+    .hero-surface {
+      mask-image: radial-gradient(ellipse var(--warp-width) var(--warp-radius) at var(--warp-x) var(--warp-y),
+        transparent calc(100% - 1px), #000 100%);
+    }
+
+    .warp-portal-vision {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      background: radial-gradient(ellipse at var(--warp-x) var(--warp-y), #1a3088 8%, #160e38 43%, #060918 78%);
+      pointer-events: none;
+    }
+    .warp-portal-vision::before {
+      content: '';
+      position: absolute;
+      left: var(--warp-x);
+      top: 58%;
+      width: min(120vw, 108svh);
+      height: 126%;
+      translate: -50% -57%;
+      /* Saber Interactive's Demerium still: https://cdn.mos.cms.futurecdn.net/vuuHsSqn8kuzcoLj8f4Vt.jpg */
+      background: url('/warhammer-40000-space-marine-2/portal-demerium.webp') center 53% / cover;
+      mask-image: radial-gradient(ellipse at 54% 50%, #000 29%, #000a 51%, transparent 72%);
+    }
+
+    .warp-portal-rim {
+      position: absolute;
+      z-index: 4;
+      left: var(--warp-x);
+      top: var(--warp-y);
+      width: calc(var(--warp-width) * 2);
+      height: calc(var(--warp-radius) * 2);
+      translate: -50% -50%;
+      border: 2px solid #a9eaff;
+      border-top-color: #effdff;
+      border-bottom-color: #8877ec;
+      border-radius: 50%;
+      box-shadow: 0 0 14px #8addff, 0 0 46px #6568ff, inset 0 0 20px #71b7ffa6;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .warp-portal-rim::before {
+      content: '';
+      position: absolute;
+      inset: -31px;
+      background: repeating-conic-gradient(from calc(var(--warp-open) * 105deg),
+        #85c5ff1c 0deg, #87beffba 3deg, #a6c6ff3b 5deg, #8377e600 8deg, #b870ff63 12deg, #8bc6ff08 18deg);
+      mask-image: radial-gradient(ellipse closest-side, transparent calc(100% - 44px),
+        #000 calc(100% - 29px), #0006 calc(100% - 14px), transparent);
+      filter: blur(2px);
+    }
+  }
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas), #080e19bd 12%, transparent 34%),
+      linear-gradient(90deg, #080e19f5 1%, #080e19d4 25%, #080e1970 43%, transparent 64%),
+      linear-gradient(180deg, #070b161f, transparent 22%);
+  }
+
+  .hero-copy .hero-title-artwork { width: min(47vw, var(--hero-title-width)); }
+  .hero-title-artwork img { filter: drop-shadow(0 9px 16px #03060b); }
+  .hero-tagline { max-width: 34ch; color: #f5efe4; }
+  .hero-meta { color: #c4d1e2; }
+  .hero-trailer { border-color: #edc6849c; background: #152032ef; }
+  .hero-trailer:hover { background: #29354b; }
+
+  .game-atmosphere { opacity: 0.55; }
+  .sanguine-ember {
+    width: 2px;
+    height: 4px;
+    background: #ffd192;
+    box-shadow: 0 0 7px #ed9e4c;
+  }
+  .sanguine-ember:nth-child(3n) { background: var(--warp-blue); box-shadow: 0 0 7px #777eff; }
+
+  .world-section { padding-top: clamp(44px, 6vw, 86px); }
+  .journal-backdrop {
+    opacity: 0.32;
+    mix-blend-mode: screen;
+    object-position: 70% 74%;
+  }
+  .journal-backdrop-end { opacity: 0.21; }
+  .game-journal h2, .cast-copy h3 {
+    font-family: var(--font-ragnarok), Georgia, serif;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+  }
+  .section-eyebrow { color: var(--accent); }
+  .gallery-frame { border: 1px solid var(--line); }
+  .gallery-frame figcaption { color: #f6eee0; }
+  .cast-section::before {
+    background: linear-gradient(90deg, var(--canvas) 3%, #080e19eb 33%, #080e195e 62%, transparent),
+      linear-gradient(0deg, var(--canvas) 5%, transparent 61%);
+  }
+  .plane-cast-landscape img { opacity: 0.4; }
+  .cast-art { width: min(72%, 1450px); }
+  .plane-cast-portrait img { object-position: center 40%; }
+  .log-sections { background: #0d1727e0; }
+
+  @media (max-width: 960px) {
+    .plane-subject { right: -12%; width: min(82vw, 120svh); }
+    .plane-middle { left: 24%; }
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment { inset: -4% -15%; }
+    .plane-environment img { object-position: 67% 50%; }
+    .plane-middle { inset: -23% auto 13% 1%; width: max(117vw, 470px); }
+    .plane-middle img { object-position: center 43%; }
+    .plane-subject { inset: 5svh -12% auto auto; width: max(112%, 390px); }
+    .hero-copy { padding-block: 49svh clamp(45px, 8svh, 78px); }
+    .hero-copy .hero-title-artwork { width: min(93%, 440px); }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 1%, #080e19f5 25%, #080e19b8 39%, #080e1921 67%, transparent 83%);
+    }
+    .cast-section::before { background: linear-gradient(var(--canvas) 9%, transparent 62%, var(--canvas)); }
+    .cast-art { width: calc(100% + 36px); }
+  }
+}

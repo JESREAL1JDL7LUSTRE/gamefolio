@@ -110,6 +110,7 @@ const particleEffects = new Map([
   ['qliphoth', QliphothAsh],
   ['raccoon-rain', GothamRain],
   ['sifu-dust', PlagueAsh],
+  ['warp-embers', SanguineEmbers],
   ['witcher-ash', PlagueAsh],
   ['wukong-embers', SanguineEmbers],
 ]);

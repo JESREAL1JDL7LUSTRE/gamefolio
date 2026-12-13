@@ -51,6 +51,33 @@ const heroScrollSetups = {
   'essence-burst': (heroEl) => setupEssenceBurst(gsap, heroEl),
   'ninja-duel': (heroEl) => setupNinjaDuel(gsap, heroEl),
   'cordyceps-bloom': (heroEl, { compact }) => setupCordycepsBloom(gsap, heroEl, compact),
+  'warp-breach': (heroEl, { compact }) => {
+    gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: {
+        trigger: heroEl,
+        start: 'top top',
+        end: () => `+=${heroEl.offsetHeight}`,
+        pin: true,
+        pinSpacing: false,
+        scrub: 0.2,
+      },
+    })
+      .to('.scene-scroll', { yPercent: -8, scale: 1.15, duration: 0.85 }, 0)
+      .to('.plane-middle img', { scale: 1.48, xPercent: -9, rotationY: -7, duration: 0.64 }, 0)
+      .to('.scene-atmosphere', { opacity: 0.8, duration: 0.2 }, 0.04)
+      .to('.warp-portal-vision, .warp-portal-rim', { opacity: 1, duration: 0.16 }, 0.08)
+      .to(heroEl, { '--warp-open': 0.19, duration: 0.34, ease: 'power2.out' }, 0.09)
+      .to('.scene-subject', { xPercent: compact ? 24 : 19, yPercent: 12, scale: 1.08, duration: 0.6 }, 0.1)
+      .to('.hero-description', { autoAlpha: 0, y: -18, duration: 0.22 }, 0.32)
+      .to('.scene-atmosphere', { opacity: 0.1, duration: 0.47 }, 0.27)
+      .to(heroEl, { '--warp-open': 1, duration: 0.57, ease: 'power2.in' }, 0.43)
+      .to('.warp-portal-rim', { opacity: 0, duration: 0.2 }, 0.75)
+      .to('.warp-portal-vision', { opacity: 0, duration: 0.3 }, 0.7)
+      .set('.hero-surface', { pointerEvents: 'none' }, 0.74)
+      // Chrome can still paint the bottom edge of a fully masked hero after unpinning.
+      .set('.hero-surface', { opacity: 0 }, 1);
+  },
   'evidence-scan': (heroEl) => {
     gsap.timeline({
       defaults: { ease: 'none' },
@@ -235,7 +262,8 @@ const heroScrollSetups = {
       .to('.scene-subject', { xPercent: 4, yPercent: -2, scale: 1.07, duration: 0.65, ease: 'sine.inOut' }, 0)
       .to('.hero-copy', { yPercent: -10, opacity: 0.12, duration: 0.6, ease: 'power1.in' }, 0.14)
       .to('.judgment-veil', { opacity: 0.72, duration: 0.24, ease: 'power2.out' }, 0)
-      .to('.judgment-veil', { opacity: 0, duration: 0.24, ease: 'power1.in' }, 0.76);
+      .to('.judgment-veil', { opacity: 0, duration: 0.24, ease: 'power1.in' }, 0.76)
+      .set('.hero-surface', { opacity: 0, pointerEvents: 'none' }, 1);
   },
   'focus-pulse': (heroEl, { focusScroll }) => {
     gsap.timeline({
@@ -299,7 +327,8 @@ const heroScrollSetups = {
       .to('.scene-subject', { xPercent: 3, yPercent: -3, scale: 1.055, duration: 0.68, ease: 'sine.inOut' }, 0.04)
       .to('.hero-copy', { yPercent: -5, autoAlpha: 0, duration: 0.43, ease: 'power2.in' }, 0.15)
       .to(heroEl, { '--torch-radius': '110vmax', duration: 0.76, ease: 'power1.inOut' }, 0.24)
-      .to(heroEl, { '--torch-light': 0, duration: 0.29 }, 0.68);
+      .to(heroEl, { '--torch-light': 0, duration: 0.29 }, 0.68)
+      .set('.hero-surface', { opacity: 0, pointerEvents: 'none' }, 1);
   },
   'bat-signal': (heroEl, { compact }) => {
     gsap.timeline({
@@ -434,7 +463,8 @@ const heroScrollSetups = {
       .to('.scene-subject', { yPercent: 8, scale: 1.08, duration: 0.72 }, 0)
       .to('.hero-copy', { yPercent: -6, autoAlpha: 0, duration: 0.28 }, 0.35)
       .set(surface, { pointerEvents: 'none' }, 0.35)
-      .to(ring, { autoAlpha: 0, duration: 0.22 }, 0.78);
+      .to(ring, { autoAlpha: 0, duration: 0.22 }, 0.78)
+      .set(surface, { opacity: 0 }, 1);
   },
 };
 
@@ -560,6 +590,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       data-offscreen={offscreen || undefined}
       data-hero-effect={effect || undefined} data-hero-character={activeSubject?.id || undefined}
       aria-labelledby="game-title" {...pointerEvents}>
+      {effect === 'warp-breach' && <div className="warp-portal-vision" aria-hidden="true" />}
       <div className="hero-surface" ref={surfaceRef}>
         <div className="scene-scroll" aria-hidden="true">
           {layers.filter(({ role }) => role !== 'subject').map((layer) => (
@@ -659,6 +690,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
           <div className="rpd-shutter" aria-hidden="true" />
         </>}
       </div>
+      {effect === 'warp-breach' && <div className="warp-portal-rim" aria-hidden="true" />}
       {effect === 'cordyceps-bloom' && <canvas className="cordyceps-bloom" aria-hidden="true" />}
       {effect === 'ninja-duel' && <NinjaDuel artwork={game.scene.duel} />}
       {effect === 'essence-burst' && <EssenceBurst />}

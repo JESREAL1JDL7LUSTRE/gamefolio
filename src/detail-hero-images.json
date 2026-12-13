@@ -162,5 +162,17 @@
   "/ninja-gaiden-2-black/subject.webp": {
     "src": "/ninja-gaiden-2-black/hero/subject-412.webp",
     "srcSet": "/ninja-gaiden-2-black/hero/subject-412.webp 412w"
+  },
+  "/warhammer-40000-space-marine-2/environment.webp": {
+    "src": "/warhammer-40000-space-marine-2/hero/environment-1440.webp",
+    "srcSet": "/warhammer-40000-space-marine-2/hero/environment-768.webp 768w, /warhammer-40000-space-marine-2/hero/environment-1080.webp 1080w, /warhammer-40000-space-marine-2/hero/environment-1440.webp 1440w"
+  },
+  "/warhammer-40000-space-marine-2/rift.webp": {
+    "src": "/warhammer-40000-space-marine-2/hero/rift-994.webp",
+    "srcSet": "/warhammer-40000-space-marine-2/hero/rift-768.webp 768w, /warhammer-40000-space-marine-2/hero/rift-994.webp 994w"
+  },
+  "/warhammer-40000-space-marine-2/subject.webp": {
+    "src": "/warhammer-40000-space-marine-2/hero/subject-1440.webp",
+    "srcSet": "/warhammer-40000-space-marine-2/hero/subject-768.webp 768w, /warhammer-40000-space-marine-2/hero/subject-1080.webp 1080w, /warhammer-40000-space-marine-2/hero/subject-1440.webp 1440w"
   }
 }

@@ -17,6 +17,7 @@ import { sekiroShadowsDieTwice, sekiroShadowsDieTwiceRoster } from './games/seki
 import { sifu, sifuRoster } from './games/sifu/sifu.js';
 import { theLastOfUsPartI, theLastOfUsPartIRoster } from './games/the-last-of-us-part-i/the-last-of-us-part-i.js';
 import { theWitcher3, theWitcher3Roster } from './games/the-witcher-3-wild-hunt/the-witcher-3-wild-hunt.js';
+import { spaceMarine2, spaceMarine2Roster } from './games/warhammer-40000-space-marine-2/space-marine-2.js';
 
 export const games = [
   flagship,
@@ -38,6 +39,7 @@ export const games = [
   theLastOfUsPartI,
   ninjaGaiden4,
   ninjaGaiden2Black,
+  spaceMarine2,
 ];
 
 export const homeFavoriteIds = [
@@ -133,6 +135,7 @@ export const rosterMeta = {
   [ninjaGaiden4.id]: ninjaGaiden4Roster,
   [ninjaGaiden2Black.id]: ninjaGaiden2BlackRoster,
   [theWitcher3.id]: theWitcher3Roster,
+  [spaceMarine2.id]: spaceMarine2Roster,
 };
 
 export function getGameBySlug(slug) {
