@@ -10,6 +10,7 @@ import { ghostOfTsushima } from './games/ghost-of-tsushima/ghost-of-tsushima.js'
 import { godOfWarRagnarok } from './games/god-of-war-ragnarok/god-of-war-ragnarok.js';
 import { horizonZeroDawn, horizonZeroDawnRoster } from './games/horizon-zero-dawn/horizon-zero-dawn.js';
 import { marvelsSpiderManRemastered, marvelsSpiderManRemasteredRoster } from './games/marvels-spider-man-remastered/marvels-spider-man-remastered.js';
+import { ninjaGaiden2Black, ninjaGaiden2BlackRoster } from './games/ninja-gaiden-2-black/ninja-gaiden-2-black.js';
 import { ninjaGaiden4, ninjaGaiden4Roster } from './games/ninja-gaiden-4/ninja-gaiden-4.js';
 import { residentEvil2, residentEvil2Roster } from './games/resident-evil-2/resident-evil-2.js';
 import { sekiroShadowsDieTwice, sekiroShadowsDieTwiceRoster } from './games/sekiro-shadows-die-twice/sekiro-shadows-die-twice.js';
@@ -36,6 +37,7 @@ export const games = [
   detroitBecomeHuman,
   theLastOfUsPartI,
   ninjaGaiden4,
+  ninjaGaiden2Black,
 ];
 
 export const homeFavoriteIds = [
@@ -129,6 +131,7 @@ export const rosterMeta = {
   'detroit-become-human': detroitBecomeHumanRoster,
   [theLastOfUsPartI.id]: theLastOfUsPartIRoster,
   [ninjaGaiden4.id]: ninjaGaiden4Roster,
+  [ninjaGaiden2Black.id]: ninjaGaiden2BlackRoster,
   [theWitcher3.id]: theWitcher3Roster,
 };
 

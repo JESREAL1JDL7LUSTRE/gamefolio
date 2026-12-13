@@ -1,0 +1,157 @@
+[data-game='ninja-gaiden-2-black'] {
+  --hero-title-width: 480px;
+  --essence-x: 51%;
+  --essence-y: 42%;
+
+  .hero-surface { background: #0b1119; border-bottom: 0; }
+  .plane-environment img { object-position: 59% center; filter: saturate(0.91) brightness(0.91); }
+  .atmosphere-essence {
+    inset: 0;
+    background: radial-gradient(ellipse at 76% 44%, #758ba742, transparent 60%);
+  }
+  .hero-fade {
+    background:
+      linear-gradient(0deg, #0b1119 1%, transparent 33%),
+      linear-gradient(90deg, #0b1119f5 0%, #0b1119cf 25%, #0b11194f 53%, transparent 78%);
+  }
+  .hero-description { max-width: min(40vw, 505px); }
+  .hero-tagline { line-height: 1.44; }
+  .hero-trailer { background: #121c27c9; border-color: #b5cce074; }
+
+  .plane-subject {
+    --subject-width: min(58vw, 84svh, 850px);
+    /* Keep the supplied image's transparent margins outside the hero framing. */
+    inset: auto 2% calc(24px - var(--subject-width) * 0.37) auto;
+    width: var(--subject-width);
+  }
+  .plane-subject img { mask-image: none; }
+
+  .essence-burst {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+  }
+  .essence-burst > span {
+    position: absolute;
+    top: var(--essence-y);
+    left: var(--essence-x);
+    translate: -50% -50%;
+    opacity: 0;
+  }
+  .essence-charge {
+    width: min(73vw, 660px);
+    aspect-ratio: 1;
+    background:
+      radial-gradient(circle at 16% 42%, #fff1b4 0 2px, #ffac488a 3px, transparent 15px),
+      radial-gradient(circle at 33% 17%, #fff1b4 0 3px, #ffac48a6 4px, transparent 26px),
+      radial-gradient(circle at 76% 15%, #fff1b4 0 2px, #ffac487d 3px, transparent 13px),
+      radial-gradient(circle at 86% 62%, #fff1b4 0 3px, #ffac4894 5px, transparent 24px),
+      radial-gradient(circle at 62% 78%, #fff1b4 0 2px, #ffac489e 4px, transparent 16px),
+      radial-gradient(circle at 24% 75%, #fff1b4 0 3px, #ffac4889 4px, transparent 19px),
+      radial-gradient(circle at center, #fff2b980, #f2931e4d 8%, transparent 29%);
+  }
+  .essence-wave {
+    width: clamp(100px, 25vw, 340px);
+    aspect-ratio: 1;
+    border: 2px solid #ffe7a8;
+    border-radius: 50%;
+    box-shadow: inset 0 0 22px #ffb84f95, 0 0 35px #ffaa46b0;
+  }
+  .essence-slash {
+    width: 142vw;
+    height: clamp(26px, 6vh, 68px);
+    transform-origin: 72% center;
+    rotate: -15deg;
+    background: radial-gradient(ellipse at 65% center, #fff0c8, #f4a938bd 17%, #f3742457 48%, transparent 73%);
+  }
+
+  .game-atmosphere { opacity: 0.56; }
+  .plague-ash { position: absolute; inset: 0; }
+  .plague-ash span {
+    position: absolute;
+    bottom: -10px;
+    left: var(--ash-x);
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #d3e8fc;
+    box-shadow: 0 0 8px #7a9fb9;
+    animation: black-essence-drift var(--ash-time) var(--ash-delay) linear infinite;
+  }
+  .plague-ash span:nth-child(3n) { width: 2px; height: 2px; opacity: 0.54; }
+
+  .game-journal h2, .cast-copy h3 { font-family: var(--font-ragnarok), Georgia, serif; letter-spacing: -0.035em; }
+  .gallery-frame { border: 1px solid var(--line); }
+  .gallery-frame figcaption strong { font-family: var(--font-ragnarok), Georgia, serif; }
+  .world-locations { margin: clamp(30px, 5vw, 68px) 0 32px; }
+  .world-locations h3 {
+    margin: 0 0 20px;
+    font: 700 clamp(27px, 3vw, 43px)/1.08 var(--font-ragnarok), Georgia, serif;
+  }
+  .world-location-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(12px, 2vw, 28px);
+  }
+  .world-location-grid figure {
+    margin: 0;
+    border: 1px solid var(--line);
+    background: color-mix(in srgb, var(--surface) 83%, transparent);
+  }
+  .world-location-grid img { display: block; width: 100%; height: auto; }
+  .world-location-grid figcaption { padding: clamp(14px, 1.7vw, 23px); }
+  .world-location-grid h4 { margin: 0; font: 700 22px/1.18 var(--font-ragnarok), Georgia, serif; }
+  .world-location-grid p { margin: 8px 0 13px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+  .world-location-grid a { display: inline-flex; gap: 5px; align-items: center; color: var(--accent); font-size: 12px; }
+  .world-location-grid a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .journal-backdrop { mix-blend-mode: normal; opacity: 0.36; }
+  .journal-backdrop-end { opacity: 0.22; }
+  .cast-section::before {
+    background: linear-gradient(90deg, #0c141f 2%, #0c141fe5 33%, transparent 82%),
+      linear-gradient(0deg, #0c141f, transparent 48%);
+  }
+  .cast-art { width: min(70%, 1190px); inset: 2% 0 0 auto; }
+  .plane-cast-portrait img {
+    object-position: center 27%;
+    filter: saturate(0.89);
+    mask-image: linear-gradient(transparent, #000 6% 73%, transparent);
+  }
+  .cast-controls button { background: #142230d9; }
+  .cast-controls button[aria-pressed='true'] { background: var(--accent); }
+}
+
+@keyframes black-essence-drift {
+  0% { transform: translate(0, 0); opacity: 0; }
+  20%, 65% { opacity: 0.78; }
+  100% { transform: translate(10vw, -105svh); opacity: 0; }
+}
+
+@media (max-width: 760px) {
+  [data-game='ninja-gaiden-2-black'] .world-location-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 660px) {
+  [data-game='ninja-gaiden-2-black'] {
+    --essence-x: 31%;
+    --essence-y: 28%;
+
+    .plane-environment img { object-position: 60% center; }
+    .hero-fade {
+      background: linear-gradient(0deg, #0b1119 5%, #0b1119f0 28%, #0b11199a 47%, transparent 72%);
+    }
+    .plane-subject {
+      --subject-width: min(100vw, 46svh, 485px);
+      inset: 1.5% 0 auto auto;
+    }
+    .hero-copy { padding-block: clamp(300px, 84vw, 390px) clamp(42px, 8svh, 68px); }
+    .hero-copy .hero-title-artwork { width: min(72vw, 355px); }
+    .hero-description { max-width: 34ch; }
+    .cast-section::before { background: linear-gradient(#0c141f 3%, transparent 38%, #0c141f 94%); }
+    .cast-art { width: calc(100% + 36px); inset: auto; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-game='ninja-gaiden-2-black'] .essence-burst { display: none; }
+}

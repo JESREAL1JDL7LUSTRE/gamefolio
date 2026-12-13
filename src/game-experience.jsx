@@ -94,6 +94,30 @@ function World({ game }) {
         <p>{game.overview.description}</p>
       </div>
       <WorldGallery gallery={game.gallery} />
+      {game.locations?.length > 0 && (
+        <section className="world-locations" aria-labelledby="locations-title">
+          <h3 id="locations-title">Across the campaign</h3>
+          <div className="world-location-grid">
+            {game.locations.map(({ title, description, src, alt, source, sourceLabel }) => {
+              const { props: image } = getImageProps({
+                src, alt, width: 960, height: 540,
+                sizes: '(max-width: 760px) 91vw, (max-width: 1468px) 30vw, 435px',
+              });
+
+              return (
+                <figure key={src}>
+                  <img {...image} />
+                  <figcaption>
+                    <h4>{title}</h4>
+                    <p>{description}</p>
+                    <a href={source} aria-label={`${title} image source, ${sourceLabel}`}>{sourceLabel} <ArrowUpRight size={12} /></a>
+                  </figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </section>
+      )}
       <dl className="game-facts">
         <div><dt>Developer</dt><dd>{game.studio}</dd></div>
         <div><dt>Genre</dt><dd>{game.genre}</dd></div>

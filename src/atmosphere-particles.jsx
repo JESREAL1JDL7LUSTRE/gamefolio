@@ -98,6 +98,7 @@ const particleEffects = new Map([
   ['cordyceps', (props) => <PlagueAsh {...props} positions={cordycepsPositions} />],
   ['detroit-signals', DetroitSignals],
   ['erdtree', ErdtreeEmbers],
+  ['essence', PlagueAsh],
   ['fimbulwinter', FimbulwinterSnow],
   ['focus', FocusSpores],
   ['gotham-rain', GothamRain],

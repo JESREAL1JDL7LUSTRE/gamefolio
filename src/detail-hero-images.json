@@ -158,5 +158,9 @@
   "/ninja-gaiden-4/subject.webp": {
     "src": "/ninja-gaiden-4/hero/subject-845.webp",
     "srcSet": "/ninja-gaiden-4/hero/subject-768.webp 768w, /ninja-gaiden-4/hero/subject-845.webp 845w"
+  },
+  "/ninja-gaiden-2-black/subject.webp": {
+    "src": "/ninja-gaiden-2-black/hero/subject-412.webp",
+    "srcSet": "/ninja-gaiden-2-black/hero/subject-412.webp 412w"
   }
 }

@@ -14,6 +14,7 @@ import { FireRing } from './games/black-myth-wukong/fire-ring';
 import { FocusPulse } from './games/horizon-zero-dawn/focus-pulse';
 import { JudgmentCut } from './games/devil-may-cry-5/judgment-cut';
 import { NinjaDuel, setupNinjaDuel } from './games/ninja-gaiden-4/ninja-duel';
+import { EssenceBurst, setupEssenceBurst } from './games/ninja-gaiden-2-black/essence-burst';
 import { getSceneImageProps, ScenePlane, useParallaxPointer } from './parallax';
 import { ShatteringGrace } from './games/elden-ring/shattering-grace';
 
@@ -47,6 +48,7 @@ function Embers() {
 }
 
 const heroScrollSetups = {
+  'essence-burst': (heroEl) => setupEssenceBurst(gsap, heroEl),
   'ninja-duel': (heroEl) => setupNinjaDuel(gsap, heroEl),
   'cordyceps-bloom': (heroEl, { compact }) => setupCordycepsBloom(gsap, heroEl, compact),
   'evidence-scan': (heroEl) => {
@@ -659,6 +661,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       </div>
       {effect === 'cordyceps-bloom' && <canvas className="cordyceps-bloom" aria-hidden="true" />}
       {effect === 'ninja-duel' && <NinjaDuel artwork={game.scene.duel} />}
+      {effect === 'essence-burst' && <EssenceBurst />}
       {effect === 'evidence-scan' && <div className="detroit-scan-edge" aria-hidden="true" />}
       {effect === 'ring-of-fire' && <FireRing />}
       {swordCut && <div className="hero-slash" aria-hidden="true">
