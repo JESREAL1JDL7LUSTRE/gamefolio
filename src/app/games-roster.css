@@ -83,6 +83,16 @@
   padding-bottom: clamp(32px, 5vw, 56px);
 }
 
+.roster-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
 .roster-header {
   position: relative;
   z-index: 36;

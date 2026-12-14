@@ -49,7 +49,7 @@ export const ghostOfTsushima = {
   },
   overview: {
     title: 'Where the wind leads',
-    description: 'Jin Sakai survives the first battle of the Mongol invasion and sets out to take back Tsushima. As he crosses the island, the wind bends the grass toward his next destination, and empty roads lead to shrines, settlements, and occupied forts.',
+    description: 'Ghost of Tsushima is an open-world action-adventure about samurai Jin Sakai defending his island during the Mongol invasion of 1274. The Guiding Wind bends grass and carries leaves toward a destination marked on the map.',
   },
   gallery: [
     {

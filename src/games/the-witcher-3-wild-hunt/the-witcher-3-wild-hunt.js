@@ -51,7 +51,7 @@ export const theWitcher3 = {
   },
   overview: {
     title: 'The Continent',
-    description: 'The clues take Geralt through flooded villages, a city that persecutes mages, and islands with their own feuds. The notices he finds along the way tell a different story in every place.',
+    description: 'The Witcher 3: Wild Hunt is an open-world action RPG about Geralt of Rivia’s search for Ciri. Monster contracts take him off that trail to read tracks and choose an oil or Sign before a fight.',
   },
   gallery: [
     {

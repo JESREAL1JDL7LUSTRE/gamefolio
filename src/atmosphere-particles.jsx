@@ -2,6 +2,7 @@
 
 import { ErdtreeEmbers } from './games/elden-ring/erdtree-embers';
 import { FimbulwinterSnow } from './games/god-of-war-ragnarok/fimbulwinter-snow';
+import { FirstLightMotes } from './games/007-first-light/first-light-motes';
 import { FocusSpores } from './games/horizon-zero-dawn/focus-spores';
 import { GuidingWind } from './games/ghost-of-tsushima/guiding-wind';
 import { NightCityRain } from './games/cyberpunk-2077/night-city-rain';
@@ -100,6 +101,7 @@ const particleEffects = new Map([
   ['erdtree', ErdtreeEmbers],
   ['essence', PlagueAsh],
   ['fimbulwinter', FimbulwinterSnow],
+  ['first-light', FirstLightMotes],
   ['focus', FocusSpores],
   ['gotham-rain', GothamRain],
   ['guiding-wind', GuidingWind],

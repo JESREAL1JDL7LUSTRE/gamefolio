@@ -49,7 +49,7 @@ export const cyberpunk2077 = {
   },
   overview: {
     title: 'Welcome to Night City',
-    description: 'Power, glamour, and body modification rule a megacity where corporations own the skyline and mercenaries hustle in the rain below. Every district shifts the rules, from Japantown’s neon alleys to the sun-bleached Badlands beyond the border wall.',
+    description: 'Cyberpunk 2077 is an open-world action RPG about V, a mercenary taking jobs in Night City and the surrounding Badlands. Quickhacks let V disrupt enemies or control certain devices remotely, while cyberware can change how V fights up close.',
   },
   gallery: [
     {

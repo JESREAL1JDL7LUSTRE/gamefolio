@@ -51,7 +51,7 @@ export const marvelsSpiderManRemastered = {
   },
   overview: {
     title: 'Above the avenues',
-    description: 'From Grand Central’s marble concourse to the rooftops above Midtown, Manhattan changes with every swing. Peter’s routes take him through neighborhoods that feel different from the ground and from a hundred feet up.',
+    description: 'Marvel’s Spider-Man Remastered is an action-adventure game about an experienced Peter Parker protecting New York City. Web swings and wall runs let Peter take the rooftop route across Manhattan or dive between buildings to pick up speed.',
   },
   gallery: [
     {

@@ -49,7 +49,7 @@ export const residentEvil2 = {
   },
   overview: {
     title: 'After dark in Raccoon City',
-    description: 'The police station was a museum before it was a precinct. Its statues and old exhibits hide the keys to a way out. Every trip back through its halls means deciding what to carry and which rooms to risk again.',
+    description: 'Resident Evil 2 is a survival horror remake that follows Leon Kennedy and Claire Redfield through Raccoon City’s outbreak. In the police station, scarce supplies and locked doors make every return trip a decision.',
   },
   gallery: [
     {

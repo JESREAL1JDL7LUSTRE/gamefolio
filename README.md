@@ -14,3 +14,7 @@ npm run dev
 ```
 
 Open [localhost:3000](http://localhost:3000) and choose a game from the roster.
+
+## Build for production
+
+Gamefolio uses `https://jsrl-gamefolio-red.vercel.app` as the default origin for canonical URLs and the sitemap. If you deploy to another domain, set `SITE_URL` to its origin, such as `https://example.com`, before running `npm run build`.

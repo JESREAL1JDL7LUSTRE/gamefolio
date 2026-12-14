@@ -49,7 +49,7 @@ export const eldenRing = {
   },
   overview: {
     title: 'The Lands Between',
-    description: 'Beneath the boughs of the towering golden Erdtree, vast grassy plains, sunken lakes, and towering legacy dungeons link seamlessly without loading screens. Follow the golden rays of Sites of Grace across Stormveil, Liurnia, and the scarlet wastes of Caelid to claim the shards of the shattered Ring.',
+    description: 'Elden Ring is an open-world action RPG in which a Tarnished returns to the Lands Between to seek the power of the shattered Elden Ring. The guidance of grace points toward major destinations, while Torrent lets you cross open country in search of caves, ruins and castles.',
   },
   gallery: [
     {

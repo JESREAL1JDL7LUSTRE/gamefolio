@@ -1,8 +1,11 @@
 import { notFound } from 'next/navigation';
-import { Shippori_Mincho } from 'next/font/google';
+import { Montserrat, Shippori_Mincho } from 'next/font/google';
 import { GameExperience } from '../../../game-experience';
 import { games, getGameBySlug } from '../../../games';
+import { JsonLd } from '../../../json-ld';
+import { pageMetadata } from '../../../page-metadata';
 import playDiary from '../../../play-diary.json';
+import { siteUrl } from '../../../site-url';
 
 const shipporiMincho = Shippori_Mincho({
   weight: ['600', '800'],
@@ -10,6 +13,19 @@ const shipporiMincho = Shippori_Mincho({
   display: 'swap',
   preload: false,
 });
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-bond',
+  display: 'swap',
+  preload: false,
+});
+
+const routeFontClasses = {
+  'sekiro-shadows-die-twice': shipporiMincho.variable,
+  '007-first-light': montserrat.variable,
+};
 
 async function gameForRoute(params) {
   const { slug } = await params;
@@ -23,11 +39,36 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const { title } = await gameForRoute(params);
-  return { title, description: `Explore ${title} on Gamefolio, a personal game diary.` };
+  const { id, title, tagline, gallery } = await gameForRoute(params);
+  return pageMetadata({
+    path: `/games/${id}`,
+    title,
+    description: `${title} on Gamefolio. ${tagline}`,
+    image: gallery[0],
+  });
 }
 
 export default async function GamePage({ params }) {
   const game = await gameForRoute(params);
-  return <GameExperience key={game.id} game={game} diary={playDiary[game.id]} className={game.id === 'sekiro-shadows-die-twice' ? shipporiMincho.variable : undefined} />;
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: game.title,
+    url: siteUrl ? `${siteUrl}/games/${game.id}` : undefined,
+    about: {
+      '@type': 'VideoGame',
+      name: game.title,
+      url: game.official,
+      description: game.overview.description,
+      genre: game.genre,
+      gamePlatform: game.platforms,
+    },
+  };
+
+  return (
+    <>
+      <JsonLd data={structuredData} />
+      <GameExperience key={game.id} game={game} diary={playDiary[game.id]} className={routeFontClasses[game.id]} />
+    </>
+  );
 }

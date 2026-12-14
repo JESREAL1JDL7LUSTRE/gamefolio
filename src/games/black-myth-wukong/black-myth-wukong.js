@@ -54,7 +54,7 @@ export const blackMythWukong = {
   },
   overview: {
     title: 'The road west',
-    description: 'The Destined One follows the relics of Sun Wukong through forest temples, wind-carved ravines and snowbound monasteries. The journey draws on the Chinese novel Journey to the West.',
+    description: 'Black Myth: Wukong is an action RPG inspired by the Chinese novel Journey to the West. The Destined One follows the Monkey King’s trail and changes staff stances to match the openings enemies leave.',
   },
   gallery: [
     // Game Science’s final trailer, 0:50.

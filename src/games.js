@@ -1,4 +1,5 @@
 import { aPlagueTaleInnocence, aPlagueTaleInnocenceRoster } from './games/a-plague-tale-innocence/a-plague-tale-innocence.js';
+import { firstLight, firstLightRoster } from './games/007-first-light/007-first-light.js';
 import { batmanArkhamKnight, batmanArkhamKnightRoster } from './games/batman-arkham-knight/batman-arkham-knight.js';
 import { blackMythWukong, blackMythWukongRoster } from './games/black-myth-wukong/black-myth-wukong.js';
 import { cyberpunk2077 } from './games/cyberpunk-2077/cyberpunk-2077.js';
@@ -40,6 +41,7 @@ export const games = [
   ninjaGaiden4,
   ninjaGaiden2Black,
   spaceMarine2,
+  firstLight,
 ];
 
 export const homeFavoriteIds = [
@@ -136,6 +138,7 @@ export const rosterMeta = {
   [ninjaGaiden2Black.id]: ninjaGaiden2BlackRoster,
   [theWitcher3.id]: theWitcher3Roster,
   [spaceMarine2.id]: spaceMarine2Roster,
+  [firstLight.id]: firstLightRoster,
 };
 
 export function getGameBySlug(slug) {

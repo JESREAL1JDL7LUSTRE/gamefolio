@@ -53,7 +53,7 @@ export const theLastOfUsPartI = {
   },
   overview: {
     title: 'What the roads left behind',
-    description: 'The route west runs through flooded streets, stretches of empty highway, and buildings thick with spores. A working light or a locked door can tell Joel and Ellie as much about a place as the people they meet there.',
+    description: 'The Last of Us Part I remakes the action-adventure game about Joel and Ellie’s journey through a country devastated by a fungal outbreak. Blind Clickers hunt by sound, so a thrown bottle can open a path.',
   },
   gallery: [
     {

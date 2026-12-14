@@ -50,7 +50,7 @@ export const aPlagueTaleInnocence = {
   },
   overview: {
     title: 'Between the fires',
-    description: 'The de Rune children cross shuttered villages, battlefields, and the ruins beneath them. A brazier can hold a path open. Once it goes out, the rats take it back.',
+    description: 'A Plague Tale: Innocence is an action-adventure about siblings fleeing the Inquisition in plague-stricken France. Amicia and Hugo use fire to open routes through swarms of rats.',
   },
   gallery: [
     {

@@ -57,7 +57,7 @@ export const devilMayCry5 = {
   },
   overview: {
     title: 'Red Grave City Under Siege',
-    description: 'Blood-draining Qliphoth roots shatter London-inspired avenues and Gothic cathedrals overnight. Swap between Nero’s interchangeable Devil Breakers, Dante’s four combat styles, and V’s tethered demonic familiars to drive your style rank from D to Smokin’ Sexy Style.',
+    description: 'Devil May Cry 5 is an action game about Nero, Dante and V fighting a demon invasion in Red Grave City. Varied combos raise your style rank, whether you’re using Nero’s prosthetic Devil Breakers, switching Dante’s combat styles or directing V’s familiars.',
   },
   gallery: [
     {

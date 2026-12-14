@@ -174,5 +174,17 @@
   "/warhammer-40000-space-marine-2/subject.webp": {
     "src": "/warhammer-40000-space-marine-2/hero/subject-1440.webp",
     "srcSet": "/warhammer-40000-space-marine-2/hero/subject-768.webp 768w, /warhammer-40000-space-marine-2/hero/subject-1080.webp 1080w, /warhammer-40000-space-marine-2/hero/subject-1440.webp 1440w"
+  },
+  "/007-first-light/environment.webp": {
+    "src": "/007-first-light/hero/environment-1440.webp",
+    "srcSet": "/007-first-light/hero/environment-768.webp 768w, /007-first-light/hero/environment-1080.webp 1080w, /007-first-light/hero/environment-1440.webp 1440w"
+  },
+  "/007-first-light/middle.webp": {
+    "src": "/007-first-light/hero/middle-1440.webp",
+    "srcSet": "/007-first-light/hero/middle-768.webp 768w, /007-first-light/hero/middle-1080.webp 1080w, /007-first-light/hero/middle-1440.webp 1440w"
+  },
+  "/007-first-light/subject.webp": {
+    "src": "/007-first-light/hero/subject-760.webp",
+    "srcSet": "/007-first-light/hero/subject-760.webp 760w"
   }
 }

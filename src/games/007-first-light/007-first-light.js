@@ -1,0 +1,156 @@
+const id = '007-first-light';
+const media = `/${id}`;
+const ioiOfficial = 'https://ioi.dk/007firstlightgame';
+const psStore = 'https://www.playstation.com/en-us/games/007-first-light/';
+
+export const firstLight = {
+  id,
+  title: '007 First Light',
+  titleLines: ['007', 'First Light'],
+  titleArtwork: {
+    src: `${media}/title.webp`,
+    width: 1200,
+    height: 206,
+    source: psStore,
+  },
+  studio: 'IO Interactive',
+  genre: 'Espionage Action-Adventure',
+  release: 'May 27, 2026',
+  platforms: 'PC · PS5 · Xbox Series X|S',
+  tagline: 'A 26-year-old James Bond enters MI6’s revived Double-0 programme to earn his number.',
+  theme: {
+    '--canvas': '#0b0a09',
+    '--surface': '#161310',
+    '--paper': '#f4efe6',
+    '--muted': '#b8ad9b',
+    '--accent': '#d9ae62',
+    '--ink': '#0c0b09',
+  },
+  scene: {
+    atmosphere: 'first-light',
+    effect: 'gunbarrel-iris',
+    layers: [
+      { role: 'environment', src: `${media}/environment.webp`, depth: 7, source: psStore },
+      { role: 'middle', src: `${media}/middle.webp`, depth: 19, source: psStore },
+      { role: 'subject', src: `${media}/subject.webp`, depth: 40, source: ioiOfficial },
+    ],
+  },
+  journal: {
+    backdrop: `${media}/environment.webp`,
+    artwork: psStore,
+    credit: 'Key art backdrop · IO Interactive / PlayStation Store',
+    theme: {
+      '--canvas': '#0b0a09',
+      '--surface': '#15120f',
+      '--paper': '#f4efe6',
+      '--muted': '#bab09f',
+      '--accent': '#dfb568',
+      '--line': '#d9ae6238',
+    },
+  },
+  overview: {
+    title: 'Earn the number',
+    description: '007 First Light is an espionage action-adventure about a young James Bond training with MI6. Missions let Bond sneak past guards, bluff his way into restricted areas, or fight when his cover breaks.',
+  },
+  gallery: [
+    {
+      title: 'Grand Carpathian Hotel',
+      description: 'An alpine estate in Slovakia hosting the World Chess Championship turns into a high-stakes surveillance hunt for a rogue operative.',
+      src: `${media}/world-slovakia.webp`,
+      alt: 'The Grand Carpathian Hotel nestled among misty pine forests beneath snow-dusted Slovakian peaks.',
+      source: ioiOfficial,
+    },
+    {
+      title: 'Q Branch & Aston Martin',
+      description: 'Inside MI6’s engineering vault, Q outfits Bond with field-altering hardware—from the Q-Watch and Dart Phone to bespoke interceptors.',
+      src: `${media}/world-q-branch.webp`,
+      alt: 'Agents gather inside Q Branch around a silver Aston Martin Valhalla and workshop gantries.',
+      source: psStore,
+    },
+    {
+      title: 'Alpine Pursuit',
+      description: 'When stealth breaks, missions spill onto mountain roads at full throttle with gunfire, escapes, and improvised vehicular takedowns.',
+      src: `${media}/world-pursuit.webp`,
+      alt: 'An amber classic coupe speeds around a mountain bend beneath stone arches.',
+      source: psStore,
+    },
+    {
+      title: 'Aleph, Mauritania',
+      description: 'A humid black-market stronghold ruled by Bawma, where smugglers, mercenaries, and shadowed catwalks hide critical intelligence.',
+      src: `${media}/world-aleph.webp`,
+      alt: 'Armed figures watch from catwalks above a neon-lit subterranean crocodile pit in Aleph.',
+      source: ioiOfficial,
+    },
+    {
+      title: 'Vietnam Coast',
+      description: 'Undercover infiltration shifts from luxury tropical resorts to limestone sea cliffs and speedboat runs across emerald bays.',
+      src: `${media}/world-vietnam.webp`,
+      alt: 'A speedboat cuts across turquoise water between towering karst cliffs and red-sailed junks.',
+      source: psStore,
+    },
+    {
+      title: 'Iceland Outpost',
+      description: 'A remote government research site scarred by fire and ash becomes a proving ground against entrenched hostile forces.',
+      src: `${media}/world-iceland.webp`,
+      alt: 'Orange firelight and tracer rounds streak across dark volcanic rock in Iceland.',
+      source: ioiOfficial,
+    },
+  ],
+  castTitle: 'Allies, mentors, and threats',
+  cast: [
+    {
+      id: 'james-bond',
+      name: 'James Bond',
+      role: 'Double-0 recruit · Patrick Gibson',
+      description: 'Recruited from the Royal Navy after a daring act, the 26-year-old agent relies on sharp instincts and improvisation while learning the cost of discipline.',
+      portrait: `${media}/james-bond.webp`,
+      source: psStore,
+      sourceLabel: 'PlayStation Store cinematic still',
+    },
+    {
+      id: 'bawma',
+      name: 'Bawma',
+      role: 'King of Aleph · Lenny Kravitz',
+      description: 'Flamboyant, calculating, and dangerous, the black-market power broker commands Mauritania’s criminal underworld from his fortress at Aleph.',
+      portrait: `${media}/bawma.webp`,
+      source: psStore,
+      sourceLabel: 'PlayStation Store cinematic still',
+    },
+    {
+      id: 'john-greenway',
+      name: 'John Greenway',
+      role: 'MI6 mentor · Lennie James',
+      description: 'A former Double-0 turned strict instructor overseeing the revived programme, constantly clashing with Bond’s reckless, unorthodox streak.',
+      portrait: `${media}/john-greenway.webp`,
+      source: ioiOfficial,
+      sourceLabel: 'IO Interactive character key art',
+    },
+    {
+      id: 'miss-roth',
+      name: 'Miss Roth',
+      role: 'Elusive wild card · Noémie Nakai',
+      description: 'A charismatic thief moving beneath layered aliases across the conspiracy—forcing Bond to judge whether she is an ally or a trap.',
+      portrait: `${media}/miss-roth.webp`,
+      source: psStore,
+      sourceLabel: 'PlayStation Store cinematic still',
+    },
+  ],
+  trailer: 'https://www.youtube.com/watch?v=7wp3CkognPI',
+  official: ioiOfficial,
+  artwork: psStore,
+};
+
+export const firstLightRoster = {
+  protagonist: 'James Bond',
+  categories: ['Action-Adventure', 'Stealth'],
+  accent: '#d9ae62',
+  secondary: '#f4d99b',
+  // PlayStation Store official 007 First Light HERO_CHARACTER transparent cutout showing Bond aiming his pistol.
+  actionSrc: `${media}/action.webp`,
+  idleScale: 1.04,
+  idleX: 0,
+  idleY: 16,
+  actionScale: 1.28,
+  actionX: 16,
+  actionY: 7,
+};

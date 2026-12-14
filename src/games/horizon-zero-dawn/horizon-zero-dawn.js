@@ -48,7 +48,7 @@ export const horizonZeroDawn = {
   },
   overview: {
     title: 'A World Reclaimed by Steel and Wilds',
-    description: 'Tribes forage in the shadow of rusting skyscrapers while animalistic machines roam mountain passes and red-rock canyons. Armed with an ancient Focus earpiece and an override spear, Aloy tracks the Derangement from the Sacred Lands to the sun-spired capital of Meridian.',
+    description: 'Horizon Zero Dawn is an open-world action RPG about Aloy, a hunter exploring a future Earth where animal-like machines roam the ruins. Aloy can scan a machine with her Focus before a fight to spot weak points and choose which components to target.',
   },
   gallery: [
     {

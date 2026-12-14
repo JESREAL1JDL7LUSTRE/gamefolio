@@ -46,7 +46,7 @@ export const spaceMarine2 = {
   },
   overview: {
     title: 'The Recidious campaign',
-    description: 'On Kadaku, the Tyranids press through the jungle. In the hive city of Avarax, a fight for the streets gives way to a hunt for the Aurora device. The trail ends on Demerium, where the Thousand Sons tear open the sky.',
+    description: 'Warhammer 40,000: Space Marine 2 is a third-person shooter about Ultramarines lieutenant Titus fighting a Tyranid invasion. Swarms push his squad to switch between bolter fire and close combat.',
   },
   gallery: [
     { title: 'Demerium', description: 'The Aurora device opens a Warp rift above the ruins of a Necron tomb world.', src: `${media}/world-demerium.webp`, alt: 'A helmeted Ultramarine grips a bolter beside the blue Warp rift.', source: focus },

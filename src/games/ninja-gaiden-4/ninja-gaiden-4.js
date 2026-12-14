@@ -98,7 +98,7 @@ export const ninjaGaiden4 = {
   },
   overview: {
     title: 'Tokyo under the Dragon',
-    description: 'The Dark Dragon’s miasma falls as rain over a near-future Tokyo. Yakumo’s route cuts through rooftops, wind-battered mountain shrines and a flooded district watched by the Divine Dragon Order.',
+    description: 'Ninja Gaiden 4 is a hack-and-slash game that follows the ninja Yakumo through a near-future Tokyo beset by the Dark Dragon. Yakumo’s Bloodraven Form changes his weapon attacks while it drains his Bloodbind Gauge.',
   },
   gallery: [
     {

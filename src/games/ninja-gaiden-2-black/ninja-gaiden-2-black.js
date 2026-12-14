@@ -51,7 +51,7 @@ export const ninjaGaiden2Black = {
   },
   overview: {
     title: 'In pursuit of the Demon Statue',
-    description: 'The hunt starts in Sky City Tokyo and takes Ryu across the world. Team Ninja rebuilt the stages, characters, and lighting in Unreal Engine 5 for Black. Momiji, Ayane, and Rachel have playable chapters of their own.',
+    description: 'Ninja Gaiden 2 Black is an Unreal Engine 5 remaster of the hack-and-slash game Ninja Gaiden II. It follows Ryu Hayabusa in pursuit of the stolen Demon Statue, with playable chapters for Momiji, Ayane, and Rachel.',
   },
   gallery: [
     {

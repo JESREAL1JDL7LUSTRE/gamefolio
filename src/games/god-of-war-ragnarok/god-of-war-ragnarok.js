@@ -49,7 +49,7 @@ export const godOfWarRagnarok = {
   },
   overview: {
     title: 'Across the Nine Realms',
-    description: 'Three years into Fimbulwinter, snow buries Midgard and old alliances fracture. Kratos wants to keep Atreus alive; Atreus wants to know what Loki is meant to become. Together they open mystic gateways across dwarven mines, Vanir jungles, and storm-lashed deserts.',
+    description: 'God of War Ragnarök follows Kratos and Atreus through the Nine Realms as Fimbulwinter brings them closer to war. Kratos can switch between the frost of the Leviathan Axe and the fire of the Blades of Chaos to exploit enemy weaknesses.',
   },
   gallery: [
     {

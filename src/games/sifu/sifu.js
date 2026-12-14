@@ -65,7 +65,7 @@ export const sifu = {
   },
   overview: {
     title: 'The city after dark',
-    description: 'The search for the Dawn Group leads through clubs, galleries, and back rooms. Each district has its own rhythm, and every shortcut buys another chance to arrive at the final duel a little younger.',
+    description: 'Sifu is a kung fu beat ’em up about a martial artist hunting five assassins across a city. The fighter ages with each resurrection and carries that age into the next stage.',
   },
   gallery: [
     {

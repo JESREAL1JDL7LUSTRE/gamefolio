@@ -52,7 +52,7 @@ export const batmanArkhamKnight = {
   },
   overview: {
     title: 'Gotham after the evacuation',
-    description: 'The streets empty, but the city keeps running. Searchlights sweep over the islands, Oracle follows the trouble from her Clock Tower, and the Batmobile takes the roads Batman can’t reach from the rooftops.',
+    description: 'Batman: Arkham Knight is an open-world action game set in Gotham after Scarecrow forces an evacuation. Batman can glide between rooftops and bring the Batmobile into street chases.',
   },
   gallery: [
     {

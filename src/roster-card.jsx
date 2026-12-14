@@ -99,7 +99,6 @@ export function RosterCard({ game, active = false, onActivate, onDeactivate }) {
       <MotionLink
         href={`/games/${game.id}`}
         className="roster-card-link"
-        aria-label={`${game.title}, ${protagonist}`}
         onFocus={(event) => {
           if (event.currentTarget.matches(':focus-visible')) activate();
         }}

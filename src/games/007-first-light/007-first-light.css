@@ -1,0 +1,247 @@
+[data-game='007-first-light'] {
+  --hero-title-width: 600px;
+  --font-bond-display: var(--font-bond), 'Space Grotesk Variable', sans-serif;
+
+  .hero-surface {
+    background: linear-gradient(180deg, #14100b 0%, var(--canvas) 90%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -5%; }
+  .plane-environment img {
+    object-position: 62% 48%;
+    filter: saturate(0.96) contrast(1.04);
+    opacity: 1;
+  }
+
+  .plane-middle {
+    inset: -6% -4%;
+    width: auto;
+    height: auto;
+    opacity: 0.65;
+    mix-blend-mode: screen;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .plane-middle img {
+    object-position: 60% 44%;
+    filter: brightness(1.08) saturate(1.1);
+  }
+
+  .atmosphere-first-light {
+    inset: -10% -8% -4%;
+    background:
+      radial-gradient(ellipse 46% 36% at 68% 24%, #e5be7630, transparent 70%),
+      radial-gradient(ellipse 42% 30% at 46% 74%, #9e73311c, transparent 72%);
+  }
+
+  .first-light-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .first-light-canvas-back { z-index: 1; }
+  .first-light-canvas-front { z-index: 2; }
+
+  .gunbarrel-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 58% 42% at 72% 38%, #f4d6942e, transparent 68%),
+      radial-gradient(ellipse 68% 46% at 72% 38%, transparent 32%, #080706b8 84%);
+  }
+
+  .gunbarrel-iris-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0b0a09cc 14%, transparent 36%),
+      linear-gradient(90deg, #0b0a09fa 0%, #0b0a09ea 26%, #0b0a098c 46%, #0b0a0918 72%),
+      linear-gradient(180deg, #09080799, transparent 24%);
+  }
+
+  .plane-subject {
+    width: clamp(380px, min(40vw, 52svh), 520px);
+    right: 7%;
+    top: clamp(22px, 3svh, 44px);
+    bottom: auto;
+    filter: drop-shadow(-18px 18px 34px #040302e0);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 78%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 78%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork {
+    width: min(45vw, var(--hero-title-width));
+  }
+
+  .hero-title-artwork img {
+    filter: drop-shadow(0 10px 22px #050403eb);
+  }
+
+  .hero-tagline {
+    max-width: 40ch;
+    color: #f4efe6;
+  }
+
+  .hero-meta {
+    max-width: 56ch;
+    color: #cfc4b2;
+  }
+
+  .hero-trailer {
+    border-color: #d9ae628c;
+    background: #14110de8;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+  }
+
+  .hero-trailer:hover {
+    border-color: #f4d99b;
+    background: #211b13f2;
+  }
+
+  .game-atmosphere { opacity: 0.56; }
+
+  .world-section { padding-top: clamp(44px, 6vw, 86px); }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.22;
+    object-position: 65% 40%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.16;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-bond-display);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.04;
+    text-transform: uppercase;
+  }
+
+  .section-eyebrow { color: var(--accent); }
+
+  .gallery-frame {
+    aspect-ratio: 2.15;
+    border-color: var(--line);
+  }
+
+  .gallery-frame figcaption { color: #f4efe6; }
+  .gallery-frame figcaption strong {
+    font: 600 clamp(22px, 2.8vw, 38px)/1.08 var(--font-bond-display);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, #0b0a09e6 0%, #0b0a0972 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 5%, #0b0a09f2 34%, #0b0a0980 58%, #0b0a0918 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .cast-section h2 {
+    text-shadow: 0 4px 28px rgba(11, 10, 9, 0.86);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 62% center;
+    opacity: 0.42;
+    filter: saturate(0.84) brightness(0.76);
+  }
+
+  .cast-art {
+    width: min(69%, 1240px);
+  }
+
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 36%), linear-gradient(transparent 0%, #000 9%, #000 74%, transparent 100%);
+    filter: saturate(1.03) contrast(1.04);
+  }
+
+  .cast-james-bond .plane-cast-portrait img { object-position: 60% 24%; }
+  .cast-bawma .plane-cast-portrait img { object-position: 54% 22%; }
+  .cast-john-greenway .plane-cast-portrait { left: 10%; }
+  .cast-john-greenway .plane-cast-portrait img { object-position: 62% 12%; }
+  .cast-miss-roth .plane-cast-portrait img { object-position: 52% 22%; }
+
+  .log-sections {
+    background: #120f0cd9;
+  }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 3%;
+      width: clamp(320px, min(46vw, 50svh), 450px);
+    }
+    .hero-copy .hero-title-artwork {
+      width: min(50vw, 480px);
+    }
+  }
+
+  @media (max-width: 660px) {
+    .plane-environment { inset: -4% -14%; }
+    .plane-environment img { object-position: 64% 40%; }
+    .plane-middle { opacity: 0.52; }
+    .plane-subject {
+      inset: 3svh auto auto 50%;
+      translate: -50% 0;
+      width: min(88vw, 380px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #0b0a09f7 26%, #0b0a09b2 45%, transparent 68%);
+    }
+    .hero-copy { padding-block: 48svh clamp(44px, 8svh, 74px); }
+    .hero-copy .hero-title-artwork { width: min(92%, 400px); }
+    .hero-meta { font-size: 12px; }
+    .cast-content {
+      min-height: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #0b0a0944 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+    .plane-cast-portrait img {
+      mask-image: linear-gradient(transparent, #000 9%, #000 72%, transparent);
+    }
+    .cast-john-greenway .plane-cast-portrait { left: 0; }
+    .cast-john-greenway .plane-cast-portrait img { object-position: 54% 12%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .first-light-canvas,
+    .gunbarrel-iris-canvas,
+    .gunbarrel-veil {
+      display: none;
+    }
+  }
+}

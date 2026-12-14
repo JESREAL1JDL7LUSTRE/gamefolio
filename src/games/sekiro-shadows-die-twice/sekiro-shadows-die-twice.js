@@ -51,7 +51,7 @@ export const sekiroShadowsDieTwice = {
   },
   overview: {
     title: 'Ashina in its last autumn',
-    description: 'Maples burn red over a castle town at war. The Wolf swings from rooftop to rooftop with a grappling hook, and the same hills hold a snowbound gorge, a burning temple and a palace lost in mist.',
+    description: 'Sekiro: Shadows Die Twice is an action-adventure game about a shinobi named Wolf in a fictional Sengoku-era Japan. In duels, well-timed deflections can break an opponent’s posture and open them up for a deathblow.',
   },
   gallery: [
     {

@@ -50,7 +50,7 @@ export const detroitBecomeHuman = {
   },
   overview: {
     title: 'Detroit after dark',
-    description: 'CyberLife androids work in homes, clubs, and streets across the city. As reports of deviancy spread, Connor’s investigations turn small observations into choices that can alter what happens in later chapters.',
+    description: 'Detroit: Become Human is a branching adventure about three androids in Detroit in 2038. When you play as Connor, finding a clue during an investigation can open choices that change how a scene ends.',
   },
   gallery: [
     {

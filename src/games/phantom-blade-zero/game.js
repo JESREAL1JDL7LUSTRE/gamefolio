@@ -48,7 +48,7 @@ export const flagship = {
   },
   overview: {
     title: 'Into the Phantom World',
-    description: 'Framed for the murder of the Order’s patriarch, an assassin named Soul has sixty-six days to find the truth. His pursuit takes him through a fractured Wulin where martial arts, ancient machines, and folk horror share the same streets.',
+    description: 'Phantom Blade Zero is a wuxia action RPG about Soul, an assassin framed for murder in the Wulin. Defeating bosses gives him new weapons, so the fighting styles he faces in duels become tools he can use.',
   },
   gallery: [
     { title: 'The Wulin', description: 'Hand-painted Chinese ink-wash maps guide Soul through the Wulin’s connected regions.', src: `${media}/wulin.webp`, alt: 'A stone path cuts through a dense bamboo forest' },

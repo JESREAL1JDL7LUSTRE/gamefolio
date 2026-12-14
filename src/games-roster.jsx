@@ -74,6 +74,7 @@ export function GamesRoster({ games }) {
       </header>
 
       <main className="roster-main page-width">
+        <h1 className="roster-title">Games roster</h1>
         <div className="roster-header">
           <div className="roster-search" role="search">
             <Search size={18} aria-hidden="true" />

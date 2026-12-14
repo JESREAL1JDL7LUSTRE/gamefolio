@@ -3,6 +3,7 @@ import '@fontsource/barlow-condensed/latin-900.css';
 import '@fontsource-variable/space-grotesk';
 import { Chakra_Petch, Cinzel, Cormorant_Garamond, IM_Fell_English_SC, Oxanium } from 'next/font/google';
 import localFont from 'next/font/local';
+import { siteUrl } from '../site-url.js';
 import './styles.css';
 
 const cinzel = Cinzel({
@@ -49,6 +50,7 @@ const dmc5Font = localFont({
 });
 
 export const metadata = {
+  metadataBase: siteUrl ? new URL(siteUrl) : undefined,
   title: { default: 'Gamefolio', template: '%s | Gamefolio' },
   description: 'A personal game diary.',
 };
