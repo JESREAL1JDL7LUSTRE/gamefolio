@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Montserrat, Shippori_Mincho } from 'next/font/google';
+import { Montserrat, Shippori_Mincho, Syne } from 'next/font/google';
 import { GameExperience } from '../../../game-experience';
 import { games, getGameBySlug } from '../../../games';
 import { JsonLd } from '../../../json-ld';
@@ -22,9 +22,18 @@ const montserrat = Montserrat({
   preload: false,
 });
 
+const syne = Syne({
+  subsets: ['latin'],
+  weight: ['700', '800'],
+  variable: '--font-split-fiction',
+  display: 'swap',
+  preload: false,
+});
+
 const routeFontClasses = {
   'sekiro-shadows-die-twice': shipporiMincho.variable,
   '007-first-light': montserrat.variable,
+  'split-fiction': syne.variable,
 };
 
 async function gameForRoute(params) {

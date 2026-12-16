@@ -186,5 +186,17 @@
   "/007-first-light/subject.webp": {
     "src": "/007-first-light/hero/subject-760.webp",
     "srcSet": "/007-first-light/hero/subject-760.webp 760w"
+  },
+  "/split-fiction/environment.webp": {
+    "src": "/split-fiction/hero/environment-1440.webp",
+    "srcSet": "/split-fiction/hero/environment-768.webp 768w, /split-fiction/hero/environment-1080.webp 1080w, /split-fiction/hero/environment-1440.webp 1440w"
+  },
+  "/split-fiction/middle.webp": {
+    "src": "/split-fiction/hero/middle-1440.webp",
+    "srcSet": "/split-fiction/hero/middle-768.webp 768w, /split-fiction/hero/middle-1080.webp 1080w, /split-fiction/hero/middle-1440.webp 1440w"
+  },
+  "/split-fiction/subject.webp": {
+    "src": "/split-fiction/hero/subject-1320.webp",
+    "srcSet": "/split-fiction/hero/subject-768.webp 768w, /split-fiction/hero/subject-1080.webp 1080w, /split-fiction/hero/subject-1320.webp 1320w"
   }
 }

@@ -7,6 +7,7 @@ import { FocusSpores } from './games/horizon-zero-dawn/focus-spores';
 import { GuidingWind } from './games/ghost-of-tsushima/guiding-wind';
 import { NightCityRain } from './games/cyberpunk-2077/night-city-rain';
 import { QliphothAsh } from './games/devil-may-cry-5/qliphoth-ash';
+import { SplitSparks } from './games/split-fiction/split-sparks';
 
 const streetDriftPositions = [9, 18, 24, 35, 43, 52, 58, 67, 77, 82, 91, 97];
 
@@ -112,6 +113,7 @@ const particleEffects = new Map([
   ['qliphoth', QliphothAsh],
   ['raccoon-rain', GothamRain],
   ['sifu-dust', PlagueAsh],
+  ['split-sparks', SplitSparks],
   ['warp-embers', SanguineEmbers],
   ['witcher-ash', PlagueAsh],
   ['wukong-embers', SanguineEmbers],
