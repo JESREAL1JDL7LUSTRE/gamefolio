@@ -16,6 +16,7 @@ import { GunbarrelIris } from './games/007-first-light/gunbarrel-iris';
 import { JudgmentCut } from './games/devil-may-cry-5/judgment-cut';
 import { NinjaDuel, setupNinjaDuel } from './games/ninja-gaiden-4/ninja-duel';
 import { EssenceBurst, setupEssenceBurst } from './games/ninja-gaiden-2-black/essence-burst';
+import { OrbitalDrop } from './games/helldivers-2/orbital-drop';
 import { getSceneImageProps, ScenePlane, useParallaxPointer } from './parallax';
 import { RealitySplit } from './games/split-fiction/reality-split';
 import { ShatteringGrace } from './games/elden-ring/shattering-grace';
@@ -491,6 +492,30 @@ const heroScrollSetups = {
       .set('.hero-surface', { pointerEvents: 'none' }, 0.82)
       .set('.hero-surface', { opacity: 0 }, 1);
   },
+  'orbital-drop': (heroEl, { orbitalScroll, compact }) => {
+    gsap.timeline({
+      defaults: { ease: 'none' },
+      scrollTrigger: {
+        trigger: heroEl,
+        start: 'top top',
+        end: () => `+=${heroEl.offsetHeight}`,
+        pin: true,
+        pinSpacing: false,
+        scrub: 0.24,
+      },
+      onUpdate() {
+        if (orbitalScroll) orbitalScroll.current = this.progress();
+      },
+    })
+      .to('.scene-scroll', { yPercent: -5, scale: 1.07, duration: 1 }, 0)
+      .to('.plane-middle', { yPercent: -10, scale: 1.09, duration: 0.85 }, 0)
+      .to('.scene-subject', { xPercent: compact ? 3 : 2, yPercent: 4, scale: 1.07, duration: 0.52, ease: 'sine.inOut' }, 0)
+      .to('.hero-copy', { yPercent: -10, autoAlpha: 0, duration: 0.32, ease: 'power1.in' }, 0.08)
+      .to('.orbital-drop-veil', { opacity: 0.78, duration: 0.2, ease: 'power2.out' }, 0.04)
+      .to('.orbital-drop-veil', { opacity: 0, duration: 0.26, ease: 'power1.in' }, 0.68)
+      .set('.hero-surface', { pointerEvents: 'none' }, 0.78)
+      .set('.hero-surface', { opacity: 0 }, 1);
+  },
   'ring-of-fire': (heroEl) => {
     const surface = heroEl.querySelector('.hero-surface');
     const ring = heroEl.querySelector('.fire-ring');
@@ -524,6 +549,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
   const focusScroll = useRef(0);
   const gunbarrelScroll = useRef(0);
   const splitScroll = useRef(0);
+  const orbitalScroll = useRef(0);
   const { pointerX, pointerY, pointerEvents } = useParallaxPointer();
   const { layers, atmosphere, effect, subjectCycle, glideSrc, tyrantSrc } = game.scene;
   const { titleArtwork } = game;
@@ -607,6 +633,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
     focusScroll.current = 0;
     gunbarrelScroll.current = 0;
     splitScroll.current = 0;
+    orbitalScroll.current = 0;
     const media = gsap.matchMedia();
     media.add({
       fullMotion: '(prefers-reduced-motion: no-preference)',
@@ -618,7 +645,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
         .from('.scene-subject', { y: 12, duration: 1.2 }, 0);
 
       const setup = heroScrollSetups[effect];
-      if (setup) return setup(hero.current, { ...conditions, breachScroll, graceScroll, judgmentScroll, focusScroll, gunbarrelScroll, splitScroll });
+      if (setup) return setup(hero.current, { ...conditions, breachScroll, graceScroll, judgmentScroll, focusScroll, gunbarrelScroll, splitScroll, orbitalScroll });
 
       gsap.timeline({
         defaults: { duration: 1, ease: 'none' },
@@ -635,6 +662,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       focusScroll.current = 0;
       gunbarrelScroll.current = 0;
       splitScroll.current = 0;
+      orbitalScroll.current = 0;
       media.revert();
     };
   }, { scope: hero, dependencies: [effect], revertOnUpdate: true });
@@ -690,6 +718,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
         {focusPulse && <div className="focus-veil" aria-hidden="true" />}
         {effect === 'gunbarrel-iris' && <div className="gunbarrel-veil" aria-hidden="true" />}
         {effect === 'reality-split' && <div className="split-rift-veil" aria-hidden="true" />}
+        {effect === 'orbital-drop' && <div className="orbital-drop-veil" aria-hidden="true" />}
         {perilousStrike && <div className="perilous-sign" aria-hidden="true"><span lang="ja">{'\u5371'}</span></div>}
         {effect === 'sifu-focus' && <div className="sifu-focus-mark" aria-hidden="true" />}
         {glideSrc && <div className="gotham-glide" aria-hidden="true"><img src={glideSrc} alt="" /></div>}
@@ -774,6 +803,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       {focusPulse && <FocusPulse progressRef={focusScroll} surfaceRef={surfaceRef} />}
       {effect === 'gunbarrel-iris' && <GunbarrelIris progressRef={gunbarrelScroll} surfaceRef={surfaceRef} />}
       {effect === 'reality-split' && <RealitySplit progressRef={splitScroll} surfaceRef={surfaceRef} />}
+      {effect === 'orbital-drop' && <OrbitalDrop progressRef={orbitalScroll} surfaceRef={surfaceRef} />}
     </section>
   );
 }

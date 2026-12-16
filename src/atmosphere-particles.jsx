@@ -6,6 +6,7 @@ import { FirstLightMotes } from './games/007-first-light/first-light-motes';
 import { FocusSpores } from './games/horizon-zero-dawn/focus-spores';
 import { GuidingWind } from './games/ghost-of-tsushima/guiding-wind';
 import { NightCityRain } from './games/cyberpunk-2077/night-city-rain';
+import { OrbitalEmbers } from './games/helldivers-2/orbital-embers';
 import { QliphothAsh } from './games/devil-may-cry-5/qliphoth-ash';
 import { SplitSparks } from './games/split-fiction/split-sparks';
 
@@ -109,6 +110,7 @@ const particleEffects = new Map([
   ['manhattan', ManhattanDrift],
   ['miasma-rain', GothamRain],
   ['night-city', NightCityRain],
+  ['orbital-embers', OrbitalEmbers],
   ['plague-ash', PlagueAsh],
   ['qliphoth', QliphothAsh],
   ['raccoon-rain', GothamRain],

@@ -198,5 +198,17 @@
   "/split-fiction/subject.webp": {
     "src": "/split-fiction/hero/subject-1320.webp",
     "srcSet": "/split-fiction/hero/subject-768.webp 768w, /split-fiction/hero/subject-1080.webp 1080w, /split-fiction/hero/subject-1320.webp 1320w"
+  },
+  "/helldivers-2/environment.webp": {
+    "src": "/helldivers-2/hero/environment-1440.webp",
+    "srcSet": "/helldivers-2/hero/environment-768.webp 768w, /helldivers-2/hero/environment-1080.webp 1080w, /helldivers-2/hero/environment-1440.webp 1440w"
+  },
+  "/helldivers-2/middle.webp": {
+    "src": "/helldivers-2/hero/middle-1440.webp",
+    "srcSet": "/helldivers-2/hero/middle-768.webp 768w, /helldivers-2/hero/middle-1080.webp 1080w, /helldivers-2/hero/middle-1440.webp 1440w"
+  },
+  "/helldivers-2/subject-salute.webp": {
+    "src": "/helldivers-2/hero/subject-salute-639.webp",
+    "srcSet": "/helldivers-2/hero/subject-salute-639.webp 639w"
   }
 }

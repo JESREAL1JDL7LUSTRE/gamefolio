@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Montserrat, Shippori_Mincho, Syne } from 'next/font/google';
+import { Montserrat, Saira_Condensed, Shippori_Mincho, Syne } from 'next/font/google';
 import { GameExperience } from '../../../game-experience';
 import { games, getGameBySlug } from '../../../games';
 import { JsonLd } from '../../../json-ld';
@@ -30,10 +30,19 @@ const syne = Syne({
   preload: false,
 });
 
+const sairaCondensed = Saira_Condensed({
+  subsets: ['latin'],
+  weight: ['700', '800'],
+  variable: '--font-helldivers',
+  display: 'swap',
+  preload: false,
+});
+
 const routeFontClasses = {
   'sekiro-shadows-die-twice': shipporiMincho.variable,
   '007-first-light': montserrat.variable,
   'split-fiction': syne.variable,
+  'helldivers-2': sairaCondensed.variable,
 };
 
 async function gameForRoute(params) {

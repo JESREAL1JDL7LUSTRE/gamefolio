@@ -9,6 +9,7 @@ import { eldenRing } from './games/elden-ring/elden-ring.js';
 import { flagship } from './games/phantom-blade-zero/game.js';
 import { ghostOfTsushima } from './games/ghost-of-tsushima/ghost-of-tsushima.js';
 import { godOfWarRagnarok } from './games/god-of-war-ragnarok/god-of-war-ragnarok.js';
+import { helldivers2, helldivers2Roster } from './games/helldivers-2/helldivers-2.js';
 import { horizonZeroDawn, horizonZeroDawnRoster } from './games/horizon-zero-dawn/horizon-zero-dawn.js';
 import { marvelsSpiderManRemastered, marvelsSpiderManRemasteredRoster } from './games/marvels-spider-man-remastered/marvels-spider-man-remastered.js';
 import { ninjaGaiden2Black, ninjaGaiden2BlackRoster } from './games/ninja-gaiden-2-black/ninja-gaiden-2-black.js';
@@ -44,6 +45,7 @@ export const games = [
   spaceMarine2,
   firstLight,
   splitFiction,
+  helldivers2,
 ];
 
 export const homeFavoriteIds = [
@@ -142,6 +144,7 @@ export const rosterMeta = {
   [spaceMarine2.id]: spaceMarine2Roster,
   [firstLight.id]: firstLightRoster,
   [splitFiction.id]: splitFictionRoster,
+  [helldivers2.id]: helldivers2Roster,
 };
 
 export function getGameBySlug(slug) {
