@@ -1,0 +1,173 @@
+[data-game='assassins-creed-iii'] {
+  --hero-title-width: 440px;
+  --font-frontier: var(--font-phantom), 'IM Fell English SC', Georgia, serif;
+
+  .hero-surface {
+    background: linear-gradient(120deg, #080d13 0%, #0b1118 58%, #161820 100%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -4%; }
+  .plane-environment img {
+    object-position: 60% 44%;
+    filter: saturate(0.88) contrast(1.06);
+    opacity: 0.92;
+  }
+
+  .frontier-snow-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .frontier-snow-back { z-index: 1; }
+  .frontier-snow-front { z-index: 2; }
+
+  .tomahawk-cleave-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 46% 58% at 64% 52%, #8cb8de2c, transparent 70%),
+      linear-gradient(64deg, transparent 36%, #d941361f 52%, transparent 66%);
+  }
+
+  .tomahawk-cleave-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0b1118e0 14%, transparent 38%),
+      linear-gradient(90deg, #080d13f7 0%, #080d13df 28%, #080d1374 52%, #080d1314 76%),
+      linear-gradient(180deg, #070a0f94, transparent 22%);
+  }
+
+  .plane-subject {
+    width: clamp(480px, min(48vw, 84svh), 760px);
+    right: clamp(1%, 4vw, 8%);
+    top: auto;
+    bottom: 0%;
+    filter: drop-shadow(-14px 10px 26px #06090ed8);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 84%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 84%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork { width: min(38vw, var(--hero-title-width)); }
+  .hero-title-artwork img { filter: drop-shadow(0 10px 26px #04070be6); }
+
+  .hero-tagline { max-width: 42ch; color: #eff3f8; }
+  .hero-meta { max-width: 56ch; color: #c4cedb; }
+
+  .hero-trailer {
+    border-color: #d9413678;
+    background: #0b1118eb;
+  }
+  .hero-trailer:hover {
+    border-color: #d94136;
+    background: #131d29f5;
+  }
+
+  .game-atmosphere { opacity: 0.48; }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.16;
+    object-position: 62% 38%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.12;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-frontier);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.04;
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; border-color: var(--line); }
+  .gallery-frame figcaption { color: #eff3f8; }
+  .gallery-frame figcaption strong {
+    font: 400 clamp(25px, 3.1vw, 42px)/1.04 var(--font-frontier);
+    letter-spacing: 0.04em;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, var(--canvas) 0%, #0d141d70 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 5%, #0d141df2 34%, #0d141d82 58%, #0d141d18 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 60% center;
+    opacity: 0.34;
+    filter: saturate(0.84) brightness(0.7);
+  }
+
+  .cast-art { width: min(69%, 1240px); }
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 32%), linear-gradient(transparent 0%, #000 8%, #000 78%, transparent 100%);
+  }
+
+  .cast-connor .plane-cast-portrait img { object-position: 50% 24%; }
+  .cast-haytham-kenway .plane-cast-portrait img { object-position: 54% 22%; }
+  .cast-charles-lee .plane-cast-portrait img { object-position: 56% 18%; }
+  .cast-achilles-davenport .plane-cast-portrait img { object-position: 36% 24%; }
+
+  .log-sections { background: #101822dc; }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 2%;
+      width: clamp(360px, min(46vw, 62svh), 520px);
+    }
+    .hero-copy .hero-title-artwork { width: min(44vw, 380px); }
+  }
+
+  @media (max-width: 660px) {
+    .plane-subject {
+      inset: 7svh auto auto 50%;
+      translate: -50% 0;
+      width: min(92vw, 390px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #0b1118f5 28%, #0b1118b5 48%, transparent 72%);
+    }
+    .hero-copy { padding-block: 41svh clamp(36px, 6svh, 58px); }
+    .hero-copy .hero-title-artwork { width: min(74%, 285px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #0d141d44 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .frontier-snow-canvas,
+    .tomahawk-cleave-canvas,
+    .tomahawk-cleave-veil {
+      display: none;
+    }
+  }
+}

@@ -1,14 +1,22 @@
 'use client';
 
+import { BosphorusEmbers } from './games/assassins-creed-revelations/bosphorus-embers';
+import { CaribbeanSpray } from './games/assassins-creed-iv-black-flag/caribbean-spray';
 import { ErdtreeEmbers } from './games/elden-ring/erdtree-embers';
 import { FimbulwinterSnow } from './games/god-of-war-ragnarok/fimbulwinter-snow';
 import { FirstLightMotes } from './games/007-first-light/first-light-motes';
 import { FocusSpores } from './games/horizon-zero-dawn/focus-spores';
+import { FrontierSnow } from './games/assassins-creed-iii/frontier-snow';
 import { GuidingWind } from './games/ghost-of-tsushima/guiding-wind';
+import { LevantFeathers } from './games/assassins-creed/levant-feathers';
+import { LondonSoot } from './games/assassins-creed-syndicate/london-soot';
 import { NightCityRain } from './games/cyberpunk-2077/night-city-rain';
 import { OrbitalEmbers } from './games/helldivers-2/orbital-embers';
+import { ParisEmbers } from './games/assassins-creed-unity/paris-embers';
 import { QliphothAsh } from './games/devil-may-cry-5/qliphoth-ash';
+import { RomeAsh } from './games/assassins-creed-brotherhood/rome-ash';
 import { SplitSparks } from './games/split-fiction/split-sparks';
+import { VeniceSparks } from './games/assassins-creed-ii/venice-sparks';
 
 const streetDriftPositions = [9, 18, 24, 35, 43, 52, 58, 67, 77, 82, 91, 97];
 
@@ -98,6 +106,8 @@ function DetroitSignals() {
 
 const particleEffects = new Map([
   ['ashina-maple', AshinaMaple],
+  ['bosphorus-embers', BosphorusEmbers],
+  ['caribbean-spray', CaribbeanSpray],
   ['cordyceps', (props) => <PlagueAsh {...props} positions={cordycepsPositions} />],
   ['detroit-signals', DetroitSignals],
   ['erdtree', ErdtreeEmbers],
@@ -105,17 +115,23 @@ const particleEffects = new Map([
   ['fimbulwinter', FimbulwinterSnow],
   ['first-light', FirstLightMotes],
   ['focus', FocusSpores],
+  ['frontier-snow', FrontierSnow],
   ['gotham-rain', GothamRain],
   ['guiding-wind', GuidingWind],
+  ['levant-feathers', LevantFeathers],
+  ['london-soot', LondonSoot],
   ['manhattan', ManhattanDrift],
   ['miasma-rain', GothamRain],
   ['night-city', NightCityRain],
   ['orbital-embers', OrbitalEmbers],
+  ['paris-embers', ParisEmbers],
   ['plague-ash', PlagueAsh],
   ['qliphoth', QliphothAsh],
   ['raccoon-rain', GothamRain],
+  ['rome-ash', RomeAsh],
   ['sifu-dust', PlagueAsh],
   ['split-sparks', SplitSparks],
+  ['venice-sparks', VeniceSparks],
   ['warp-embers', SanguineEmbers],
   ['witcher-ash', PlagueAsh],
   ['wukong-embers', SanguineEmbers],

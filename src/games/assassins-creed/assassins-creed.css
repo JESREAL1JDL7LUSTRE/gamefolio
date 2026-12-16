@@ -1,0 +1,190 @@
+[data-game='assassins-creed'] {
+  --hero-title-width: 560px;
+  --font-levant: var(--font-ragnarok), 'Cinzel', Georgia, serif;
+
+  .hero-surface {
+    background: linear-gradient(120deg, #0b0f11 0%, #0e1214 58%, #1a1712 100%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -4%; }
+  .plane-environment img {
+    object-position: 60% 42%;
+    filter: saturate(0.86) contrast(1.06);
+    opacity: 0.92;
+  }
+
+  .levant-feathers-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .levant-feathers-back { z-index: 1; }
+  .levant-feathers-front { z-index: 2; }
+
+  .animus-desync-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 46% 58% at 64% 52%, #7fd4e828, transparent 70%),
+      linear-gradient(118deg, transparent 36%, #7fd4e81f 52%, transparent 66%);
+  }
+
+  .animus-desync-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0e1214e0 14%, transparent 38%),
+      linear-gradient(90deg, #0b0f11f7 0%, #0b0f11de 28%, #0b0f1174 52%, #0b0f1114 76%),
+      linear-gradient(180deg, #090c0e94, transparent 22%);
+  }
+
+  .plane-subject {
+    width: clamp(240px, min(25vw, 40svh), 410px);
+    right: clamp(7%, 11vw, 15%);
+    top: clamp(22px, 3.5svh, 46px);
+    bottom: auto;
+    filter: drop-shadow(-14px 10px 26px #07090ad8);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 84%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 84%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork {
+    width: min(44vw, var(--hero-title-width));
+  }
+
+  .hero-title-artwork img {
+    filter: drop-shadow(0 10px 26px #050709e6);
+  }
+
+  .hero-tagline {
+    max-width: 42ch;
+    color: #f2ede2;
+  }
+
+  .hero-meta {
+    max-width: 56ch;
+    color: #cfd2ca;
+  }
+
+  .hero-trailer {
+    border-color: #7fd4e878;
+    background: #0e1214eb;
+  }
+  .hero-trailer:hover {
+    border-color: #7fd4e8;
+    background: #171d20f5;
+  }
+
+  .game-atmosphere { opacity: 0.48; }
+
+  .journal-backdrop {
+    mix-blend-mode: multiply;
+    opacity: 0.32;
+    object-position: 62% 28%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(#000 20%, transparent 95%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.24;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 8%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-levant);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.02;
+  }
+
+  .gallery-frame {
+    aspect-ratio: 2.15;
+    border-color: var(--line);
+  }
+
+  .gallery-frame figcaption { color: #f4efe4; }
+  .gallery-frame figcaption strong {
+    font: 700 clamp(24px, 3vw, 40px)/1.04 var(--font-levant);
+    letter-spacing: 0.02em;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, var(--canvas) 0%, #ece5d770 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 4%, #ece5d7eb 33%, #ece5d77c 56%, #ece5d714 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 62% center;
+    opacity: 0.36;
+    filter: saturate(0.75) brightness(0.92);
+  }
+
+  .cast-art { width: min(69%, 1240px); }
+
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 32%), linear-gradient(transparent 0%, #000 8%, #000 78%, transparent 100%);
+  }
+
+  .cast-altair .plane-cast-portrait img { object-position: 34% 20%; }
+  .cast-al-mualim .plane-cast-portrait img { object-position: 54% 26%; }
+  .cast-robert-de-sable .plane-cast-portrait img { object-position: 58% 24%; }
+  .cast-malik-al-sayf .plane-cast-portrait img { object-position: 68% 22%; }
+
+  .log-sections { background: #e3dac6d6; }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 4%;
+      width: clamp(270px, min(34vw, 50svh), 390px);
+    }
+    .hero-copy .hero-title-artwork { width: min(50vw, 440px); }
+  }
+
+  @media (max-width: 660px) {
+    .plane-subject {
+      inset: 8svh auto auto 50%;
+      translate: -50% 0;
+      width: min(56vw, 240px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #0e1214f5 28%, #0e1214b5 48%, transparent 72%);
+    }
+    .hero-copy { padding-block: 47svh clamp(44px, 8svh, 74px); }
+    .hero-copy .hero-title-artwork { width: min(92%, 380px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #ece5d744 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .levant-feathers-canvas,
+    .animus-desync-canvas,
+    .animus-desync-veil {
+      display: none;
+    }
+  }
+}

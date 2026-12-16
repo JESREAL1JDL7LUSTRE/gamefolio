@@ -1,4 +1,12 @@
 import { aPlagueTaleInnocence, aPlagueTaleInnocenceRoster } from './games/a-plague-tale-innocence/a-plague-tale-innocence.js';
+import { assassinsCreed, assassinsCreedRoster } from './games/assassins-creed/assassins-creed.js';
+import { assassinsCreedBrotherhood, assassinsCreedBrotherhoodRoster } from './games/assassins-creed-brotherhood/assassins-creed-brotherhood.js';
+import { assassinsCreedII, assassinsCreedIIRoster } from './games/assassins-creed-ii/assassins-creed-ii.js';
+import { assassinsCreedIII, assassinsCreedIIIRoster } from './games/assassins-creed-iii/assassins-creed-iii.js';
+import { assassinsCreedIVBlackFlag, assassinsCreedIVBlackFlagRoster } from './games/assassins-creed-iv-black-flag/assassins-creed-iv-black-flag.js';
+import { assassinsCreedRevelations, assassinsCreedRevelationsRoster } from './games/assassins-creed-revelations/assassins-creed-revelations.js';
+import { assassinsCreedSyndicate, assassinsCreedSyndicateRoster } from './games/assassins-creed-syndicate/assassins-creed-syndicate.js';
+import { assassinsCreedUnity, assassinsCreedUnityRoster } from './games/assassins-creed-unity/assassins-creed-unity.js';
 import { firstLight, firstLightRoster } from './games/007-first-light/007-first-light.js';
 import { batmanArkhamKnight, batmanArkhamKnightRoster } from './games/batman-arkham-knight/batman-arkham-knight.js';
 import { blackMythWukong, blackMythWukongRoster } from './games/black-myth-wukong/black-myth-wukong.js';
@@ -46,6 +54,14 @@ export const games = [
   firstLight,
   splitFiction,
   helldivers2,
+  assassinsCreed,
+  assassinsCreedII,
+  assassinsCreedBrotherhood,
+  assassinsCreedRevelations,
+  assassinsCreedIII,
+  assassinsCreedIVBlackFlag,
+  assassinsCreedUnity,
+  assassinsCreedSyndicate,
 ];
 
 export const homeFavoriteIds = [
@@ -145,6 +161,14 @@ export const rosterMeta = {
   [firstLight.id]: firstLightRoster,
   [splitFiction.id]: splitFictionRoster,
   [helldivers2.id]: helldivers2Roster,
+  [assassinsCreed.id]: assassinsCreedRoster,
+  [assassinsCreedII.id]: assassinsCreedIIRoster,
+  [assassinsCreedBrotherhood.id]: assassinsCreedBrotherhoodRoster,
+  [assassinsCreedRevelations.id]: assassinsCreedRevelationsRoster,
+  [assassinsCreedIII.id]: assassinsCreedIIIRoster,
+  [assassinsCreedIVBlackFlag.id]: assassinsCreedIVBlackFlagRoster,
+  [assassinsCreedUnity.id]: assassinsCreedUnityRoster,
+  [assassinsCreedSyndicate.id]: assassinsCreedSyndicateRoster,
 };
 
 export function getGameBySlug(slug) {

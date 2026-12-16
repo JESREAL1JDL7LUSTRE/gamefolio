@@ -1,0 +1,173 @@
+[data-game='assassins-creed-unity'] {
+  --hero-title-width: 470px;
+  --font-paris: var(--font-elden), 'Cormorant Garamond', Georgia, serif;
+
+  .hero-surface {
+    background: linear-gradient(120deg, #070911 0%, #0b0e18 58%, #181018 100%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -4%; }
+  .plane-environment img {
+    object-position: 60% 42%;
+    filter: saturate(0.92) contrast(1.06);
+    opacity: 0.92;
+  }
+
+  .paris-embers-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .paris-embers-back { z-index: 1; }
+  .paris-embers-front { z-index: 2; }
+
+  .phantom-blade-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 46% 58% at 64% 52%, #e044442e, transparent 70%),
+      linear-gradient(152deg, transparent 36%, #4a80e822 52%, transparent 66%);
+  }
+
+  .phantom-blade-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0b0e18e0 14%, transparent 38%),
+      linear-gradient(90deg, #080a12f7 0%, #080a12df 28%, #080a1274 52%, #080a1214 76%),
+      linear-gradient(180deg, #06080e94, transparent 22%);
+  }
+
+  .plane-subject {
+    width: clamp(285px, min(29vw, 48svh), 455px);
+    right: clamp(6%, 10vw, 14%);
+    top: clamp(24px, 4svh, 48px);
+    bottom: auto;
+    filter: drop-shadow(-14px 10px 26px #05070dd8);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 84%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 84%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork { width: min(40vw, var(--hero-title-width)); }
+  .hero-title-artwork img { filter: drop-shadow(0 10px 26px #04060ce6); }
+
+  .hero-tagline { max-width: 42ch; color: #f4f2ec; }
+  .hero-meta { max-width: 56ch; color: #c4cbdd; }
+
+  .hero-trailer {
+    border-color: #e0444478;
+    background: #0b0e18eb;
+  }
+  .hero-trailer:hover {
+    border-color: #e04444;
+    background: #131829f5;
+  }
+
+  .game-atmosphere { opacity: 0.48; }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.16;
+    object-position: 62% 38%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.12;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-paris);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.02;
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; border-color: var(--line); }
+  .gallery-frame figcaption { color: #f4f2ec; }
+  .gallery-frame figcaption strong {
+    font: 700 clamp(26px, 3.2vw, 44px)/1.02 var(--font-paris);
+    letter-spacing: -0.01em;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, var(--canvas) 0%, #0e111b70 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 5%, #0e111bf2 34%, #0e111b82 58%, #0e111b18 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 60% center;
+    opacity: 0.34;
+    filter: saturate(0.84) brightness(0.7);
+  }
+
+  .cast-art { width: min(69%, 1240px); }
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 32%), linear-gradient(transparent 0%, #000 8%, #000 78%, transparent 100%);
+  }
+
+  .cast-arno-dorian .plane-cast-portrait img { object-position: 58% 18%; }
+  .cast-francois-thomas-germain .plane-cast-portrait img { object-position: 60% 20%; }
+  .cast-elise-de-la-serre .plane-cast-portrait img { object-position: 58% 18%; }
+  .cast-pierre-bellec .plane-cast-portrait img { object-position: 58% 18%; }
+
+  .log-sections { background: #121625dc; }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 3%;
+      width: clamp(280px, min(36vw, 50svh), 410px);
+    }
+    .hero-copy .hero-title-artwork { width: min(46vw, 400px); }
+  }
+
+  @media (max-width: 660px) {
+    .plane-subject {
+      inset: 8svh auto auto 50%;
+      translate: -50% 0;
+      width: min(58vw, 250px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #0b0e18f5 28%, #0b0e18b5 48%, transparent 72%);
+    }
+    .hero-copy { padding-block: 47svh clamp(44px, 8svh, 74px); }
+    .hero-copy .hero-title-artwork { width: min(86%, 340px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #0e111b44 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .paris-embers-canvas,
+    .phantom-blade-canvas,
+    .phantom-blade-veil {
+      display: none;
+    }
+  }
+}

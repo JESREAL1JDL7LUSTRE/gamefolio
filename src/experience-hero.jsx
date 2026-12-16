@@ -7,19 +7,27 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight, SquarePlay } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { getImageProps } from 'next/image';
+import { AnimusDesync, setupAnimusDesync } from './games/assassins-creed/animus-desync';
 import { BlackwallBreach } from './games/cyberpunk-2077/blackwall-breach';
+import { BroadsideWave, setupBroadsideWave } from './games/assassins-creed-iv-black-flag/broadside-wave';
+import { BrotherhoodSignal, setupBrotherhoodSignal } from './games/assassins-creed-brotherhood/brotherhood-signal';
 import { setupCordycepsBloom } from './games/the-last-of-us-part-i/cordyceps-bloom';
 import detailHeroImages from './detail-hero-images.json';
+import { EagleDive, setupEagleDive } from './games/assassins-creed-ii/eagle-dive';
 import { FireRing } from './games/black-myth-wukong/fire-ring';
 import { FocusPulse } from './games/horizon-zero-dawn/focus-pulse';
 import { GunbarrelIris } from './games/007-first-light/gunbarrel-iris';
+import { HookbladeSweep, setupHookbladeSweep } from './games/assassins-creed-revelations/hookblade-sweep';
 import { JudgmentCut } from './games/devil-may-cry-5/judgment-cut';
 import { NinjaDuel, setupNinjaDuel } from './games/ninja-gaiden-4/ninja-duel';
 import { EssenceBurst, setupEssenceBurst } from './games/ninja-gaiden-2-black/essence-burst';
 import { OrbitalDrop } from './games/helldivers-2/orbital-drop';
 import { getSceneImageProps, ScenePlane, useParallaxPointer } from './parallax';
+import { PhantomBlade, setupPhantomBlade } from './games/assassins-creed-unity/phantom-blade';
 import { RealitySplit } from './games/split-fiction/reality-split';
+import { RopeLauncher, setupRopeLauncher } from './games/assassins-creed-syndicate/rope-launcher';
 import { ShatteringGrace } from './games/elden-ring/shattering-grace';
+import { TomahawkCleave, setupTomahawkCleave } from './games/assassins-creed-iii/tomahawk-cleave';
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -52,6 +60,14 @@ function Embers() {
 
 const heroScrollSetups = {
   'essence-burst': (heroEl) => setupEssenceBurst(gsap, heroEl),
+  'animus-desync': (heroEl, ctx) => setupAnimusDesync(gsap, heroEl, ctx),
+  'eagle-dive': (heroEl, ctx) => setupEagleDive(gsap, heroEl, ctx),
+  'brotherhood-signal': (heroEl, ctx) => setupBrotherhoodSignal(gsap, heroEl, ctx),
+  'hookblade-sweep': (heroEl, ctx) => setupHookbladeSweep(gsap, heroEl, ctx),
+  'tomahawk-cleave': (heroEl, ctx) => setupTomahawkCleave(gsap, heroEl, ctx),
+  'broadside-wave': (heroEl, ctx) => setupBroadsideWave(gsap, heroEl, ctx),
+  'phantom-blade': (heroEl, ctx) => setupPhantomBlade(gsap, heroEl, ctx),
+  'rope-launcher': (heroEl, ctx) => setupRopeLauncher(gsap, heroEl, ctx),
   'ninja-duel': (heroEl) => setupNinjaDuel(gsap, heroEl),
   'cordyceps-bloom': (heroEl, { compact }) => setupCordycepsBloom(gsap, heroEl, compact),
   'warp-breach': (heroEl, { compact }) => {
@@ -550,6 +566,14 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
   const gunbarrelScroll = useRef(0);
   const splitScroll = useRef(0);
   const orbitalScroll = useRef(0);
+  const animusScroll = useRef(0);
+  const eagleScroll = useRef(0);
+  const brotherhoodScroll = useRef(0);
+  const hookbladeScroll = useRef(0);
+  const tomahawkScroll = useRef(0);
+  const broadsideScroll = useRef(0);
+  const phantomScroll = useRef(0);
+  const ropeScroll = useRef(0);
   const { pointerX, pointerY, pointerEvents } = useParallaxPointer();
   const { layers, atmosphere, effect, subjectCycle, glideSrc, tyrantSrc } = game.scene;
   const { titleArtwork } = game;
@@ -634,6 +658,14 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
     gunbarrelScroll.current = 0;
     splitScroll.current = 0;
     orbitalScroll.current = 0;
+    animusScroll.current = 0;
+    eagleScroll.current = 0;
+    brotherhoodScroll.current = 0;
+    hookbladeScroll.current = 0;
+    tomahawkScroll.current = 0;
+    broadsideScroll.current = 0;
+    phantomScroll.current = 0;
+    ropeScroll.current = 0;
     const media = gsap.matchMedia();
     media.add({
       fullMotion: '(prefers-reduced-motion: no-preference)',
@@ -645,7 +677,7 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
         .from('.scene-subject', { y: 12, duration: 1.2 }, 0);
 
       const setup = heroScrollSetups[effect];
-      if (setup) return setup(hero.current, { ...conditions, breachScroll, graceScroll, judgmentScroll, focusScroll, gunbarrelScroll, splitScroll, orbitalScroll });
+      if (setup) return setup(hero.current, { ...conditions, breachScroll, graceScroll, judgmentScroll, focusScroll, gunbarrelScroll, splitScroll, orbitalScroll, animusScroll, eagleScroll, brotherhoodScroll, hookbladeScroll, tomahawkScroll, broadsideScroll, phantomScroll, ropeScroll });
 
       gsap.timeline({
         defaults: { duration: 1, ease: 'none' },
@@ -663,6 +695,14 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       gunbarrelScroll.current = 0;
       splitScroll.current = 0;
       orbitalScroll.current = 0;
+      animusScroll.current = 0;
+      eagleScroll.current = 0;
+      brotherhoodScroll.current = 0;
+    hookbladeScroll.current = 0;
+      tomahawkScroll.current = 0;
+      broadsideScroll.current = 0;
+      phantomScroll.current = 0;
+      ropeScroll.current = 0;
       media.revert();
     };
   }, { scope: hero, dependencies: [effect], revertOnUpdate: true });
@@ -719,6 +759,14 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
         {effect === 'gunbarrel-iris' && <div className="gunbarrel-veil" aria-hidden="true" />}
         {effect === 'reality-split' && <div className="split-rift-veil" aria-hidden="true" />}
         {effect === 'orbital-drop' && <div className="orbital-drop-veil" aria-hidden="true" />}
+        {effect === 'animus-desync' && <div className="animus-desync-veil" aria-hidden="true" />}
+        {effect === 'eagle-dive' && <div className="eagle-dive-veil" aria-hidden="true" />}
+        {effect === 'brotherhood-signal' && <div className="brotherhood-signal-veil" aria-hidden="true" />}
+        {effect === 'hookblade-sweep' && <div className="hookblade-sweep-veil" aria-hidden="true" />}
+        {effect === 'tomahawk-cleave' && <div className="tomahawk-cleave-veil" aria-hidden="true" />}
+        {effect === 'broadside-wave' && <div className="broadside-wave-veil" aria-hidden="true" />}
+        {effect === 'phantom-blade' && <div className="phantom-blade-veil" aria-hidden="true" />}
+        {effect === 'rope-launcher' && <div className="rope-launcher-veil" aria-hidden="true" />}
         {perilousStrike && <div className="perilous-sign" aria-hidden="true"><span lang="ja">{'\u5371'}</span></div>}
         {effect === 'sifu-focus' && <div className="sifu-focus-mark" aria-hidden="true" />}
         {glideSrc && <div className="gotham-glide" aria-hidden="true"><img src={glideSrc} alt="" /></div>}
@@ -804,6 +852,14 @@ export function ExperienceHero({ game, heroRef: hero, offscreen }) {
       {effect === 'gunbarrel-iris' && <GunbarrelIris progressRef={gunbarrelScroll} surfaceRef={surfaceRef} />}
       {effect === 'reality-split' && <RealitySplit progressRef={splitScroll} surfaceRef={surfaceRef} />}
       {effect === 'orbital-drop' && <OrbitalDrop progressRef={orbitalScroll} surfaceRef={surfaceRef} />}
+      {effect === 'animus-desync' && <AnimusDesync progressRef={animusScroll} surfaceRef={surfaceRef} />}
+      {effect === 'eagle-dive' && <EagleDive progressRef={eagleScroll} surfaceRef={surfaceRef} />}
+      {effect === 'brotherhood-signal' && <BrotherhoodSignal progressRef={brotherhoodScroll} surfaceRef={surfaceRef} />}
+      {effect === 'hookblade-sweep' && <HookbladeSweep progressRef={hookbladeScroll} surfaceRef={surfaceRef} />}
+      {effect === 'tomahawk-cleave' && <TomahawkCleave progressRef={tomahawkScroll} surfaceRef={surfaceRef} />}
+      {effect === 'broadside-wave' && <BroadsideWave progressRef={broadsideScroll} surfaceRef={surfaceRef} />}
+      {effect === 'phantom-blade' && <PhantomBlade progressRef={phantomScroll} surfaceRef={surfaceRef} />}
+      {effect === 'rope-launcher' && <RopeLauncher progressRef={ropeScroll} surfaceRef={surfaceRef} />}
     </section>
   );
 }

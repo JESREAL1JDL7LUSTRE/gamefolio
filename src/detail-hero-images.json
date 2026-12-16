@@ -210,5 +210,73 @@
   "/helldivers-2/subject-salute.webp": {
     "src": "/helldivers-2/hero/subject-salute-639.webp",
     "srcSet": "/helldivers-2/hero/subject-salute-639.webp 639w"
+  },
+  "/assassins-creed/environment.webp": {
+    "src": "/assassins-creed/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed/hero/environment-768.webp 768w, /assassins-creed/hero/environment-1080.webp 1080w, /assassins-creed/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed/subject.webp": {
+    "src": "/assassins-creed/hero/subject-630.webp",
+    "srcSet": "/assassins-creed/hero/subject-630.webp 630w"
+  },
+  "/assassins-creed-ii/environment.webp": {
+    "src": "/assassins-creed-ii/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-ii/hero/environment-768.webp 768w, /assassins-creed-ii/hero/environment-1080.webp 1080w, /assassins-creed-ii/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-ii/subject-ezio.webp": {
+    "src": "/assassins-creed-ii/hero/subject-ezio-1198.webp",
+    "srcSet": "/assassins-creed-ii/hero/subject-ezio-768.webp 768w, /assassins-creed-ii/hero/subject-ezio-1080.webp 1080w, /assassins-creed-ii/hero/subject-ezio-1198.webp 1198w"
+  },
+  "/assassins-creed-brotherhood/environment.webp": {
+    "src": "/assassins-creed-brotherhood/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-brotherhood/hero/environment-768.webp 768w, /assassins-creed-brotherhood/hero/environment-1080.webp 1080w, /assassins-creed-brotherhood/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-brotherhood/subject.webp": {
+    "src": "/assassins-creed-brotherhood/hero/subject-824.webp",
+    "srcSet": "/assassins-creed-brotherhood/hero/subject-768.webp 768w, /assassins-creed-brotherhood/hero/subject-824.webp 824w"
+  },
+  "/assassins-creed-revelations/environment.webp": {
+    "src": "/assassins-creed-revelations/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-revelations/hero/environment-768.webp 768w, /assassins-creed-revelations/hero/environment-1080.webp 1080w, /assassins-creed-revelations/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-revelations/subject-ezio.webp": {
+    "src": "/assassins-creed-revelations/hero/subject-ezio-918.webp",
+    "srcSet": "/assassins-creed-revelations/hero/subject-ezio-768.webp 768w, /assassins-creed-revelations/hero/subject-ezio-918.webp 918w"
+  },
+  "/assassins-creed-iii/environment.webp": {
+    "src": "/assassins-creed-iii/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-iii/hero/environment-768.webp 768w, /assassins-creed-iii/hero/environment-1080.webp 1080w, /assassins-creed-iii/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-iii/subject-connor-hd.webp": {
+    "src": "/assassins-creed-iii/hero/subject-connor-hd-1010.webp",
+    "srcSet": "/assassins-creed-iii/hero/subject-connor-hd-768.webp 768w, /assassins-creed-iii/hero/subject-connor-hd-1010.webp 1010w"
+  },
+  "/assassins-creed-iv-black-flag/environment.webp": {
+    "src": "/assassins-creed-iv-black-flag/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-iv-black-flag/hero/environment-768.webp 768w, /assassins-creed-iv-black-flag/hero/environment-1080.webp 1080w, /assassins-creed-iv-black-flag/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-iv-black-flag/subject.webp": {
+    "src": "/assassins-creed-iv-black-flag/hero/subject-882.webp",
+    "srcSet": "/assassins-creed-iv-black-flag/hero/subject-768.webp 768w, /assassins-creed-iv-black-flag/hero/subject-882.webp 882w"
+  },
+  "/assassins-creed-unity/environment.webp": {
+    "src": "/assassins-creed-unity/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-unity/hero/environment-768.webp 768w, /assassins-creed-unity/hero/environment-1080.webp 1080w, /assassins-creed-unity/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-unity/subject.webp": {
+    "src": "/assassins-creed-unity/hero/subject-766.webp",
+    "srcSet": "/assassins-creed-unity/hero/subject-766.webp 766w"
+  },
+  "/assassins-creed-syndicate/environment.webp": {
+    "src": "/assassins-creed-syndicate/hero/environment-1440.webp",
+    "srcSet": "/assassins-creed-syndicate/hero/environment-768.webp 768w, /assassins-creed-syndicate/hero/environment-1080.webp 1080w, /assassins-creed-syndicate/hero/environment-1440.webp 1440w"
+  },
+  "/assassins-creed-syndicate/subject-jacob-hat.webp": {
+    "src": "/assassins-creed-syndicate/hero/subject-jacob-hat-620.webp",
+    "srcSet": "/assassins-creed-syndicate/hero/subject-jacob-hat-620.webp 620w"
+  },
+  "/assassins-creed-syndicate/subject-evie-hood.webp": {
+    "src": "/assassins-creed-syndicate/hero/subject-evie-hood-990.webp",
+    "srcSet": "/assassins-creed-syndicate/hero/subject-evie-hood-768.webp 768w, /assassins-creed-syndicate/hero/subject-evie-hood-990.webp 990w"
   }
 }

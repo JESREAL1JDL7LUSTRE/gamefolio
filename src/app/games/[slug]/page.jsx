@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Montserrat, Saira_Condensed, Shippori_Mincho, Syne } from 'next/font/google';
+import { Montserrat, Playfair_Display, Saira_Condensed, Shippori_Mincho, Syne } from 'next/font/google';
 import { GameExperience } from '../../../game-experience';
 import { games, getGameBySlug } from '../../../games';
 import { JsonLd } from '../../../json-ld';
@@ -38,11 +38,20 @@ const sairaCondensed = Saira_Condensed({
   preload: false,
 });
 
+const playfairDisplay = Playfair_Display({
+  subsets: ['latin'],
+  weight: ['600', '800'],
+  variable: '--font-syndicate',
+  display: 'swap',
+  preload: false,
+});
+
 const routeFontClasses = {
   'sekiro-shadows-die-twice': shipporiMincho.variable,
   '007-first-light': montserrat.variable,
   'split-fiction': syne.variable,
   'helldivers-2': sairaCondensed.variable,
+  'assassins-creed-syndicate': playfairDisplay.variable,
 };
 
 async function gameForRoute(params) {

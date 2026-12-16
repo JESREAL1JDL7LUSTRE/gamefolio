@@ -1,0 +1,173 @@
+[data-game='assassins-creed-revelations'] {
+  --hero-title-width: 560px;
+  --font-constantinople: var(--font-ragnarok), 'Cinzel', Georgia, serif;
+
+  .hero-surface {
+    background: linear-gradient(120deg, #0d0c10 0%, #100f12 58%, #1e1611 100%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -4%; }
+  .plane-environment img {
+    object-position: 54% 46%;
+    filter: saturate(0.92) contrast(1.06);
+    opacity: 0.94;
+  }
+
+  .bosphorus-embers-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .bosphorus-embers-back { z-index: 1; }
+  .bosphorus-embers-front { z-index: 2; }
+
+  .hookblade-sweep-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 46% 58% at 64% 52%, #d9a44b2b, transparent 70%),
+      linear-gradient(108deg, transparent 36%, #b83a2d24 52%, transparent 66%);
+  }
+
+  .hookblade-sweep-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #100f12e0 14%, transparent 38%),
+      linear-gradient(90deg, #0d0c10f7 0%, #0d0c10df 28%, #0d0c1074 52%, #0d0c1014 76%),
+      linear-gradient(180deg, #0a090d94, transparent 22%);
+  }
+
+  .plane-subject {
+    width: clamp(340px, min(35vw, 58svh), 560px);
+    right: clamp(5%, 9vw, 13%);
+    top: clamp(24px, 4svh, 48px);
+    bottom: auto;
+    filter: drop-shadow(-14px 10px 26px #070609d8);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 84%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 84%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork { width: min(44vw, var(--hero-title-width)); }
+  .hero-title-artwork img { filter: drop-shadow(0 10px 26px #060508e6); }
+
+  .hero-tagline { max-width: 42ch; color: #f4ece0; }
+  .hero-meta { max-width: 56ch; color: #cbc1b6; }
+
+  .hero-trailer {
+    border-color: #d9a44b78;
+    background: #100f12eb;
+  }
+  .hero-trailer:hover {
+    border-color: #d9a44b;
+    background: #1a171cf5;
+  }
+
+  .game-atmosphere { opacity: 0.48; }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.16;
+    object-position: 62% 38%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.12;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-constantinople);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.02;
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; border-color: var(--line); }
+  .gallery-frame figcaption { color: #f4ece0; }
+  .gallery-frame figcaption strong {
+    font: 700 clamp(24px, 3vw, 40px)/1.04 var(--font-constantinople);
+    letter-spacing: 0.02em;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, var(--canvas) 0%, #14121570 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 5%, #141215f2 34%, #14121582 58%, #14121518 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 60% center;
+    opacity: 0.34;
+    filter: saturate(0.84) brightness(0.7);
+  }
+
+  .cast-art { width: min(69%, 1240px); }
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 32%), linear-gradient(transparent 0%, #000 8%, #000 78%, transparent 100%);
+  }
+
+  .cast-ezio-constantinople .plane-cast-portrait img { object-position: 54% 22%; }
+  .cast-sehzade-ahmet .plane-cast-portrait img { object-position: 64% 20%; }
+  .cast-yusuf-tazim .plane-cast-portrait img { object-position: 66% 24%; }
+  .cast-sofia-sartor .plane-cast-portrait img { object-position: 52% 24%; }
+
+  .log-sections { background: #19161adc; }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 4%;
+      width: clamp(270px, min(36vw, 50svh), 400px);
+    }
+    .hero-copy .hero-title-artwork { width: min(50vw, 440px); }
+  }
+
+  @media (max-width: 660px) {
+    .plane-subject {
+      inset: 6svh auto auto 50%;
+      translate: -50% 0;
+      width: min(80vw, 320px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #100f12f5 28%, #100f12b5 48%, transparent 72%);
+    }
+    .hero-copy { padding-block: 47svh clamp(44px, 8svh, 74px); }
+    .hero-copy .hero-title-artwork { width: min(92%, 380px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #14121544 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bosphorus-embers-canvas,
+    .hookblade-sweep-canvas,
+    .hookblade-sweep-veil {
+      display: none;
+    }
+  }
+}

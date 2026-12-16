@@ -3,8 +3,8 @@
 3. Apex Legends
 4. Arena Breakout Infinite
 5. Armored Core VI: Fires of Rubicon
-6. Assassin's Creed Unity
-7. Assassin's Creed Syndicate
+6. Assassin's Creed Unity ✓
+7. Assassin's Creed Syndicate ✓
 8. Batman: Arkham Knight ✓
 9. Black Myth: Wukong ✓
 10. Cyberpunk 2077 ✓
@@ -13,7 +13,6 @@
 13. Detroit: Become Human ✓
 14. Elden Ring ✓
 15. Elden Ring Nightreign
-16. Ghost Recon Wildlands
 17. Ghost of Tsushima ✓
 18. God of War (2018)
 19. God of War Ragnarök ✓
@@ -23,7 +22,6 @@
 23. LIMBO
 24. Marvel Rivals
 25. Marvel's Spider-Man Remastered ✓
-26. Marvel's Spider-Man
 27. Marvel's Spider-Man: Miles Morales
 28. Marvel's Spider-Man 2
 29. Ninja Gaiden 2 Black ✓
@@ -41,16 +39,17 @@
 41. The Last of Us Part II
 42. The Witcher 3: Wild Hunt ✓
 43. Tom Clancy's Ghost Recon Wildlands
-44. 007 First Light ✓
+44. 007 First Light
 45. Valorant
 46. Warhammer 40,000: Space Marine 2 ✓
 47. Where Winds Meet
 
-Assassin's Creed 
-Assassin's Creed II 
-Assassin's Creed: Brotherhood 
-Assassin's Creed III
-Assassin's Creed IV: Black Flag
+Assassin's Creed ✓
+Assassin's Creed II ✓
+Assassin's Creed: Brotherhood ✓
+Assassin's Creed: Revelations ✓
+Assassin's Creed III ✓
+Assassin's Creed IV: Black Flag ✓
 
 Batman: Arkham Asylum
 Batman: Arkham City

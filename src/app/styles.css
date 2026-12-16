@@ -23,6 +23,14 @@
 @import '../games/007-first-light/007-first-light.css';
 @import '../games/split-fiction/split-fiction.css';
 @import '../games/helldivers-2/helldivers-2.css';
+@import '../games/assassins-creed/assassins-creed.css';
+@import '../games/assassins-creed-ii/assassins-creed-ii.css';
+@import '../games/assassins-creed-brotherhood/assassins-creed-brotherhood.css';
+@import '../games/assassins-creed-revelations/assassins-creed-revelations.css';
+@import '../games/assassins-creed-iii/assassins-creed-iii.css';
+@import '../games/assassins-creed-iv-black-flag/assassins-creed-iv-black-flag.css';
+@import '../games/assassins-creed-unity/assassins-creed-unity.css';
+@import '../games/assassins-creed-syndicate/assassins-creed-syndicate.css';
 @import './games-roster.css';
 @import './landing.css';
 

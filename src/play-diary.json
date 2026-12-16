@@ -136,5 +136,53 @@
     "review": "",
     "playLog": [],
     "gameplay": "https://www.youtube.com/playlist?list=PLNzDI3EWcRJY"
+  },
+  "assassins-creed": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-ii": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-brotherhood": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-revelations": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-iii": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-iv-black-flag": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
+  },
+  "assassins-creed-unity": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": "https://www.youtube.com/playlist?list=PLjwhbOIO8BfqWIq916Ux5rhDDAOjkHvkQ"
+  },
+  "assassins-creed-syndicate": {
+    "rating": null,
+    "review": "",
+    "playLog": [],
+    "gameplay": ""
   }
 }

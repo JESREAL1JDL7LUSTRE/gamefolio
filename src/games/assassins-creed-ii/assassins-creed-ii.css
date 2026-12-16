@@ -1,0 +1,173 @@
+[data-game='assassins-creed-ii'] {
+  --hero-title-width: 520px;
+  --font-venice: var(--font-elden), 'Cormorant Garamond', Georgia, serif;
+
+  .hero-surface {
+    background: linear-gradient(120deg, #090a10 0%, #0d0e15 58%, #181316 100%);
+    border-bottom: 0;
+  }
+
+  .plane-environment { inset: -4%; }
+  .plane-environment img {
+    object-position: 60% 42%;
+    filter: saturate(0.95) contrast(1.06);
+    opacity: 0.92;
+  }
+
+  .venice-sparks-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .venice-sparks-back { z-index: 1; }
+  .venice-sparks-front { z-index: 2; }
+
+  .eagle-dive-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      radial-gradient(ellipse 46% 58% at 63% 48%, #e5b76230, transparent 70%),
+      radial-gradient(ellipse 30% 38% at 63% 48%, #7fe0f022, transparent 68%);
+  }
+
+  .eagle-dive-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .hero-fade {
+    opacity: 1;
+    background:
+      linear-gradient(0deg, var(--canvas) 0%, #0d0e15e0 14%, transparent 38%),
+      linear-gradient(90deg, #0a0b12f7 0%, #0a0b12df 28%, #0a0b1274 52%, #0a0b1214 76%),
+      linear-gradient(180deg, #08090f94, transparent 22%);
+  }
+
+  .plane-subject {
+    width: clamp(460px, min(44vw, 72svh), 680px);
+    right: clamp(3%, 6vw, 10%);
+    top: auto;
+    bottom: -4%;
+    filter: drop-shadow(-14px 10px 26px #06070bd8);
+  }
+
+  .plane-subject img {
+    mask-image: linear-gradient(#000 84%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 84%, transparent 100%);
+  }
+
+  .hero-copy .hero-title-artwork { width: min(42vw, var(--hero-title-width)); }
+  .hero-title-artwork img { filter: drop-shadow(0 10px 26px #05060ae6); }
+
+  .hero-tagline { max-width: 42ch; color: #f4efe4; }
+  .hero-meta { max-width: 56ch; color: #ccc8be; }
+
+  .hero-trailer {
+    border-color: #e5b76278;
+    background: #0d0e15eb;
+  }
+  .hero-trailer:hover {
+    border-color: #e5b762;
+    background: #161724f5;
+  }
+
+  .game-atmosphere { opacity: 0.48; }
+
+  .journal-backdrop {
+    mix-blend-mode: screen;
+    opacity: 0.17;
+    object-position: 62% 38%;
+    mask-image: linear-gradient(90deg, transparent, #000 32%), linear-gradient(transparent 0%, #000 22%, transparent 94%);
+  }
+
+  .journal-backdrop-end {
+    opacity: 0.13;
+    object-position: 62% bottom;
+    mask-image: linear-gradient(transparent 6%, #000 80%);
+  }
+
+  .game-journal h2,
+  .cast-copy h3 {
+    font-family: var(--font-venice);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.02;
+  }
+
+  .gallery-frame { aspect-ratio: 2.15; border-color: var(--line); }
+  .gallery-frame figcaption { color: #f4efe4; }
+  .gallery-frame figcaption strong {
+    font: 700 clamp(26px, 3.2vw, 44px)/1.02 var(--font-venice);
+    letter-spacing: -0.01em;
+  }
+
+  .cast-section::before {
+    background:
+      linear-gradient(180deg, var(--canvas) 0%, #10101870 22%, transparent 45%),
+      linear-gradient(90deg, var(--canvas) 5%, #101018f2 34%, #10101882 58%, #10101818 100%),
+      linear-gradient(0deg, var(--canvas), transparent 38%);
+  }
+
+  .plane-cast-landscape img {
+    object-position: 60% center;
+    opacity: 0.34;
+    filter: saturate(0.84) brightness(0.7);
+  }
+
+  .cast-art { width: min(69%, 1240px); }
+  .plane-cast-portrait img {
+    mask-image: linear-gradient(90deg, transparent 2%, #000 32%), linear-gradient(transparent 0%, #000 8%, #000 78%, transparent 100%);
+  }
+
+  .cast-ezio-auditore .plane-cast-portrait img { object-position: 56% 24%; }
+  .cast-rodrigo-borgia .plane-cast-portrait img { object-position: 68% 22%; }
+  .cast-leonardo-da-vinci .plane-cast-portrait img { object-position: 64% 20%; }
+  .cast-mario-auditore .plane-cast-portrait img { object-position: 66% 26%; }
+
+  .log-sections { background: #13131edc; }
+
+  @media (max-width: 960px) {
+    .plane-subject {
+      right: 3%;
+      width: clamp(310px, min(40vw, 52svh), 450px);
+    }
+    .hero-copy .hero-title-artwork { width: min(48vw, 420px); }
+  }
+
+  @media (max-width: 660px) {
+    .plane-subject {
+      inset: 6svh auto auto 50%;
+      translate: -50% 0;
+      width: min(82vw, 330px);
+    }
+    .hero-fade {
+      background: linear-gradient(0deg, var(--canvas) 3%, #0d0e15f5 28%, #0d0e15b5 48%, transparent 72%);
+    }
+    .hero-copy { padding-block: 47svh clamp(44px, 8svh, 74px); }
+    .hero-copy .hero-title-artwork { width: min(88%, 350px); }
+    .cast-section::before {
+      background: linear-gradient(var(--canvas) 4%, #10101844 44%, var(--canvas) 91%);
+    }
+    .cast-art {
+      width: calc(100% + 36px);
+      height: clamp(230px, 38svh, 360px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .venice-sparks-canvas,
+    .eagle-dive-canvas,
+    .eagle-dive-veil {
+      display: none;
+    }
+  }
+}
